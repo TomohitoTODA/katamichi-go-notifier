@@ -1128,7 +1128,7 @@
   "56019a4bbb635924": {
    "car": "アクア 車両番号4790",
    "condition": "ｽﾀｯﾄﾞﾚｽ/4WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T18:45+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
