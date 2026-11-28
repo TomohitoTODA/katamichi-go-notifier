@@ -1398,7 +1398,7 @@
   "6debc5ac72e9cb45": {
    "car": "ヤリス 郡山500わ4757",
    "condition": "禁煙 AT スタッドレス ETC車載器付 ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T01:25+09:00",
    "notified": false,
    "period": "2026年11月28日 ～ 11月29日",
