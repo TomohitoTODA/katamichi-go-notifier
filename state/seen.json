@@ -123,7 +123,7 @@
   "0dfc18213a86e19e": {
    "car": "アルファード 車両番号4629",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:10+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
@@ -659,6 +659,21 @@
    "start_place": "静岡県 牧之原市",
    "start_shop": "トヨタレンタリース静岡 富士山静岡空港店",
    "tel": "0120-921695"
+  },
+  "444b1c87e3dbd937": {
+   "car": "ノア 車両番号4890",
+   "condition": "禁煙・8人乗",
+   "ended": false,
+   "first_seen": "2026-11-29T14:25+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "予約センター",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 金山駅前店",
+   "tel": "0120-921-758"
   },
   "446eb5860a73b81c": {
    "car": "ノアHV 宮城300わ6584",
