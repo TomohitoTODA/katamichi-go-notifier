@@ -1728,7 +1728,7 @@
   "c773ad85bd191790": {
    "car": "カローラツーリングHV 車両番号 9736",
    "condition": "禁煙 5人乗り スタッドレスタイヤ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T12:15+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
