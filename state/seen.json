@@ -2013,7 +2013,7 @@
   "ef028fd62cee8dfa": {
    "car": "ハイエースバン 八戸400わ2763",
    "condition": "6人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T01:25+09:00",
    "notified": false,
    "period": "2026年11月23日 ～ 11月29日",
