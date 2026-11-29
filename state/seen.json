@@ -870,21 +870,6 @@
    "start_shop": "トヨタレンタリース山形 鶴岡駅前店",
    "tel": "0235-28-0100"
   },
-  "4d32b00b5d5253d4": {
-   "car": "カローラツーリングHV 宮城300わ7978",
-   "condition": "禁煙 AT スタッドレス 4WD ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月25日 ～ 11月28日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 一関市",
-   "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
-   "tel": "019-606-3076"
-  },
   "4e70709cd6e28c5f": {
    "car": "プリウス 仙台300わ6600",
    "condition": "禁煙 AT スタッドレス 2WD ナビ・ETC付き 5人乗り",
@@ -1293,7 +1278,7 @@
   "67888715b621295b": {
    "car": "タウンエースバン 青森400わ3227",
    "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T17:30+09:00",
    "notified": false,
    "period": "2026年11月22日 ～ 11月29日",
@@ -1754,21 +1739,6 @@
    "start_place": "東京都 青梅市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 河辺駅前店",
    "tel": "0428-23-0100"
-  },
-  "98c9f55362d7c803": {
-   "car": "ヤリス 仙台501わ9813",
-   "condition": "禁煙 AT スタッドレス 2WD ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月24日 ～ 11月27日",
-   "reserve_shop": "福島空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 石川郡玉川村",
-   "start_shop": "トヨタレンタリース新福島 福島空港店",
-   "tel": "0247-57-1371"
   },
   "9c8ebda44062f2d2": {
    "car": "カローラＨＶ1428",
