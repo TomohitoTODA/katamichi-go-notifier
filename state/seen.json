@@ -258,7 +258,7 @@
   "17b63808ff8b1836": {
    "car": "プロボックスＨＶ 青森400わ2693",
    "condition": "禁煙 AT 2WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T01:25+09:00",
    "notified": false,
    "period": "2026年11月27日 ～ 12月4日",
@@ -884,21 +884,6 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
-  },
-  "51478fb303916119": {
-   "car": "パッソ 車両番号787",
-   "condition": "禁煙・5人乗り",
-   "ended": false,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月26日 ～ 11月28日",
-   "reserve_shop": "大分店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース長崎",
-   "start_area": "九州",
-   "start_place": "大分県 大分市",
-   "start_shop": "トヨタレンタリース大分 大分店",
-   "tel": "097-537-0100"
   },
   "51a7034158df6aec": {
    "car": "シエンタHV 青森501わ3128",
