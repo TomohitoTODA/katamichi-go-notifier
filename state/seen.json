@@ -120,6 +120,21 @@
    "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
    "tel": "019-606-3076"
   },
+  "0dfc18213a86e19e": {
+   "car": "アルファード 車両番号4629",
+   "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-11-29T14:10+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "静岡新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 静岡市",
+   "start_shop": "トヨタレンタリース静岡 静岡新幹線口店",
+   "tel": "0120-926-307"
+  },
   "0f16b6f13ee21ff3": {
    "car": "ヤリス 851",
    "condition": "禁煙 スタッドレス ナビ・ETC付き 5人乗り",
@@ -1308,7 +1323,7 @@
   "9d00059752cdd0ed": {
    "car": "シエンタ 車両番号5317",
    "condition": "禁煙・7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T13:55+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
