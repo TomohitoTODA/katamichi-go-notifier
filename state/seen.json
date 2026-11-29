@@ -675,21 +675,6 @@
    "start_shop": "トヨタレンタリース名古屋 金山駅前店",
    "tel": "0120-921-758"
   },
-  "41ff772147e189d0": {
-   "car": "ヤリス 宮城502わ6473",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月26日 ～ 11月29日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
-  },
   "426bd707fc750fcb": {
    "car": "ヤリスクロス 車両番号 5739",
    "condition": "禁煙 5人乗り ノーマルタイヤ",
