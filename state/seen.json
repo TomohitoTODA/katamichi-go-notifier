@@ -273,7 +273,7 @@
   "1af82c78782443d8": {
    "car": "ヤリス 車両番号 4684",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:30+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
@@ -524,6 +524,21 @@
    "start_place": "岩手県 一関市",
    "start_shop": "トヨタレンタリース岩手 一関店",
    "tel": "019-606-3076"
+  },
+  "2862c86a9c0db957": {
+   "car": "プロボックス 車両番号 3531",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T14:45+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 蒲郡市",
+   "start_shop": "トヨタレンタリース名古屋 蒲郡駅前店",
+   "tel": "0120-921-758"
   },
   "2f1606562f030902": {
    "car": "ルーミー 車両番号 4593",
