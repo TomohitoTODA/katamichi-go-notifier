@@ -88,3 +88,27 @@ def test_old_state_without_flags_does_not_flood(tmp_path, monkeypatch):
     assert sent == []
     saved = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))["seen"]
     assert all("ended" in v and "notified" in v for v in saved.values())
+
+
+def test_fetch_failure_is_soft(tmp_path, monkeypatch):
+    """一時的な取得失敗ではジョブを失敗させず、12回連続でだけ警告、復旧したら知らせる。"""
+    sent, html = _setup(tmp_path, monkeypatch)
+    _run(html, FIXTURE)
+    sent.clear()
+    args = type("A", (), {"test": False, "dry_run": False, "html": None})()
+
+    def boom(retries=3):
+        raise RuntimeError("ページを取得できませんでした: HTTP Error 403: Forbidden")
+    monkeypatch.setattr(notifier, "fetch_html", boom)
+    for _ in range(notifier.FETCH_FAIL_ALERT - 1):
+        assert notifier.run(args) == 0
+    assert sent == []
+    assert notifier.run(args) == 0
+    assert len(sent) == 1 and sent[0][0].startswith("⚠️")
+    notifier.run(args)
+    assert len(sent) == 1                     # 13回目以降は黙る
+    monkeypatch.setattr(notifier, "fetch_html", lambda retries=3: FIXTURE)
+    notifier.run(args)
+    assert len(sent) == 2 and sent[1][0].startswith("✅")
+    saved = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
+    assert "fetch_fail_count" not in saved and len(saved["seen"]) == 3

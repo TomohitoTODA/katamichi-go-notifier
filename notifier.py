@@ -408,6 +408,7 @@ def _load_cars(html_path: str | None) -> list[Car]:
 
 # ---------------------------------------------------------------- メイン
 
+FETCH_FAIL_ALERT = 12  # この回数連続で取得に失敗したら知らせる（5分おきで約1時間）
 MAX_INDIVIDUAL = 8  # 1回の実行で個別通知する上限（多いときはまとめて1通に）
 
 
@@ -420,8 +421,25 @@ def run(args: argparse.Namespace) -> int:
         return 0
 
     routes = load_routes()
-    cars = _load_cars(args.html)
     state = load_state()
+    try:
+        cars = _load_cars(args.html)
+    except RuntimeError as e:
+        # サイトが一時的にアクセスを断ることがある（403など）。1回なら次の回に任せる。
+        fails = int(state.get("fetch_fail_count", 0)) + 1
+        state["fetch_fail_count"] = fails
+        print(f"取得失敗（{fails}回連続）: {e}")
+        if fails == FETCH_FAIL_ALERT:
+            send_ntfy("⚠️ 片道GO!のページを取得できません",
+                      f"{fails}回連続（約{fails * 5}分間）で取得に失敗しています。\n{e}\n"
+                      "復旧したらお知らせします。", priority=3, dry_run=args.dry_run)
+        if not args.dry_run:
+            save_state(state)
+        return 0
+    fails = int(state.pop("fetch_fail_count", 0))
+    if fails >= FETCH_FAIL_ALERT:
+        send_ntfy("✅ 片道GO!のページを再び取得できました",
+                  f"{fails}回連続の失敗のあと、復旧しました。監視を続けます。", priority=2, dry_run=args.dry_run)
     first_run = "seen" not in state
 
     if not cars:
