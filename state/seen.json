@@ -15,21 +15,6 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
-  "03d34af1cfa1cade": {
-   "car": "プリウス 宮城300わ6885",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-29T09:05+09:00",
-   "notified": false,
-   "period": "2026年11月26日 ～ 11月30日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 花巻市",
-   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
-   "tel": "019-606-3076"
-  },
   "0657fa65834b16d3": {
    "car": "アルファードHEV 車両番号 4024",
    "condition": "禁煙・8人乗り",
