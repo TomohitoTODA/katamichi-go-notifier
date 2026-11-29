@@ -450,6 +450,21 @@
    "start_shop": "トヨタモビリティサービス 新宿三丁目駅前店",
    "tel": "03-3341-2603"
   },
+  "24f4b58d69164498": {
+   "car": "カローラ 宮城300わ6744",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T10:05+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月2日",
+   "reserve_shop": "いわき駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
+   "tel": "0246-85-5539"
+  },
   "264eab43e871dc50": {
    "car": "カローラツーリングHV 車両番号605",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
@@ -508,6 +523,21 @@
    "start_area": "東北",
    "start_place": "岩手県 一関市",
    "start_shop": "トヨタレンタリース岩手 一関店",
+   "tel": "019-606-3076"
+  },
+  "30a95160803c4ad4": {
+   "car": "ヤリスHV 宮城502わ6341",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T10:05+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月2日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 一関市",
+   "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
    "tel": "019-606-3076"
   },
   "31da87f5ae2ac49e": {
@@ -2129,6 +2159,21 @@
    "start_place": "岩手県 一関市",
    "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
    "tel": "019-606-3076"
+  },
+  "d0df1f6446b4d4c0": {
+   "car": "カローラ 宮城300わ6744",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T10:05+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月2日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
   },
   "d14c7fd8d4dfdf8e": {
    "car": "ヤリス 車両番号8854",
