@@ -1173,7 +1173,7 @@
   "6bfd3b8e0fb1f8c2": {
    "car": "アルファード 車両番号0960",
    "condition": "禁煙・8人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:30+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月2日",
@@ -1709,6 +1709,36 @@
    "start_place": "大阪府 泉佐野市",
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
+  },
+  "be21771ac24b5e5d": {
+   "car": "ヤリス 郡山500 わ 2933",
+   "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T15:30+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月1日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
+  "c3865b5dd6990e7f": {
+   "car": "ノアHV 八戸300わ2535",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-11-29T15:30+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月6日",
+   "reserve_shop": "庄内空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "山形県 酒田市",
+   "start_shop": "トヨタレンタリース山形 庄内空港店",
+   "tel": "0234-92-4100"
   },
   "c64f65aedd87558d": {
    "car": "ヤリスHV 宮城502わ9408",
