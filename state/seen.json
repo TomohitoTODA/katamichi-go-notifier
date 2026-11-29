@@ -720,6 +720,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "446eb5860a73b81c": {
+   "car": "ノアHV 宮城300わ6584",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T09:40+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月2日",
+   "reserve_shop": "郡山駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
+   "tel": "024-942-0100"
+  },
   "456e9913a067fe7a": {
    "car": "ルーミー 仙台502わ1868",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -1859,6 +1874,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
+  },
+  "b11bde2cd292c5a9": {
+   "car": "ノアHV 宮城300わ7889",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T09:40+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 11月30日",
+   "reserve_shop": "青森予約センター（営業時間 9:00-17:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "青森県 青森市",
+   "start_shop": "トヨタレンタリース青森 青森安方店",
+   "tel": "017-782-7298"
   },
   "b237345b91cfe947": {
    "car": "ヴォクシーHEV 車両番号1075",
