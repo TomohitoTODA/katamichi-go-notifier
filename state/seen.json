@@ -1545,6 +1545,21 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
+  "ad2e07e375308bf0": {
+   "car": "シエンタ 車両番号 1293",
+   "condition": "禁煙 7人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-11-29T17:05+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 11月30日",
+   "reserve_shop": "予約センター（営業時間 9:00-18:00）",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "関東",
+   "start_place": "神奈川県 小田原市",
+   "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
+   "tel": "045-620-0500"
+  },
   "b11bde2cd292c5a9": {
    "car": "ノアHV 宮城300わ7889",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
