@@ -1,5 +1,20 @@
 {
  "seen": {
+  "00a74dd0d78c7d1e": {
+   "car": "シエンタ 車両番号1332",
+   "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
+   "ended": false,
+   "first_seen": "2026-11-29T14:05+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "03d34af1cfa1cade": {
    "car": "プリウス 宮城300わ6885",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -929,6 +944,21 @@
    "start_place": "山形県 米沢市",
    "start_shop": "トヨタレンタリース山形 米沢駅前店",
    "tel": "0238-26-0100"
+  },
+  "5e85678db3d815ee": {
+   "car": "シエンタ 車両番号7361",
+   "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
+   "ended": false,
+   "first_seen": "2026-11-29T14:05+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "西三条店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 西八条店",
+   "tel": "075-811-1100"
   },
   "63206c6b018fe120": {
    "car": "ルーミー 車両番号4000",
