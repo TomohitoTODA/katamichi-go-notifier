@@ -2073,7 +2073,7 @@
   "f80b7123982f1d08": {
    "car": "カローラツーリング 車両番号 9157",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T17:10+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
