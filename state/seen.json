@@ -723,7 +723,7 @@
   "444b1c87e3dbd937": {
    "car": "ノア 車両番号4890",
    "condition": "禁煙・8人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:25+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
@@ -929,21 +929,6 @@
    "start_place": "大阪府 泉佐野市",
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
-  },
-  "52b0d1542a452c9e": {
-   "car": "プリウス 車両番号2871",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-28T12:30+09:00",
-   "notified": false,
-   "period": "2026年11月28日 ～ 11月30日",
-   "reserve_shop": "中目黒山手通り店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 目黒区",
-   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
-   "tel": "03-5725-3210"
   },
   "539c342b05deed3f": {
    "car": "ノア 車両番号4254",
@@ -1784,21 +1769,6 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
-  },
-  "c773ad85bd191790": {
-   "car": "カローラツーリングHV 車両番号 9736",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
-   "ended": true,
-   "first_seen": "2026-11-29T12:15+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 12月1日",
-   "reserve_shop": "中野坂上店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野坂上店",
-   "tel": "03-3379-7100"
   },
   "ca5ab0041da7775e": {
    "car": "ヤリス 青森501わ3044",
