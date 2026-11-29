@@ -1008,9 +1008,9 @@
   "57ad81def7ae3903": {
    "car": "プリウス 車両番号 0171",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:30+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
@@ -1683,7 +1683,7 @@
   "bac297ae2339e6f1": {
    "car": "シエンタ 車両番号2988",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T13:55+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
