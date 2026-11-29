@@ -1053,17 +1053,17 @@
   "5e85678db3d815ee": {
    "car": "シエンタ 車両番号7361",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:05+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
-   "reserve_shop": "西三条店",
+   "reserve_shop": "西八条店",
    "return_area": "関東",
    "return_shop": "トヨタモビリティサービス",
    "start_area": "近畿",
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 西八条店",
-   "tel": "075-811-1100"
+   "tel": "075-315-0100"
   },
   "63206c6b018fe120": {
    "car": "ルーミー 車両番号4000",
@@ -1567,13 +1567,13 @@
    "first_seen": "2026-11-29T14:00+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
-   "reserve_shop": "西三条店",
+   "reserve_shop": "西八条店",
    "return_area": "関東",
    "return_shop": "トヨタモビリティサービス",
    "start_area": "近畿",
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 西八条店",
-   "tel": "075-811-1100"
+   "tel": "075-315-0100"
   },
   "b2ec0ce2f3f8f23c": {
    "car": "アクア 車両番号 2997",
