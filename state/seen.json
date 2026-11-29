@@ -540,6 +540,21 @@
    "start_shop": "トヨタレンタリース岩手 一関店",
    "tel": "019-606-3076"
   },
+  "2f4a5cc231b9725b": {
+   "car": "カローラツーリングHV 車両番号967",
+   "condition": "禁煙 ５人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T12:15+09:00",
+   "notified": true,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "高尾店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
+   "tel": "042-667-0100"
+  },
   "30a95160803c4ad4": {
    "car": "ヤリスHV 宮城502わ6341",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -1293,7 +1308,7 @@
   "67888715b621295b": {
    "car": "タウンエースバン 青森400わ3227",
    "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-11-28T17:30+09:00",
    "notified": false,
    "period": "2026年11月22日 ～ 11月29日",
@@ -1424,6 +1439,21 @@
    "start_place": "神奈川県 川崎市多摩区",
    "start_shop": "トヨタレンタリース神奈川 登戸駅前店",
    "tel": "044-931-0505"
+  },
+  "6ff30c5a74c922e9": {
+   "car": "アクア 車両番号4224",
+   "condition": "禁煙 ５人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T12:15+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 常滑市",
+   "start_shop": "トヨタレンタリース愛知 中部国際空港店",
+   "tel": "0120-001-319"
   },
   "7275a580aa59a0d4": {
    "car": "カローラツーリングHEV 車両番号1223",
@@ -2129,6 +2159,21 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
+  },
+  "c773ad85bd191790": {
+   "car": "カローラツーリングHV 車両番号 9736",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
+   "ended": false,
+   "first_seen": "2026-11-29T12:15+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
   },
   "c9da720b071bebc2": {
    "car": "カローラツーリング 車両番号 5392",
