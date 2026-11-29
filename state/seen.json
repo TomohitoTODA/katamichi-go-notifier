@@ -1563,7 +1563,7 @@
   "b2ab01e9f300df1d": {
    "car": "シエンタ 車両番号7406",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:00+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
