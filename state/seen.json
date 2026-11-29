@@ -303,7 +303,7 @@
   "1b5165a64a275894": {
    "car": "アルファード 車両番号4574",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T14:15+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
