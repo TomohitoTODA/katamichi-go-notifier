@@ -1395,6 +1395,21 @@
    "start_shop": "トヨタレンタリース青森 青森安方店",
    "tel": "017-782-7298"
   },
+  "b2ab01e9f300df1d": {
+   "car": "シエンタ 車両番号7406",
+   "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
+   "ended": false,
+   "first_seen": "2026-11-29T14:00+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "西三条店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 西八条店",
+   "tel": "075-811-1100"
+  },
   "b2ec0ce2f3f8f23c": {
    "car": "アクア 車両番号 2997",
    "condition": "禁煙・5人乗り",
@@ -1424,6 +1439,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "b43cf2ffd1fb1fb3": {
+   "car": "シエンタ 車両番号4111",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-11-29T14:00+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "総合予約室",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
   },
   "b4e5a7a3ec8560f3": {
    "car": "ハイエースバン 登録番号1174",
@@ -1503,7 +1533,7 @@
   "bd6d22d01827698b": {
    "car": "カローラツーリング 車両番号5062",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T13:50+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
