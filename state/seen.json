@@ -453,7 +453,7 @@
   "33308892e48a4982": {
    "car": "カローラツーリング 車両番号 886",
    "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T17:10+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
@@ -1188,7 +1188,7 @@
   "9d978197e48fddf7": {
    "car": "カローラクロス 青森300わ2752",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T01:25+09:00",
    "notified": false,
    "period": "2026年11月27日 ～ 12月4日",
