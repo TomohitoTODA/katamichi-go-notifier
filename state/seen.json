@@ -465,6 +465,21 @@
    "start_shop": "トヨタレンタリース新福島 いわき駅前店",
    "tel": "0246-85-5539"
   },
+  "2b6fec9e7d7493c3": {
+   "car": "ノアHV 宮城300わ7889",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T11:25+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月2日",
+   "reserve_shop": "青森予約センター（営業時間 9:00-17:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "青森県 青森市",
+   "start_shop": "トヨタレンタリース青森 青森安方店",
+   "tel": "017-782-7298"
+  },
   "2f1606562f030902": {
    "car": "ルーミー 車両番号 4593",
    "condition": "禁煙・5人乗り ｽﾀﾄﾞﾚｽﾀｲﾔ装着",
@@ -480,21 +495,6 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
-  "2f4a5cc231b9725b": {
-   "car": "カローラツーリングHV 車両番号967",
-   "condition": "禁煙 ５人乗り",
-   "ended": true,
-   "first_seen": "2026-11-29T12:15+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 12月1日",
-   "reserve_shop": "高尾店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 八王子市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
-   "tel": "042-667-0100"
-  },
   "30a95160803c4ad4": {
    "car": "ヤリスHV 宮城502わ6341",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -509,21 +509,6 @@
    "start_place": "岩手県 一関市",
    "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
    "tel": "019-606-3076"
-  },
-  "31da87f5ae2ac49e": {
-   "car": "ムーヴ 宮城580わ9689",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 4人乗り",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月27日 ～ 11月30日",
-   "reserve_shop": "郡山駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
-   "tel": "024-939-0100"
   },
   "323f73a3e6b91108": {
    "car": "カムリ 車両番号1086",
@@ -1394,21 +1379,6 @@
    "start_place": "神奈川県 小田原市",
    "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
    "tel": "045-620-0500"
-  },
-  "b11bde2cd292c5a9": {
-   "car": "ノアHV 宮城300わ7889",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
-   "ended": false,
-   "first_seen": "2026-11-29T09:40+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 11月30日",
-   "reserve_shop": "青森予約センター（営業時間 9:00-17:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "青森県 青森市",
-   "start_shop": "トヨタレンタリース青森 青森安方店",
-   "tel": "017-782-7298"
   },
   "b2ab01e9f300df1d": {
    "car": "シエンタ 車両番号7406",
