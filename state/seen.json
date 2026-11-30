@@ -1095,6 +1095,21 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
+  "83eea64644405108": {
+   "car": "カローラツーリングHV 登録番号9028",
+   "condition": "禁煙車 5人乗 スタッドレス付",
+   "ended": false,
+   "first_seen": "2026-11-30T18:55+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
+  },
   "88ba956959fe88f4": {
    "car": "プリウス 宮城300わ5587",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -1364,6 +1379,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "b4e5a7a3ec8560f3": {
+   "car": "ハイエースバン 登録番号1174",
+   "condition": "喫煙6人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T18:55+09:00",
+   "notified": false,
+   "period": "2026年11月29日 ～ 12月1日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
   },
   "b57d4aef3be96e70": {
    "car": "ヤリスHV 車両番号7536",
