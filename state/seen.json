@@ -765,6 +765,21 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
+  "4ff87adc61a6faf6": {
+   "car": "シエンタHEV 登録番号5826",
+   "condition": "禁煙車 7人乗",
+   "ended": false,
+   "first_seen": "2026-11-30T12:25+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "5014650bfd83a335": {
    "car": "アクア 車両番号5407",
    "condition": "禁煙 5人乗り",
@@ -1395,6 +1410,21 @@
    "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
    "tel": "045-620-0500"
   },
+  "af4cc05b54e3fcd3": {
+   "car": "ルーミー 登録番号1335",
+   "condition": "禁煙車 5人乗",
+   "ended": false,
+   "first_seen": "2026-11-30T12:25+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "b2ab01e9f300df1d": {
    "car": "シエンタ 車両番号7406",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
@@ -1634,6 +1664,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 名駅笹島店",
    "tel": "0120-921-758"
+  },
+  "cec62f3be2dd2eb3": {
+   "car": "ヤリス 登録番号8840",
+   "condition": "禁煙車 5人乗",
+   "ended": false,
+   "first_seen": "2026-11-30T12:25+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "d0a67dc374977c95": {
    "car": "アクア 車両番号4634",
