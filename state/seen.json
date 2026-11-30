@@ -543,7 +543,7 @@
   "331e56c1a6cb5f21": {
    "car": "ルーミー 車両番号 8072",
    "condition": "５人乗り 禁煙車（ﾉｰﾏﾙﾀｲﾔ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T13:55+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
@@ -1338,7 +1338,7 @@
   "981d603597c86e8b": {
    "car": "アルファード 車両番号3386",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T13:55+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
