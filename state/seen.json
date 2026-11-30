@@ -1740,6 +1740,21 @@
    "start_shop": "トヨタレンタリース山形 赤湯駅前店",
    "tel": "0238-50-1100"
   },
+  "e0870aff33c8473f": {
+   "car": "カローラツーリングHV 仙台300わ6302",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T11:30+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月3日",
+   "reserve_shop": "郡山駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
+   "tel": "024-939-0100"
+  },
   "e4e78095a2d54850": {
    "car": "カローラツーリングHV 山形300わ2138",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
