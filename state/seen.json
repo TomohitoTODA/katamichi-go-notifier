@@ -1248,7 +1248,7 @@
   "b99346137b85145e": {
    "car": "カローラ 車両番号 3105",
    "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T17:15+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
