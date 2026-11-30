@@ -195,21 +195,6 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
-  "1648408fd864cf56": {
-   "car": "プリウス 八戸300わ1840",
-   "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月24日 ～ 11月30日",
-   "reserve_shop": "天童駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "山形県 天童市",
-   "start_shop": "トヨタレンタリース山形 天童駅前店",
-   "tel": "023-653-0100"
-  },
   "173a2987cf77c135": {
    "car": "ヤリス 八戸500わ8592",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -389,21 +374,6 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 心斎橋船場店",
    "tel": "06-6264-0100"
-  },
-  "2320234bdad14805": {
-   "car": "シエンタHEV 青森501わ3794",
-   "condition": "7人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月23日 ～ 11月30日",
-   "reserve_shop": "仙台空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 岩沼市",
-   "start_shop": "トヨタレンタリース宮城 仙台空港店",
-   "tel": "0223-22-0100"
   },
   "24825c42b7a8a2e5": {
    "car": "アクア 車両番号1676",
@@ -735,21 +705,6 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
-  "489ad71a3a40250b": {
-   "car": "ツーリングＨＶ 青森300わ3341",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月25日 ～ 12月2日",
-   "reserve_shop": "郡山駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
-   "tel": "024-939-0100"
-  },
   "4903e9da746e35a5": {
    "car": "アクア 車両番号1380",
    "condition": "ｽﾀｯﾄﾞﾚｽ/4WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
@@ -794,21 +749,6 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
-  },
-  "4f6b55986d1c4ed3": {
-   "car": "ハイエースバン 青森400わ3083",
-   "condition": "9人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月24日 ～ 11月30日",
-   "reserve_shop": "仙台空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 岩沼市",
-   "start_shop": "トヨタレンタリース宮城 仙台空港店",
-   "tel": "0223-22-0100"
   },
   "5014650bfd83a335": {
    "car": "アクア 車両番号5407",
@@ -1035,21 +975,6 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
-  "67888715b621295b": {
-   "car": "タウンエースバン 青森400わ3227",
-   "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": true,
-   "first_seen": "2026-11-28T17:30+09:00",
-   "notified": false,
-   "period": "2026年11月22日 ～ 11月29日",
-   "reserve_shop": "仙台新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
-   "tel": "022-291-0100"
-  },
   "67f4f2d2fdaa4ce9": {
    "car": "ヤリスHV 車両番号4417",
    "condition": "禁煙 5人乗り",
@@ -1184,21 +1109,6 @@
    "start_place": "神奈川県 横浜市港北区",
    "start_shop": "トヨタレンタリース神奈川 新横浜駅前店",
    "tel": "045-439-5566"
-  },
-  "7c85878c62cd4f73": {
-   "car": "アクア 青森501わ2871",
-   "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月26日 ～ 12月3日",
-   "reserve_shop": "郡山駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
-   "tel": "024-939-0100"
   },
   "7e0c511950b91f90": {
    "car": "プリウス 車両番号1095",
@@ -1410,21 +1320,6 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
-  "a2d603e99266de2c": {
-   "car": "ヤリス 青森501わ3433",
-   "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月23日 ～ 11月29日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "岩手県 一関市",
-   "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
-   "tel": "019-606-3076"
-  },
   "a3ef354d28b50dab": {
    "car": "ヤリス 宮城502わ6852",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -1559,21 +1454,6 @@
    "start_place": "東京都 中央区",
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
-  },
-  "b5046bebdf7b4bbf": {
-   "car": "ヤリス 青森501わ4383",
-   "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月23日 ～ 11月29日",
-   "reserve_shop": "郡山駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
-   "tel": "024-939-0100"
   },
   "b5f755a57146363c": {
    "car": "シエンタ 車両番号7402",
@@ -1875,21 +1755,6 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
-  "e530c90523c8b26b": {
-   "car": "プリウス 青森300わ2343",
-   "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月25日 ～ 11月30日",
-   "reserve_shop": "仙台新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
-   "tel": "022-291-0100"
-  },
   "e9f5f3ace9328b29": {
    "car": "ヤリス 車両番号3410",
    "condition": "禁煙 5人乗り",
@@ -1904,21 +1769,6 @@
    "start_place": "東京都 調布市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
    "tel": "042-481-0100"
-  },
-  "ef028fd62cee8dfa": {
-   "car": "ハイエースバン 八戸400わ2763",
-   "condition": "6人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月23日 ～ 11月29日",
-   "reserve_shop": "いわき平店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース福島 いわき平店",
-   "tel": "0246-23-0100"
   },
   "f17a7baa7482122d": {
    "car": "ヤリス 白河500わ543",
