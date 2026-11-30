@@ -1368,7 +1368,7 @@
   "b4e5a7a3ec8560f3": {
    "car": "ハイエースバン 登録番号1174",
    "condition": "喫煙6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T11:45+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
