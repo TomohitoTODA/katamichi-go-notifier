@@ -153,7 +153,7 @@
   "0fbcbd0564aaaae6": {
    "car": "カローラツーリングHV 車両番号山形300わ1907",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T10:00+09:00",
    "notified": false,
    "period": "2026年11月28日 ～ 11月30日",
@@ -498,7 +498,7 @@
   "3e22f848542c5fc2": {
    "car": "ノア 車両番号山形300わ1939",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T09:50+09:00",
    "notified": false,
    "period": "2026年11月28日 ～ 11月30日",
@@ -903,7 +903,7 @@
   "6c400f352988362b": {
    "car": "プロボックスバン 車両番号山形400わ3872",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T10:10+09:00",
    "notified": false,
    "period": "2026年11月28日 ～ 11月30日",
