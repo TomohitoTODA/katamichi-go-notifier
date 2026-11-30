@@ -630,6 +630,21 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
+  "49183e2d1d05385b": {
+   "car": "ヤリス 車両番号 7310",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T18:05+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
+  },
   "498d7fc86db0997c": {
    "car": "ヤリス 車両番号4540",
    "condition": "禁煙 5人乗り",
