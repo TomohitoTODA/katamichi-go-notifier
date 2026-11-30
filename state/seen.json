@@ -600,21 +600,6 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
-  "37d56d4beb08f076": {
-   "car": "ヤリスHV 宮城502わ9971",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月27日 ～ 11月30日",
-   "reserve_shop": "福島駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
-   "tel": "024-531-0100"
-  },
   "391ee3c690a001a6": {
    "car": "フィールダー 弘前500わ418",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -794,21 +779,6 @@
    "start_place": "宮城県 栗原市",
    "start_shop": "トヨタレンタリース宮城 新幹線くりこま高原駅前店",
    "tel": "0228-21-2100"
-  },
-  "4c4ee59f667a4a1e": {
-   "car": "ヤリスHV 宮城502わ5047",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月27日 ～ 11月30日",
-   "reserve_shop": "鶴岡駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "山形県 鶴岡市",
-   "start_shop": "トヨタレンタリース山形 鶴岡駅前店",
-   "tel": "0235-28-0100"
   },
   "4e868022c9e160f9": {
    "car": "プリウス 車両番号8003",
