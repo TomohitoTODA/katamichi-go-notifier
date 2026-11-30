@@ -828,7 +828,7 @@
   "4ea23d03ace1fd8f": {
    "car": "カローラHV 仙台300わ8934",
    "condition": "禁煙車 AT 4WD ナビ・ETC付き",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T01:25+09:00",
    "notified": false,
    "period": "2026年11月26日 ～ 11月29日",
