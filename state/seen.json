@@ -90,6 +90,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "0ab5a252b47e4de1": {
+   "car": "プロボックスバン車両番号3531",
+   "condition": "禁煙・5名乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T12:45+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 岡崎市",
+   "start_shop": "トヨタレンタリース名古屋 東岡崎駅前店",
+   "tel": "0120-921-758"
+  },
   "0b5553a53c0baf6f": {
    "car": "アクア 山形501わ506",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
