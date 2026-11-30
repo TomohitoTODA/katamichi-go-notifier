@@ -1035,6 +1035,21 @@
    "start_shop": "トヨタレンタリース神奈川 登戸駅前店",
    "tel": "044-931-0505"
   },
+  "6f85b940787f796d": {
+   "car": "ノア 車両番号4029",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T13:50+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "御殿場駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 御殿場市",
+   "start_shop": "トヨタレンタリース静岡 御殿場駅前店",
+   "tel": "0550-81-0100"
+  },
   "6ff30c5a74c922e9": {
    "car": "アクア 車両番号4224",
    "condition": "禁煙 ５人乗り",
@@ -1769,6 +1784,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-237-0100"
+  },
+  "e76bbc71c383f32c": {
+   "car": "ヤリスHV 車両番号7601",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T13:50+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
   },
   "e9f5f3ace9328b29": {
    "car": "ヤリス 車両番号3410",
