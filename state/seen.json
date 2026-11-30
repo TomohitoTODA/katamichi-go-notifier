@@ -3,7 +3,7 @@
   "00a74dd0d78c7d1e": {
    "car": "シエンタ 車両番号1332",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-11-29T14:05+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
