@@ -945,21 +945,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
   },
-  "66bcaccb0a2d0fa4": {
-   "car": "アクア 青森501わ2972",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月27日 ～ 12月4日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "岩手県 花巻市",
-   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
-   "tel": "019-606-3076"
-  },
   "67f4f2d2fdaa4ce9": {
    "car": "ヤリスHV 車両番号4417",
    "condition": "禁煙 5人乗り",
@@ -1260,21 +1245,6 @@
    "start_shop": "トヨタレンタリース岩手 二戸駅新幹線口店",
    "tel": "019-606-3076"
   },
-  "9ff8aba24c967238": {
-   "car": "ルーミー 青森501わ2087",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-11-28T17:25+09:00",
-   "notified": false,
-   "period": "2026年11月28日 ～ 12月5日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "岩手県 盛岡市",
-   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
-   "tel": "019-606-3076"
-  },
   "a2b2bfd2432e7c27": {
    "car": "カローラ 車両番号 8095",
    "condition": "禁煙・5人乗り",
@@ -1289,6 +1259,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "a35fd20b58d75a98": {
+   "car": "プロボックスHEV 車両番号5005",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-11-30T10:15+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "a3ef354d28b50dab": {
    "car": "ヤリス 宮城502わ6852",
@@ -1679,21 +1664,6 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
-  },
-  "e4e265e42e52e66c": {
-   "car": "ノアHV 青森300わ3439",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-11-28T17:15+09:00",
-   "notified": false,
-   "period": "2026年11月28日 ～ 12月5日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "岩手県 北上市",
-   "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
-   "tel": "019-606-3076"
   },
   "e9f5f3ace9328b29": {
    "car": "ヤリス 車両番号3410",
