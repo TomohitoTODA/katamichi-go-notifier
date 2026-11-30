@@ -450,21 +450,6 @@
    "start_shop": "トヨタレンタリース岩手 一関店",
    "tel": "019-606-3076"
   },
-  "2862c86a9c0db957": {
-   "car": "プロボックス 車両番号 3531",
-   "condition": "禁煙・5人乗り",
-   "ended": true,
-   "first_seen": "2026-11-29T14:45+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 蒲郡市",
-   "start_shop": "トヨタレンタリース名古屋 蒲郡駅前店",
-   "tel": "0120-921-758"
-  },
   "290b01f66a2533bc": {
    "car": "カローラツーリング 仙台300わ8600",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
