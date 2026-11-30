@@ -1518,7 +1518,7 @@
   "ad2e07e375308bf0": {
    "car": "シエンタ 車両番号 1293",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T17:05+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 11月30日",
@@ -1953,7 +1953,7 @@
   "e4e265e42e52e66c": {
    "car": "ノアHV 青森300わ3439",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-28T17:15+09:00",
    "notified": false,
    "period": "2026年11月28日 ～ 12月5日",
