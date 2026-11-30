@@ -1608,7 +1608,7 @@
   "b591610c66ee0b2c": {
    "car": "シエンタHV 車両番号1632",
    "condition": "禁煙 7人乗り スタッドレスタイヤ ジュニアシート",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T12:20+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
