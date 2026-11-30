@@ -45,6 +45,21 @@
    "start_shop": "トヨタモビリティサービス 日暮里駅前店",
    "tel": "03-5604-0100"
   },
+  "083e1926edeabf16": {
+   "car": "ヤリスHV 山形501わ0300",
+   "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-11-30T10:50+09:00",
+   "notified": false,
+   "period": "2026年11月30日 ～ 12月2日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "岩手県 盛岡市",
+   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
+   "tel": "019-606-3076"
+  },
   "091ebc537f201640": {
    "car": "ヤリス 車両番号 707",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
@@ -89,21 +104,6 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
-  },
-  "0cc1cd70d23066e3": {
-   "car": "ヤリスHV 宮城502わ9872",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-11-28T01:25+09:00",
-   "notified": false,
-   "period": "2026年11月27日 ～ 11月30日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 一関市",
-   "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
-   "tel": "019-606-3076"
   },
   "0dfc18213a86e19e": {
    "car": "アルファード 車両番号4629",
@@ -1278,7 +1278,7 @@
   "a35fd20b58d75a98": {
    "car": "プロボックスHEV 車両番号5005",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T10:15+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
@@ -1743,7 +1743,7 @@
   "f42cfa13c10fe075": {
    "car": "ヤリス 車両番号4638",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T10:10+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
