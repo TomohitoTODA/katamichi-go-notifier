@@ -168,7 +168,7 @@
   "139a6874386b5c89": {
    "car": "ルーミー 車両番号 992",
    "condition": "５人乗り 禁煙車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T15:35+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月4日",
