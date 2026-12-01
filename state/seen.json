@@ -1979,6 +1979,21 @@
    "start_place": "東京都 中野区",
    "start_shop": "トヨタモビリティサービス 中野駅前店",
    "tel": "03-3383-0100"
+  },
+  "fccd55899052e5ba": {
+   "car": "ルーミー 会津500わ1632",
+   "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-01T17:00+09:00",
+   "notified": false,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
   }
  }
 }
