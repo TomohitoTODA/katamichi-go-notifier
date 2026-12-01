@@ -93,7 +93,7 @@
   "0d1553cad0bca30d": {
    "car": "ヤリスクロスＨＶ 車両番号 3689",
    "condition": "禁煙 5人乗り スタッドレスタイヤ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T11:00+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
