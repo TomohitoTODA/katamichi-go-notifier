@@ -930,21 +930,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "6e3785b4b9bd5b2d": {
-   "car": "C-HR 車両番号3078",
-   "condition": "禁煙車 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-01T11:10+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "6e918bb7551cc743": {
    "car": "アクア 車両番号 531",
    "condition": "禁煙車 ５人乗 ハイブリッド ノーマルタイヤ",
@@ -1619,6 +1604,21 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
+  },
+  "d0a0a9b9a50129cd": {
+   "car": "アルファード 車両番号2374",
+   "condition": "禁煙・8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T14:25+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
   },
   "d0a67dc374977c95": {
    "car": "アクア 車両番号4634",
