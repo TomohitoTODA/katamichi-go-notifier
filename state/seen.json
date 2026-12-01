@@ -1518,7 +1518,7 @@
   "be21771ac24b5e5d": {
    "car": "ヤリス 郡山500 わ 2933",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-29T15:30+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月1日",
