@@ -990,6 +990,21 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
+  "88e86b50f2403799": {
+   "car": "カローラフィールダー 車両番号3784",
+   "condition": "禁煙 ５人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T12:40+09:00",
+   "notified": true,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "8da3e8e22f2a2f0e": {
    "car": "ルーミー 車両番号695",
    "condition": "禁煙 5人乗り",
@@ -1769,6 +1784,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 丸の内駅前店",
    "tel": "0120-921-758"
+  },
+  "fa0bea55550f687b": {
+   "car": "アクア 車両番号2599",
+   "condition": "禁煙 ５人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T12:40+09:00",
+   "notified": true,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
   }
  }
 }
