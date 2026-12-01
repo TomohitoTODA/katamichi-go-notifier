@@ -183,7 +183,7 @@
   "13da196000963802": {
    "car": "ヤリス 車両番号1541",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T14:00+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
@@ -1908,7 +1908,7 @@
   "f6ff5e3028be00c2": {
    "car": "カローラツーリング 車両番号3902",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T14:15+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
