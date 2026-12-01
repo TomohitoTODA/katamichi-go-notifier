@@ -1638,7 +1638,7 @@
   "cea6771a85ef339c": {
    "car": "ルーミー 車両番号 8072",
    "condition": "５人乗り 禁煙車（ﾉｰﾏﾙﾀｲﾔ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T17:35+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月3日",
