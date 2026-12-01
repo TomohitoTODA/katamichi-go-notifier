@@ -1500,6 +1500,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "bfbea7463e67b230": {
+   "car": "ミライース 車両番号5113",
+   "condition": "禁煙 4人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T15:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "調布店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 調布市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
+   "tel": "042-481-0100"
+  },
   "c01b9d8a01bc805c": {
    "car": "ヤリス 仙台501わ9331",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
