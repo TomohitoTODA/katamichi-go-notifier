@@ -450,6 +450,21 @@
    "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
    "tel": "045-620-0500"
   },
+  "34591b1c52cbd071": {
+   "car": "ヤリス 車両番号4961",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T13:25+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "八王子駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 八王子駅前店",
+   "tel": "042-648-0100"
+  },
   "391ee3c690a001a6": {
    "car": "フィールダー 弘前500わ418",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
