@@ -1095,6 +1095,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "8db67f83c44f45c5": {
+   "car": "ハリアーHV 登録番号7550",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T16:05+09:00",
+   "notified": false,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "立川駅南口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 立川市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
+   "tel": "042-523-0100"
+  },
   "8eaaba7a8fdb89fc": {
    "car": "カローラツーリングＨＶ 車両番号 2910",
    "condition": "禁煙 5人乗り スタッドレスタイヤ付",
