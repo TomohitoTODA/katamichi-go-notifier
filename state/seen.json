@@ -123,7 +123,7 @@
   "0e9a5f6e8d583cf8": {
    "car": "ヤリス 山形501わ0216",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-11-30T14:45+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
