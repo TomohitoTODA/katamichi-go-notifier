@@ -420,20 +420,20 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
-  "3bf88bb4cc8c9012": {
-   "car": "ルーミー 車両番号695",
-   "condition": "禁煙 5人乗り",
+  "3b57bc66498285d0": {
+   "car": "ヤリスクロスＨＶ 車両番号 3689",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
    "ended": false,
-   "first_seen": "2026-11-30T11:05+09:00",
+   "first_seen": "2026-12-01T10:55+09:00",
    "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "京都駅新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
    "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
-   "tel": "075-682-0800"
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
   },
   "40968f53edfb915d": {
    "car": "ヤリスHEV 車両番号1901",
@@ -554,21 +554,6 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
-  },
-  "498d7fc86db0997c": {
-   "car": "ヤリス 車両番号4540",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-11-30T11:05+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "東久留米駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 東久留米市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 東久留米駅前店",
-   "tel": "042-477-2100"
   },
   "5014650bfd83a335": {
    "car": "アクア 車両番号5407",
@@ -915,6 +900,21 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
+  "8da3e8e22f2a2f0e": {
+   "car": "ルーミー 車両番号695",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T10:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "8f05426c61ceb563": {
    "car": "ヤリス 青森501わ4093",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -944,6 +944,36 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-237-0100"
+  },
+  "96293c60f6efa130": {
+   "car": "ライズHEV 車両番号3974",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T10:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
+  "9753477e8110463d": {
+   "car": "ルーミー 車両番号692",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T10:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   },
   "981d603597c86e8b": {
    "car": "アルファード 車両番号3386",
@@ -1170,21 +1200,6 @@
    "start_shop": "トヨタレンタリース静岡 静岡新幹線口店",
    "tel": "0120-926-307"
   },
-  "b591610c66ee0b2c": {
-   "car": "シエンタHV 車両番号1632",
-   "condition": "禁煙 7人乗り スタッドレスタイヤ ジュニアシート",
-   "ended": true,
-   "first_seen": "2026-11-30T12:20+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "b613ffb217e5413e": {
    "car": "ヴォクシー 八戸300わ1745",
    "condition": "8人乗・禁煙車 スタッドレス",
@@ -1334,6 +1349,36 @@
    "start_place": "神奈川県 横浜市港北区",
    "start_shop": "トヨタレンタリース神奈川 新横浜駅前店",
    "tel": "045-439-5566"
+  },
+  "d0c6230979d77207": {
+   "car": "シエンタHV 車両番号 6130",
+   "condition": "禁煙 7人乗り スタッドレスタイヤ・ジュニアシート付",
+   "ended": false,
+   "first_seen": "2026-12-01T10:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
+  "d1ce783355f845b8": {
+   "car": "ヤリス 車両番号4540",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T10:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "東久留米駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 東久留米市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 東久留米駅前店",
+   "tel": "042-477-2100"
   },
   "d421b7ee50837751": {
    "car": "プロボックスバン 車両番号 4300",
