@@ -315,6 +315,21 @@
    "start_shop": "トヨタレンタリース大阪 心斎橋船場店",
    "tel": "06-6264-0100"
   },
+  "2181aefec67bf01d": {
+   "car": "カローラツーリング (スタッドレスタイヤ) 車両番号 7222",
+   "condition": "禁煙・5人乗り・チャイルドシート 1",
+   "ended": false,
+   "first_seen": "2026-12-01T14:20+09:00",
+   "notified": true,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "中目黒山手通り店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 目黒区",
+   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
+   "tel": "03-5725-3210"
+  },
   "23a32c72a1a09a3a": {
    "car": "カローラツーリング 車両番号0874",
    "condition": "禁煙 5人乗り",
@@ -524,6 +539,21 @@
    "start_place": "愛知県 岡崎市",
    "start_shop": "トヨタレンタリース愛知 ＪＲ岡崎駅西口店",
    "tel": "0120-001-319"
+  },
+  "3de124c76b8f06c8": {
+   "car": "シエンタ 車両番号7446",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T14:20+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "堀川店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 堀川店",
+   "tel": "075-813-8200"
   },
   "40968f53edfb915d": {
    "car": "ヤリスHEV 車両番号1901",
@@ -870,6 +900,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "6bc0eb50644ea074": {
+   "car": "カローラツーリング 車両番号2796",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T14:20+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "心斎橋船場店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 心斎橋船場店",
+   "tel": "06-6264-0100"
+  },
   "6bfd3b8e0fb1f8c2": {
    "car": "アルファード 車両番号0960",
    "condition": "禁煙・8人乗",
@@ -888,7 +933,7 @@
   "6e3785b4b9bd5b2d": {
    "car": "C-HR 車両番号3078",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T11:10+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
