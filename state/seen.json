@@ -330,6 +330,21 @@
    "start_shop": "トヨタレンタリース岩手 一関店",
    "tel": "019-606-3076"
   },
+  "27b25bb351c89986": {
+   "car": "ヤリス 車両番号 6554",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-01T11:55+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月4日",
+   "reserve_shop": "調布店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 調布市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
+   "tel": "042-481-0100"
+  },
   "290b01f66a2533bc": {
    "car": "カローラツーリング 仙台300わ8600",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
