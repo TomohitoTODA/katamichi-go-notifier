@@ -483,9 +483,9 @@
   "4257c6ebcc6e1464": {
    "car": "ツーリングＨＶ 車両番号1344",
    "condition": "禁煙・５人乗り・スタッドレス車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T12:25+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月1日 ～ 12月2日",
    "reserve_shop": "中目黒山手通り店",
    "return_area": "近畿",
