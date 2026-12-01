@@ -1578,7 +1578,7 @@
   "eb24bb63580178fb": {
    "car": "ヤリス 車両番号 8688",
    "condition": "禁煙車 5人乗",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-11-30T16:00+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
