@@ -210,6 +210,21 @@
    "start_shop": "トヨタレンタリース名古屋 三河安城新幹線口店",
    "tel": "0120-921-758"
   },
+  "17b5c082399a17f5": {
+   "car": "シエンタHEV 車両番号 7541",
+   "condition": "禁煙車 ７人乗 ハイブリッド スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-01T11:35+09:00",
+   "notified": false,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "17b63808ff8b1836": {
    "car": "プロボックスＨＶ 青森400わ2693",
    "condition": "禁煙 AT 2WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
