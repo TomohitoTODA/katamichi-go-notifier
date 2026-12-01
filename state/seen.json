@@ -1833,7 +1833,7 @@
   "e4e78095a2d54850": {
    "car": "カローラツーリングHV 山形300わ2138",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
