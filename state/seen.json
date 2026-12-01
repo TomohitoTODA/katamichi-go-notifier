@@ -495,6 +495,21 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
+  "397e3bab2e629f68": {
+   "car": "ヤリス 車両番号 7340",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T14:10+09:00",
+   "notified": false,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 岡崎市",
+   "start_shop": "トヨタレンタリース愛知 ＪＲ岡崎駅西口店",
+   "tel": "0120-001-319"
+  },
   "40968f53edfb915d": {
    "car": "ヤリスHEV 車両番号1901",
    "condition": "禁煙 5人乗り",
@@ -1439,6 +1454,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "c01b9d8a01bc805c": {
+   "car": "ヤリス 仙台501わ9331",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T14:10+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月4日",
+   "reserve_shop": "郡山駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
+   "tel": "024-939-0100"
   },
   "c079088cef3a2880": {
    "car": "カローラ 庄内300わ0509",
