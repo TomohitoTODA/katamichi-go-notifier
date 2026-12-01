@@ -348,7 +348,7 @@
   "23a32c72a1a09a3a": {
    "car": "カローラツーリング 車両番号0874",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T21:05+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
