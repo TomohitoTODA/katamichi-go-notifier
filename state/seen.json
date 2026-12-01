@@ -438,7 +438,7 @@
   "3d4a20b2ea97ab3c": {
    "car": "ライズ 車両番号8499",
    "condition": "禁煙5人乗り ｽﾀｯﾄﾞﾚｽ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T11:10+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
@@ -554,6 +554,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "4912dd2a375597ec": {
+   "car": "ノア 車両番号2943",
+   "condition": "禁煙車 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-01T11:15+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "堀川店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 堀川店",
+   "tel": "075-813-8200"
   },
   "49183e2d1d05385b": {
    "car": "ヤリス 車両番号 7310",
