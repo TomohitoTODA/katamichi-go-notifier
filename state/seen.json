@@ -1098,7 +1098,7 @@
   "8db67f83c44f45c5": {
    "car": "ハリアーHV 登録番号7550",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T16:05+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
