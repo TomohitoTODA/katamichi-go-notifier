@@ -543,7 +543,7 @@
   "3de124c76b8f06c8": {
    "car": "シエンタ 車両番号7446",
    "condition": "禁煙・7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T14:20+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
