@@ -213,7 +213,7 @@
   "17b5c082399a17f5": {
    "car": "シエンタHEV 車両番号 7541",
    "condition": "禁煙車 ７人乗 ハイブリッド スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T11:35+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
@@ -1005,6 +1005,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "8eaaba7a8fdb89fc": {
+   "car": "カローラツーリングＨＶ 車両番号 2910",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
+   "ended": false,
+   "first_seen": "2026-12-01T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "8f05426c61ceb563": {
    "car": "ヤリス 青森501わ4093",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1199,6 +1214,21 @@
    "start_place": "神奈川県 小田原市",
    "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
    "tel": "045-620-0500"
+  },
+  "ad99e7eacdfa18c8": {
+   "car": "カローラツーリング 車両番号 3023",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
+   "ended": false,
+   "first_seen": "2026-12-01T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月1日 ～ 12月3日",
+   "reserve_shop": "船堀駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 江戸川区",
+   "start_shop": "トヨタモビリティサービス 船堀駅前店",
+   "tel": "03-3804-4100"
   },
   "af4cc05b54e3fcd3": {
    "car": "ルーミー 登録番号1335",
