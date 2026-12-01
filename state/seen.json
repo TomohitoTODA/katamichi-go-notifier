@@ -318,9 +318,9 @@
   "2181aefec67bf01d": {
    "car": "カローラツーリング (スタッドレスタイヤ) 車両番号 7222",
    "condition": "禁煙・5人乗り・チャイルドシート 1",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-01T14:20+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
    "reserve_shop": "中目黒山手通り店",
    "return_area": "近畿",
