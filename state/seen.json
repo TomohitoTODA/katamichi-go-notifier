@@ -2118,9 +2118,9 @@
   "fbed24dc76e37d5a": {
    "car": "カローラツーリング 車両番号4148",
    "condition": "禁煙・５人乗り・スタッドレス車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T11:20+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月2日 ～ 12月3日",
    "reserve_shop": "品川高輪口店",
    "return_area": "近畿",
