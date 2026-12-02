@@ -768,7 +768,7 @@
   "5cbb1d692f6ed07e": {
    "car": "ヤリスHV 車両番号4435",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
@@ -1323,7 +1323,7 @@
   "9a22d13938ad020d": {
    "car": "アクア 車両番号5420",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T14:40+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
