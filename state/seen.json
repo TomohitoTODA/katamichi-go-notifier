@@ -1170,6 +1170,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "866f51f91d6ecb3e": {
+   "car": "アクア 車両番号5258",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-02T17:10+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "874321e9f850879b": {
    "car": "ヤリス 車両番号 6687",
    "condition": "禁煙・5人乗り",
