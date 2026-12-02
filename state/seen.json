@@ -978,7 +978,7 @@
   "72bdffb23767a005": {
    "car": "ヤリス 車両番号4540",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T11:50+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
