@@ -1938,7 +1938,7 @@
   "e0870aff33c8473f": {
    "car": "カローラツーリングHV 仙台300わ6302",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月3日",
