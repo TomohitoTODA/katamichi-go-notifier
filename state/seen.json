@@ -483,7 +483,7 @@
   "2cb2639608ef3b4e": {
    "car": "ヤリスＨＶ 八戸500わ9675",
    "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T10:05+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月8日",
@@ -858,7 +858,7 @@
   "562a6c02bd78e2eb": {
    "car": "シエンタ 車両番号7387",
    "condition": "禁煙・7人乗り・スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:05+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
@@ -1248,7 +1248,7 @@
   "78e682c718fa1d8e": {
    "car": "アクア 車両番号9071",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:10+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
