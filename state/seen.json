@@ -1038,9 +1038,9 @@
   "7e2f5df9f3f7b63b": {
    "car": "ヤリスHV 車輛番号 2030",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T13:20+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
    "reserve_shop": "御殿場駅前店",
    "return_area": "近畿",
@@ -1788,7 +1788,7 @@
   "d920db94555404de": {
    "car": "ハイエース 登録番号1174",
    "condition": "禁煙 6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T11:55+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
