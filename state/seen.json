@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "07f0ed11cbd70a75": {
    "car": "ヤリス 車両番号 432",
@@ -739,7 +738,7 @@
   "58403296af9fcecc": {
    "car": "ヤリス 車両番号0293",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
