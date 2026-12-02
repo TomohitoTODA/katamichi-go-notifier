@@ -1233,7 +1233,7 @@
   "78156f7aaf25943e": {
    "car": "アルファード 登録番号9435",
    "condition": "禁煙 8人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:05+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
