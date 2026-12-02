@@ -348,7 +348,7 @@
   "29cc62328df58af7": {
    "car": "ノア 車両番号6319",
    "condition": "禁煙 8人乗り チャイルドシート",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-02T12:10+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
