@@ -318,7 +318,7 @@
   "2804d82c8ecc93aa": {
    "car": "ノア 車両番号3722",
    "condition": "禁煙8人乗り ｽﾀｯﾄﾞﾚｽ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
