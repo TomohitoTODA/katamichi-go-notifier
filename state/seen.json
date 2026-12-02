@@ -720,21 +720,6 @@
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
   },
-  "5b07262f58f08531": {
-   "car": "ハイエースバン 車両番号 1127",
-   "condition": "禁煙・3/6/9人乗り",
-   "ended": true,
-   "first_seen": "2026-12-02T11:30+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 安城市",
-   "start_shop": "トヨタレンタリース名古屋 三河安城新幹線口店",
-   "tel": "0120-921-758"
-  },
   "5c0349b9fa9fddec": {
    "car": "アルファード 車両番号4124",
    "condition": "禁煙・8人乗",
