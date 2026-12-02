@@ -945,6 +945,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "6d3595c5540b9ec2": {
+   "car": "カローラツーリング 車両番号 8216",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-02T18:00+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "6d4dd29364e58646": {
    "car": "ノアHEV 車両番号676",
    "condition": "禁煙 8人乗り",
