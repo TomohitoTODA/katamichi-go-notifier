@@ -933,7 +933,7 @@
   "6d3595c5540b9ec2": {
    "car": "カローラツーリング 車両番号 8216",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T18:00+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
