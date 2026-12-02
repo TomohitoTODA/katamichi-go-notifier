@@ -918,7 +918,7 @@
   "6d4dd29364e58646": {
    "car": "ノアHEV 車両番号676",
    "condition": "禁煙 8人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-02T12:00+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
