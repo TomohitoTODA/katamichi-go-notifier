@@ -1788,7 +1788,7 @@
   "d0c6230979d77207": {
    "car": "シエンタHV 車両番号 6130",
    "condition": "禁煙 7人乗り スタッドレスタイヤ・ジュニアシート付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
