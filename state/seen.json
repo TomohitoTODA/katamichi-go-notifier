@@ -1890,6 +1890,21 @@
    "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
    "tel": "03-5725-3210"
   },
+  "d920db94555404de": {
+   "car": "ハイエース 登録番号1174",
+   "condition": "禁煙 6人乗り",
+   "ended": false,
+   "first_seen": "2026-12-02T11:55+09:00",
+   "notified": false,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
+  },
   "dc2ec0c69434a6bc": {
    "car": "カローラツーリング 車両番号2165",
    "condition": "禁煙 5人乗り",
