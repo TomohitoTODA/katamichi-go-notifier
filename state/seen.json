@@ -498,7 +498,7 @@
   "3de124c76b8f06c8": {
    "car": "シエンタ 車両番号7446",
    "condition": "禁煙・7人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
@@ -1034,6 +1034,21 @@
    "start_place": "東京都 中央区",
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
+  },
+  "79829858ecbccf6a": {
+   "car": "カローラツーリング 車両番号 1609",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-02T14:00+09:00",
+   "notified": true,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "本郷三丁目駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 文京区",
+   "start_shop": "トヨタモビリティサービス 本郷三丁目駅前店",
+   "tel": "03-3817-7100"
   },
   "7e2f5df9f3f7b63b": {
    "car": "ヤリスHV 車輛番号 2030",
