@@ -1470,21 +1470,6 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
-  "b4e5a7a3ec8560f3": {
-   "car": "ハイエースバン 登録番号1174",
-   "condition": "喫煙6人乗り",
-   "ended": false,
-   "first_seen": "2026-12-02T08:35+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 12月1日",
-   "reserve_shop": "八丁堀店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 中央区",
-   "start_shop": "トヨタモビリティサービス 八丁堀店",
-   "tel": "03-3555-8100"
-  },
   "b57d4aef3be96e70": {
    "car": "ヤリスHV 車両番号7536",
    "condition": "禁煙 5人乗り",
