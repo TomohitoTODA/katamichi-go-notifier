@@ -108,7 +108,7 @@
   "10e05cfc68de24ab": {
    "car": "ノア車両番号3883",
    "condition": "禁煙・8名乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年11月30日 ～ 12月2日",
