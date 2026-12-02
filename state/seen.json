@@ -348,7 +348,7 @@
   "29cc62328df58af7": {
    "car": "ノア 車両番号6319",
    "condition": "禁煙 8人乗り チャイルドシート",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:10+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
@@ -704,21 +704,6 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
-  },
-  "58403296af9fcecc": {
-   "car": "ヤリス 車両番号0293",
-   "condition": "禁煙車 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-02T08:35+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
   },
   "5c0349b9fa9fddec": {
    "car": "アルファード 車両番号4124",
@@ -1079,21 +1064,6 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
-  },
-  "7f26414897153510": {
-   "car": "ヤリス 登録番号9753",
-   "condition": "禁煙車 5人乗 スタッドレス付",
-   "ended": true,
-   "first_seen": "2026-12-02T08:35+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
   },
   "7f8dceb0cfea1224": {
    "car": "ノアHEV 車両番号1920",
@@ -1784,21 +1754,6 @@
    "start_place": "東京都 東村山市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 東村山駅前店",
    "tel": "042-390-0100"
-  },
-  "cec62f3be2dd2eb3": {
-   "car": "ヤリス 登録番号8840",
-   "condition": "禁煙車 5人乗",
-   "ended": true,
-   "first_seen": "2026-12-02T08:35+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
   },
   "cf8631e6180b2815": {
    "car": "ヤリスHEV 車両番号1654",
