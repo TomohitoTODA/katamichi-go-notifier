@@ -918,7 +918,7 @@
   "6d4dd29364e58646": {
    "car": "ノアHEV 車両番号676",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:00+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
@@ -1758,7 +1758,7 @@
   "cdaa59d29dd3727e": {
    "car": "ヤリスＨＶ 車両番号7414",
    "condition": "禁煙・5人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T15:15+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
