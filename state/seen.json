@@ -375,6 +375,21 @@
    "start_shop": "トヨタモビリティサービス 赤羽駅前店",
    "tel": "03-3902-5766"
   },
+  "29dc3d515b2aec26": {
+   "car": "シエンタHV 車両番号2989",
+   "condition": "禁煙・7人乗り・スタッド",
+   "ended": false,
+   "first_seen": "2026-12-02T15:05+09:00",
+   "notified": false,
+   "period": "2026年12月2日 ～ 12月4日",
+   "reserve_shop": "りんくうタウン駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 泉佐野市",
+   "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
+   "tel": "072-463-0100"
+  },
   "2cb2639608ef3b4e": {
    "car": "ヤリスＨＶ 八戸500わ9675",
    "condition": "5人乗・禁煙・スタッドレス装着",
@@ -588,7 +603,7 @@
   "444b1c87e3dbd937": {
    "car": "ノア 車両番号4890",
    "condition": "禁煙・8人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T08:35+09:00",
    "notified": false,
    "period": "2026年11月29日 ～ 12月1日",
