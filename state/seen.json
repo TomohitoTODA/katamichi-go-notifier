@@ -1518,7 +1518,7 @@
   "a696343743ec00b0": {
    "car": "ヤリスＨＶ 車両番号7627",
    "condition": "禁煙・5人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:05+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
@@ -2133,7 +2133,7 @@
   "e2eaa906cae65b7b": {
    "car": "カローラツーリング 車両番号0897",
    "condition": "禁煙・5人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T12:00+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
