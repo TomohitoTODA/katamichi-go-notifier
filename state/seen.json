@@ -600,6 +600,21 @@
    "start_shop": "トヨタモビリティサービス 池袋東口店",
    "tel": "03-3987-2906"
   },
+  "507721d371aef4e5": {
+   "car": "アルファードHEV 車両番号 3421",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T16:50+09:00",
+   "notified": true,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "51a7034158df6aec": {
    "car": "シエンタHV 青森501わ3128",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -885,21 +900,6 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
-  "77d7bb449175dc69": {
-   "car": "カローラスポーツHV2660",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
-  },
   "78156f7aaf25943e": {
    "car": "アルファード 登録番号9435",
    "condition": "禁煙 8人乗り スタッドレス",
@@ -989,21 +989,6 @@
    "start_place": "静岡県 御殿場市",
    "start_shop": "トヨタレンタリース静岡 御殿場駅前店",
    "tel": "0550-81-0100"
-  },
-  "7f8dceb0cfea1224": {
-   "car": "ノアHEV 車両番号1920",
-   "condition": "禁煙 8人乗り",
-   "ended": false,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
   },
   "7ffc5042b843b7b0": {
    "car": "アルファード 宮城300わ7722",
@@ -1814,6 +1799,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "d32f220b78410c92": {
+   "car": "ハリアー 車両番号 9668",
+   "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
+   "ended": false,
+   "first_seen": "2026-12-03T16:50+09:00",
+   "notified": true,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "品川高輪口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 港区",
+   "start_shop": "トヨタモビリティサービス 品川高輪口店",
+   "tel": "03-3473-5021"
   },
   "d920db94555404de": {
    "car": "ハイエース 登録番号1174",
