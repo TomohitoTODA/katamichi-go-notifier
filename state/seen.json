@@ -453,7 +453,7 @@
   "3b5e4a4b07212a5e": {
    "car": "RAV4 青森300わ3100",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T14:50+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月9日",
@@ -524,36 +524,6 @@
    "start_place": "大阪府 泉佐野市",
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
-  },
-  "4257c6ebcc6e1464": {
-   "car": "ツーリングＨＶ 車両番号1344",
-   "condition": "禁煙・５人乗り・スタッドレス車",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月2日",
-   "reserve_shop": "中目黒山手通り店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース新大阪",
-   "start_area": "関東",
-   "start_place": "東京都 目黒区",
-   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
-   "tel": "03-5725-3210"
-  },
-  "434fc12d961432ff": {
-   "car": "ヤリス 車輛番号 6229",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年11月30日 ～ 12月2日",
-   "reserve_shop": "御殿場駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "静岡県 御殿場市",
-   "start_shop": "トヨタレンタリース静岡 御殿場駅前店",
-   "tel": "0550-81-0100"
   },
   "4912dd2a375597ec": {
    "car": "ノア 車両番号2943",
