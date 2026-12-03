@@ -1683,7 +1683,7 @@
   "d920db94555404de": {
    "car": "ハイエース 登録番号1174",
    "condition": "禁煙 6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
