@@ -960,6 +960,21 @@
    "start_shop": "トヨタモビリティサービス 本郷三丁目駅前店",
    "tel": "03-3817-7100"
   },
+  "7c8ec76975076a7e": {
+   "car": "カローラツーリング 車両番号2798",
+   "condition": "禁煙・5人乗り ノーマル",
+   "ended": false,
+   "first_seen": "2026-12-03T15:45+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "静岡新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 静岡市",
+   "start_shop": "トヨタレンタリース静岡 静岡新幹線口店",
+   "tel": "0120-926-307"
+  },
   "7e2f5df9f3f7b63b": {
    "car": "ヤリスHV 車輛番号 2030",
    "condition": "禁煙 5人乗り",
