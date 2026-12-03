@@ -195,6 +195,21 @@
    "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
    "tel": "022-213-0100"
   },
+  "18163fba79a8a5c6": {
+   "car": "カローラHV 八戸300わ1890",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-03T16:55+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月10日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "岩手県 二戸市",
+   "start_shop": "トヨタレンタリース岩手 二戸駅新幹線口店",
+   "tel": "019-606-3076"
+  },
   "19aa594304c4eacf": {
    "car": "アクア 車両番号9116",
    "condition": "禁煙・5人乗り・ノーマル",
@@ -555,6 +570,21 @@
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
   },
+  "482741df3c34334b": {
+   "car": "カローラツーリング 車両番号 7936",
+   "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
+   "ended": false,
+   "first_seen": "2026-12-03T16:55+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "成田空港店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "49183e2d1d05385b": {
    "car": "ヤリス 車両番号 7310",
    "condition": "禁煙・5人乗り",
@@ -600,12 +630,27 @@
    "start_shop": "トヨタモビリティサービス 池袋東口店",
    "tel": "03-3987-2906"
   },
+  "4fffc85bb6da4575": {
+   "car": "フィールダー 八戸500わ9155",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-03T16:55+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月10日",
+   "reserve_shop": "新幹線古川駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "宮城県 大崎市",
+   "start_shop": "トヨタレンタリース宮城 新幹線古川駅前店",
+   "tel": "0229-23-0100"
+  },
   "507721d371aef4e5": {
    "car": "アルファードHEV 車両番号 3421",
    "condition": "禁煙・7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:50+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
    "reserve_shop": "羽田空港（国内線）店",
    "return_area": "近畿",
@@ -749,6 +794,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "67ad15ceb9c34347": {
+   "car": "カローラHV 青森300わ2778",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-03T16:55+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月10日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "岩手県 盛岡市",
+   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
+   "tel": "019-606-3076"
   },
   "68ad0c5a7c595f97": {
    "car": "シエンタHV 車両番号7692",
