@@ -1638,7 +1638,7 @@
   "b629ad359b117068": {
    "car": "ヤリスＨＶ 車両番号5499",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T15:50+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
