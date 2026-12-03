@@ -1560,21 +1560,6 @@
    "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
    "tel": "045-228-0100"
   },
-  "ad99e7eacdfa18c8": {
-   "car": "カローラツーリング 車両番号 3023",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "船堀駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 江戸川区",
-   "start_shop": "トヨタモビリティサービス 船堀駅前店",
-   "tel": "03-3804-4100"
-  },
   "add7a079341c3c71": {
    "car": "アクア いわき500わ4674",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付",
@@ -1799,21 +1784,6 @@
    "start_place": "山形県 米沢市",
    "start_shop": "トヨタレンタリース山形 米沢駅前店",
    "tel": "0238-26-0100"
-  },
-  "c170cff86b33134b": {
-   "car": "ヤリス 車両番号9754",
-   "condition": "禁煙車 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
   },
   "c318143f1c6dda15": {
    "car": "ルーミー 車両番号0896",
