@@ -15,21 +15,6 @@
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
   },
-  "05a0af52a648abd4": {
-   "car": "ノア 車両番号山形300わ1989",
-   "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 8人乗り",
-   "ended": false,
-   "first_seen": "2026-12-03T10:20+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "仙台駅西口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース山形",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
-   "tel": "022-213-0100"
-  },
   "083e1926edeabf16": {
    "car": "ヤリスHV 山形501わ0300",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
@@ -134,6 +119,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
+  },
+  "10f64a5b3e959962": {
+   "car": "ノア 車両番号山形300わ1989",
+   "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T11:20+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "仙台駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 卸町店",
+   "tel": "022-213-0100"
   },
   "139a6874386b5c89": {
    "car": "ルーミー 車両番号 992",
