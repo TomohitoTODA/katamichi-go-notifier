@@ -1,5 +1,20 @@
 {
  "seen": {
+  "01472fefc5542842": {
+   "car": "ヤリス 車両番号 718",
+   "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-03T09:10+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "横浜駅中央西口店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市神奈川区",
+   "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
+   "tel": "045-314-0100"
+  },
   "07f0ed11cbd70a75": {
    "car": "ヤリス 車両番号 432",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
@@ -1983,7 +1998,7 @@
   "f08369904c55e19e": {
    "car": "シエンタHV 八戸501わ229",
    "condition": "7人乗・禁煙・スタッドレス装着",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月8日",
