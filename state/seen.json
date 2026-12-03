@@ -1653,7 +1653,7 @@
   "d0a0a9b9a50129cd": {
    "car": "アルファード 車両番号2374",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
