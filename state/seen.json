@@ -933,7 +933,7 @@
   "7c8ec76975076a7e": {
    "car": "カローラツーリング 車両番号2798",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T15:45+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
