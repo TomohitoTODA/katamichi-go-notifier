@@ -1248,9 +1248,9 @@
   "9059636e738907c1": {
    "car": "アルファードHV 車両番号4791",
    "condition": "禁煙・８人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T17:00+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月3日 ～ 12月4日",
    "reserve_shop": "船堀駅前店",
    "return_area": "近畿",
@@ -1593,7 +1593,7 @@
   "b061326b339a1311": {
    "car": "タウンエースバン 登録番号4396",
    "condition": "禁煙 5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
