@@ -813,7 +813,7 @@
   "71704de322406f3c": {
    "car": "カローラツーリング 車両番号 5499",
    "condition": "５人乗り 禁煙車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:35+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月6日",
