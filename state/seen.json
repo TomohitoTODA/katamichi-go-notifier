@@ -1803,7 +1803,7 @@
   "dd055fe7396cc650": {
    "car": "ヤリス 車両番号 9285",
    "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T10:45+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
