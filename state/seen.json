@@ -795,21 +795,6 @@
    "start_shop": "トヨタレンタリース静岡 富士山静岡空港店",
    "tel": "0120-921695"
   },
-  "62ee4727a74787a6": {
-   "car": "ルーミー いわき500わ3739",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-03T17:55+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "仙台新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース福島",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
-   "tel": "022-291-0100"
-  },
   "64263896fa89fc06": {
    "car": "ルーミー 白河500わ0616",
    "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
@@ -1064,6 +1049,21 @@
    "start_place": "東京都 文京区",
    "start_shop": "トヨタモビリティサービス 本郷三丁目駅前店",
    "tel": "03-3817-7100"
+  },
+  "7bc5a0dbec386423": {
+   "car": "ルーミー いわき500わ3739",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-03T19:20+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月4日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
   },
   "7c8ec76975076a7e": {
    "car": "カローラツーリング 車両番号2798",
