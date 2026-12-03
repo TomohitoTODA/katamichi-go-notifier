@@ -1,20 +1,5 @@
 {
  "seen": {
-  "006cbaa547c5dfc0": {
-   "car": "ミライース 車両番号山形580わ4685",
-   "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 4人乗り",
-   "ended": false,
-   "first_seen": "2026-12-03T10:15+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "仙台駅東口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース山形",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
-   "tel": "022-293-0100"
-  },
   "01472fefc5542842": {
    "car": "ヤリス 車両番号 718",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
@@ -1874,6 +1859,21 @@
    "start_place": "東京都 中央区",
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
+  },
+  "d97d2ad6503f8d02": {
+   "car": "ミライース 車両番号山形580わ4685",
+   "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 4人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T10:40+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 卸町店",
+   "tel": "022-293-0100"
   },
   "da6bd52be919f2d9": {
    "car": "ヤリスHEV 車両番号1000",
