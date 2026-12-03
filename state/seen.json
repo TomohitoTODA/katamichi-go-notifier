@@ -573,7 +573,7 @@
   "482741df3c34334b": {
    "car": "カローラツーリング 車両番号 7936",
    "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-03T16:55+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
