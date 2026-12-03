@@ -1,5 +1,20 @@
 {
  "seen": {
+  "006cbaa547c5dfc0": {
+   "car": "ミライース 車両番号山形580わ4685",
+   "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 4人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T10:15+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
+   "tel": "022-293-0100"
+  },
   "01472fefc5542842": {
    "car": "ヤリス 車両番号 718",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
@@ -240,21 +255,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "2007ebf7b19254aa": {
-   "car": "アクア 車両番号4792",
-   "condition": "ｽﾀｯﾄﾞﾚｽ/5人乗/4WD/禁煙/ナビ/ETC",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "仙台空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース岩手",
-   "start_area": "東北",
-   "start_place": "宮城県 岩沼市",
-   "start_shop": "トヨタレンタリース宮城 仙台空港店",
-   "tel": "0223-22-0100"
-  },
   "2181aefec67bf01d": {
    "car": "カローラツーリング (スタッドレスタイヤ) 車両番号 7222",
    "condition": "禁煙・5人乗り・チャイルドシート 1",
@@ -329,21 +329,6 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
-  },
-  "290b01f66a2533bc": {
-   "car": "カローラツーリング 仙台300わ8600",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 12月2日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
   },
   "29cc62328df58af7": {
    "car": "ノア 車両番号6319",
@@ -2069,6 +2054,21 @@
    "start_place": "東京都 港区",
    "start_shop": "トヨタモビリティサービス 品川高輪口店",
    "tel": "03-3473-5021"
+  },
+  "f4fab55c583ad8bf": {
+   "car": "アルファード 車両番号山形300わ1892",
+   "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T10:15+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
+   "tel": "022-293-0100"
   },
   "f6ff5e3028be00c2": {
    "car": "カローラツーリング 車両番号3902",
