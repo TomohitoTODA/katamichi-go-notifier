@@ -243,9 +243,9 @@
   "1a42e7100e7060fa": {
    "car": "ノアHEV 車両番号 9457",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
    "reserve_shop": "三島新幹線口店",
    "return_area": "近畿",
