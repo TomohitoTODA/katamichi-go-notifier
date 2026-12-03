@@ -495,6 +495,21 @@
    "start_shop": "トヨタレンタリース愛知 ＪＲ岡崎駅西口店",
    "tel": "0120-001-319"
   },
+  "3cc5c55114e11fd1": {
+   "car": "ヤリス 宮城502わ4483",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T10:45+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月6日",
+   "reserve_shop": "福島駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース福島 福島駅前店",
+   "tel": "024-524-0100"
+  },
   "3de124c76b8f06c8": {
    "car": "シエンタ 車両番号7446",
    "condition": "禁煙・7人乗り",
@@ -1890,6 +1905,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
   },
+  "dd055fe7396cc650": {
+   "car": "ヤリス 車両番号 9285",
+   "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-03T10:45+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "八幡店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "中部",
+   "start_place": "静岡県 静岡市",
+   "start_shop": "トヨタレンタリース静岡 八幡店",
+   "tel": "0120-0100-43"
+  },
   "dd324e5a10826d5c": {
    "car": "ヤリス 車両番号 3912",
    "condition": "ナビ・ＥＴＣ車載器・禁煙・5人乗り・スタッドレス",
@@ -1998,7 +2028,7 @@
   "e8a66830ec6b9cb1": {
    "car": "ライズ 車両番号 8870",
    "condition": "５人乗り 禁煙車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T10:10+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月6日",
