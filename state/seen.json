@@ -18,7 +18,7 @@
   "03ccf73a70fb6fc7": {
    "car": "ノア 車両番号2943",
    "condition": "禁煙車 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:05+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
