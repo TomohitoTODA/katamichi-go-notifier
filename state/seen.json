@@ -975,21 +975,6 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
-  "78156f7aaf25943e": {
-   "car": "アルファード 登録番号9435",
-   "condition": "禁煙 8人乗り スタッドレス",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月2日 ～ 12月4日",
-   "reserve_shop": "なんばターミナル店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
-   "tel": "06-6647-0100"
-  },
   "78e682c718fa1d8e": {
    "car": "アクア 車両番号9071",
    "condition": "禁煙 5人乗り",
@@ -2279,21 +2264,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
-  },
-  "fe06976e8353f638": {
-   "car": "ルーミー 登録番号1335",
-   "condition": "禁煙車 5人乗 スマホ連動ナビ",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月2日 ～ 12月4日",
-   "reserve_shop": "なんばターミナル店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
-   "tel": "06-6647-0100"
   },
   "fff8ad5e01c0085d": {
    "car": "ハリアーHV 車輛番号 9119",
