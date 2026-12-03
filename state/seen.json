@@ -993,7 +993,7 @@
   "842b3ac8fbbd7ab8": {
    "car": "アクア 郡山500わ3868",
    "condition": "禁煙 AT スタッドレス ETC ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月4日",
@@ -1323,7 +1323,7 @@
   "a85f9545622b011a": {
    "car": "ライトエースV 車両番号351",
    "condition": "喫煙 2/5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T12:15+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
@@ -1650,10 +1650,25 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "d0ebfe524f199ff0": {
+   "car": "ヤリス 車輛番号 6402",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T13:10+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "d920db94555404de": {
    "car": "ハイエース 登録番号1174",
    "condition": "禁煙 6人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
