@@ -1878,9 +1878,9 @@
   "d32f220b78410c92": {
    "car": "ハリアー 車両番号 9668",
    "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:50+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
    "reserve_shop": "品川高輪口店",
    "return_area": "近畿",
