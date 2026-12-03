@@ -75,6 +75,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "104cff2972383ce8": {
+   "car": "タウンエースバン 登録番号4384",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T16:30+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "中目黒山手通り店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 目黒区",
+   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
+   "tel": "03-5725-3210"
+  },
   "10f64a5b3e959962": {
    "car": "ノア 車両番号山形300わ1989",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 8人乗り",
@@ -528,7 +543,7 @@
   "40c2a2749eaf00e4": {
    "car": "カローラツーリングＨＶ 車両番号2985",
    "condition": "禁煙・5人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T14:40+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
@@ -644,6 +659,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
+  },
+  "58f0fb4afc5ac053": {
+   "car": "アクア 4674",
+   "condition": "A/T・4WD・禁煙・ナビ付・ETC付",
+   "ended": false,
+   "first_seen": "2026-12-03T16:30+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
   },
   "5cbb1d692f6ed07e": {
    "car": "ヤリスHV 車両番号4435",
