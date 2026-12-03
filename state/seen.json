@@ -840,6 +840,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 東久留米駅前店",
    "tel": "042-477-2100"
   },
+  "751ea910dee3492f": {
+   "car": "アルファードHV 青森300わ2843",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-03T15:00+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月10日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "岩手県 盛岡市",
+   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
+   "tel": "019-606-3076"
+  },
   "76000238ca5c7a3c": {
    "car": "シエンタHV 白河500わ1009",
    "condition": "7人 ｽﾀｯﾄﾞﾚｽ 禁煙",
@@ -1228,6 +1243,21 @@
    "start_area": "東北",
    "start_place": "岩手県 二戸市",
    "start_shop": "トヨタレンタリース岩手 二戸駅新幹線口店",
+   "tel": "019-606-3076"
+  },
+  "9f75ecbcebb16d46": {
+   "car": "ハイエースGC 青森300わ3284",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-03T15:00+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月10日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "岩手県 盛岡市",
+   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
   "a02f11a43cb9052a": {
