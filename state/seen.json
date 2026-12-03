@@ -573,7 +573,7 @@
   "482741df3c34334b": {
    "car": "カローラツーリング 車両番号 7936",
    "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:55+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
@@ -1199,6 +1199,21 @@
    "start_place": "岩手県 一関市",
    "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
    "tel": "019-606-3076"
+  },
+  "9059636e738907c1": {
+   "car": "アルファードHV 車両番号4791",
+   "condition": "禁煙・８人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T17:00+09:00",
+   "notified": true,
+   "period": "2026年12月3日 ～ 12月4日",
+   "reserve_shop": "船堀駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 江戸川区",
+   "start_shop": "トヨタモビリティサービス 船堀駅前店",
+   "tel": "03-3804-4100"
   },
   "9767750f338ed4fc": {
    "car": "ヤリス 宮城502わ5477",
