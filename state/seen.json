@@ -300,21 +300,6 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
-  "29cc62328df58af7": {
-   "car": "ノア 車両番号6319",
-   "condition": "禁煙 8人乗り チャイルドシート",
-   "ended": true,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月2日 ～ 12月4日",
-   "reserve_shop": "赤羽駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 北区",
-   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
-   "tel": "03-3902-5766"
-  },
   "29dc3d515b2aec26": {
    "car": "シエンタHV 車両番号2989",
    "condition": "禁煙・7人乗り・スタッド",
@@ -1425,6 +1410,21 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
+  "b0d6ca09c6b693a6": {
+   "car": "プロボックスバン 車輛番号 6068",
+   "condition": "喫煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T13:05+09:00",
+   "notified": true,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "浜松新幹線口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "静岡県 浜松市",
+   "start_shop": "トヨタレンタリース静岡 浜松新幹線口店",
+   "tel": "0120-926-317"
+  },
   "b421dabc8a22cb06": {
    "car": "タウンエースV 青森400わ3133",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1830,6 +1830,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "ef47d20b840b3640": {
+   "car": "ハリアーHV 車輛番号 1718",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T13:05+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "f08369904c55e19e": {
    "car": "シエンタHV 八戸501わ229",
    "condition": "7人乗・禁煙・スタッドレス装着",
@@ -1844,6 +1859,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
+  },
+  "f11f7d4fd981379d": {
+   "car": "アクア 車輛番号 8464",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T13:05+09:00",
+   "notified": true,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "熱海駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "静岡県 熱海市",
+   "start_shop": "トヨタレンタリース静岡 熱海駅前店",
+   "tel": "0120-926-325"
   },
   "f4fab55c583ad8bf": {
    "car": "アルファード 車両番号山形300わ1892",
