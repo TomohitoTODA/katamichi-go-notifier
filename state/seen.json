@@ -198,7 +198,7 @@
   "1b2b8768bcb7b5c0": {
    "car": "シエンタHV 車両番号6139",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T12:15+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
