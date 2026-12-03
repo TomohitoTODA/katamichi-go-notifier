@@ -1383,7 +1383,7 @@
   "a73279a72593d49b": {
    "car": "カローラツーリングＨＶ 車両番号4923",
    "condition": "禁煙・5人乗り・ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
