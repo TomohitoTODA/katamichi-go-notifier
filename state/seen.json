@@ -255,6 +255,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "206d3d8bace25a5f": {
+   "car": "ヤリス 車両番号3581",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T11:25+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "2181aefec67bf01d": {
    "car": "カローラツーリング (スタッドレスタイヤ) 車両番号 7222",
    "condition": "禁煙・5人乗り・チャイルドシート 1",
@@ -648,7 +663,7 @@
   "4f1e16bd7222bbe2": {
    "car": "カローラHV 仙台300わ6902",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T10:30+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
@@ -858,7 +873,7 @@
   "6bc0eb50644ea074": {
    "car": "カローラツーリング 車両番号2796",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
