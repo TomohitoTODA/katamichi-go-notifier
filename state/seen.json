@@ -933,7 +933,7 @@
   "76000238ca5c7a3c": {
    "car": "シエンタHV 白河500わ1009",
    "condition": "7人 ｽﾀｯﾄﾞﾚｽ 禁煙",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月3日",
