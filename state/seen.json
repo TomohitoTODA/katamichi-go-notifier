@@ -1908,7 +1908,7 @@
   "d0ebfe524f199ff0": {
    "car": "ヤリス 車輛番号 6402",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T13:10+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
