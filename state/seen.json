@@ -1980,6 +1980,21 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
+  "e8a66830ec6b9cb1": {
+   "car": "ライズ 車両番号 8870",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-03T10:10+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月6日",
+   "reserve_shop": "町田店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 町田市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 町田店",
+   "tel": "042-725-0140"
+  },
   "ed51619fb9f5cdb6": {
    "car": "ヴォクシー 仙台300わ8484",
    "condition": "禁煙 AT ナビ・ETC付き 8人乗り",
