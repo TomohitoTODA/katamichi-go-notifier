@@ -1563,7 +1563,7 @@
   "add7a079341c3c71": {
    "car": "アクア いわき500わ4674",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:35+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
