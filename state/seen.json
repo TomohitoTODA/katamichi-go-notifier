@@ -15,6 +15,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
   },
+  "03ccf73a70fb6fc7": {
+   "car": "ノア 車両番号2943",
+   "condition": "禁煙車 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-03T16:05+09:00",
+   "notified": false,
+   "period": "2026年12月3日 ～ 12月5日",
+   "reserve_shop": "堀川店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 堀川店",
+   "tel": "075-813-8200"
+  },
   "0d1553cad0bca30d": {
    "car": "ヤリスクロスＨＶ 車両番号 3689",
    "condition": "禁煙 5人乗り スタッドレスタイヤ付",
@@ -524,21 +539,6 @@
    "start_place": "大阪府 泉佐野市",
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
-  },
-  "4912dd2a375597ec": {
-   "car": "ノア 車両番号2943",
-   "condition": "禁煙車 8人乗り",
-   "ended": false,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "堀川店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 堀川店",
-   "tel": "075-813-8200"
   },
   "49183e2d1d05385b": {
    "car": "ヤリス 車両番号 7310",
