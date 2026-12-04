@@ -60,6 +60,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "093e577a7caf274f": {
+   "car": "カローラツーリング 登録番号3663",
+   "condition": "禁煙5人乗り スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-04T15:25+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
+  },
   "0a498612fe7a8be9": {
    "car": "プリウス 宮城300わ5718",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -870,6 +885,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "68a0c77bccc37936": {
+   "car": "ヤリス 仙台501わ9833",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T15:25+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月7日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "68ad0c5a7c595f97": {
    "car": "シエンタHV 車両番号7692",
    "condition": "禁煙・7人乗り・ノーマル",
@@ -974,6 +1004,21 @@
    "start_place": "福島県 西白河郡西郷村",
    "start_shop": "トヨタレンタリース新福島 新白河駅新幹線口店",
    "tel": "0248-21-0100"
+  },
+  "6ffbe2409d93e1f5": {
+   "car": "ヤリス 登録番号9764",
+   "condition": "禁煙5人乗り スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-04T15:25+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "71704de322406f3c": {
    "car": "カローラツーリング 車両番号 5499",
