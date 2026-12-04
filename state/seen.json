@@ -618,7 +618,7 @@
   "50e565ca5dcad052": {
    "car": "ノア 車輛番号 0729",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T12:15+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
