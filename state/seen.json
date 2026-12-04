@@ -963,7 +963,7 @@
   "6ffbe2409d93e1f5": {
    "car": "ヤリス 登録番号9764",
    "condition": "禁煙5人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
