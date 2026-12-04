@@ -1050,6 +1050,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 東久留米駅前店",
    "tel": "042-477-2100"
   },
+  "73fad87732643d72": {
+   "car": "ヤリス 車両番号3692",
+   "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
+   "ended": false,
+   "first_seen": "2026-12-05T08:55+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース岩手",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "751ea910dee3492f": {
    "car": "アルファードHV 青森300わ2843",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1098,7 +1113,7 @@
   "7c8ec76975076a7e": {
    "car": "カローラツーリング 車両番号2798",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
