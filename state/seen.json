@@ -1353,7 +1353,7 @@
   "a85f9545622b011a": {
    "car": "ライトエースV 車両番号351",
    "condition": "喫煙 2/5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
