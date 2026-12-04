@@ -2010,6 +2010,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 町田店",
    "tel": "042-725-0140"
   },
+  "eb14b7063b7bf85b": {
+   "car": "アルファード 車両番号 4538",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T16:35+09:00",
+   "notified": true,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "池袋東口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 豊島区",
+   "start_shop": "トヨタモビリティサービス 池袋東口店",
+   "tel": "03-3987-2906"
+  },
   "ed51619fb9f5cdb6": {
    "car": "ヴォクシー 仙台300わ8484",
    "condition": "禁煙 AT ナビ・ETC付き 8人乗り",
