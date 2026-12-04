@@ -693,7 +693,7 @@
   "55c4fee5743a2293": {
    "car": "カローラHV 車両番号庄内300わ496",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
