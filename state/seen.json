@@ -570,21 +570,6 @@
    "start_shop": "トヨタレンタリース静岡 静岡新幹線口店",
    "tel": "0120-926-307"
   },
-  "482741df3c34334b": {
-   "car": "カローラツーリング 車両番号 7936",
-   "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "成田空港店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
-  },
   "4c374ed7ab9b67b6": {
    "car": "ノア 車両番号4256",
    "condition": "禁煙・8人乗り",
@@ -1064,21 +1049,6 @@
    "start_place": "岩手県 北上市",
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
-  },
-  "79829858ecbccf6a": {
-   "car": "カローラツーリング 車両番号 1609",
-   "condition": "禁煙・5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "本郷三丁目駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 文京区",
-   "start_shop": "トヨタモビリティサービス 本郷三丁目駅前店",
-   "tel": "03-3817-7100"
   },
   "7bc5a0dbec386423": {
    "car": "ルーミー いわき500わ3739",
@@ -1919,21 +1889,6 @@
    "start_place": "東京都 町田市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 町田店",
    "tel": "042-725-0140"
-  },
-  "eb14b7063b7bf85b": {
-   "car": "アルファード 車両番号 4538",
-   "condition": "禁煙・7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "池袋東口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 豊島区",
-   "start_shop": "トヨタモビリティサービス 池袋東口店",
-   "tel": "03-3987-2906"
   },
   "ed51619fb9f5cdb6": {
    "car": "ヴォクシー 仙台300わ8484",
