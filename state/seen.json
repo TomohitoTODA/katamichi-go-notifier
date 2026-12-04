@@ -1908,7 +1908,7 @@
   "f08369904c55e19e": {
    "car": "シエンタHV 八戸501わ229",
    "condition": "7人乗・禁煙・スタッドレス装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月8日",
