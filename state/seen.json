@@ -78,7 +78,7 @@
   "104cff2972383ce8": {
    "car": "タウンエースバン 登録番号4384",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:30+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
