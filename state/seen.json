@@ -15,6 +15,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
   },
+  "04f9930e29672a48": {
+   "car": "ルーミー 車両番号695",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T20:00+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "075c908454a4d467": {
    "car": "アクア 車両番号 2670",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
@@ -750,6 +765,21 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
+  "607d6a49560962de": {
+   "car": "ヤリス 車両番号4113",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T20:00+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "62effe1ba08d9d6b": {
    "car": "ヤリス 仙台501わ9721",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -885,21 +915,6 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
-  "6c31f0b470f42abd": {
-   "car": "ルーミー 車両番号695",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "京都駅新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
-   "tel": "075-682-0800"
-  },
   "6d4dd29364e58646": {
    "car": "ノアHEV 車両番号676",
    "condition": "禁煙 8人乗り",
@@ -1005,21 +1020,6 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
-  "78e682c718fa1d8e": {
-   "car": "アクア 車両番号9071",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月2日 ～ 12月4日",
-   "reserve_shop": "八丁堀店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 中央区",
-   "start_shop": "トヨタモビリティサービス 八丁堀店",
-   "tel": "03-3555-8100"
-  },
   "79829858ecbccf6a": {
    "car": "カローラツーリング 車両番号 1609",
    "condition": "禁煙・5人乗り",
@@ -1053,7 +1053,7 @@
   "7c8ec76975076a7e": {
    "car": "カローラツーリング 車両番号2798",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
@@ -1545,21 +1545,6 @@
    "start_shop": "トヨタレンタリース山形 米沢駅前店",
    "tel": "0238-26-0100"
   },
-  "c2b791451ebef1d4": {
-   "car": "ヤリス 車両番号1538",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
-  },
   "c3865b5dd6990e7f": {
    "car": "ノアHV 八戸300わ2535",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1574,21 +1559,6 @@
    "start_place": "山形県 酒田市",
    "start_shop": "トヨタレンタリース山形 庄内空港店",
    "tel": "0234-92-4100"
-  },
-  "c478301767792529": {
-   "car": "ヤリス 車両番号4113",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "成田空港店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
   },
   "c5d584a21c882216": {
    "car": "アクア 車両番号5405",
@@ -1829,6 +1799,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-213-0100"
+  },
+  "e261b4fa5d3d5910": {
+   "car": "ヤリス 車両番号1538",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T20:00+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "e2eaa906cae65b7b": {
    "car": "カローラツーリング 車両番号0897",
