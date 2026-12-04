@@ -60,21 +60,6 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
-  "093e577a7caf274f": {
-   "car": "カローラツーリング 登録番号3663",
-   "condition": "禁煙5人乗り スタッドレス",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "中野坂上店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野坂上店",
-   "tel": "03-3379-7100"
-  },
   "0a498612fe7a8be9": {
    "car": "プリウス 宮城300わ5718",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -795,21 +780,6 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
-  "60f2422e4db78bbc": {
-   "car": "ルーミー 登録番号8869",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "枚方市駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 枚方市",
-   "start_shop": "トヨタレンタリース大阪 枚方市駅前店",
-   "tel": "072-843-1100"
-  },
   "62effe1ba08d9d6b": {
    "car": "ヤリス 仙台501わ9721",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -854,21 +824,6 @@
    "start_place": "鹿児島県 霧島市",
    "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
    "tel": "0995-58-2306"
-  },
-  "65242d4ef6261379": {
-   "car": "シエンタ 登録番号5522",
-   "condition": "禁煙 7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "なんばターミナル店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
-   "tel": "06-6647-0100"
   },
   "66eb0b0688c35455": {
    "car": "プリウス 郡山300わ1381",
@@ -2189,21 +2144,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
-  },
-  "fd813aebc49678cb": {
-   "car": "ハイエースバン 登録番号9952",
-   "condition": "禁煙6人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T16:50+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "東大阪商大前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 東大阪市",
-   "start_shop": "トヨタレンタリース大阪 東大阪商大前店",
-   "tel": "06-6781-3030"
   },
   "fff8ad5e01c0085d": {
    "car": "ハリアーHV 車輛番号 9119",
