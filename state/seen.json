@@ -45,6 +45,21 @@
    "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
    "tel": "022-213-0100"
   },
+  "07fd4905b63e0f64": {
+   "car": "カローラＨＶ 車輛番号 1454",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T12:10+09:00",
+   "notified": true,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "0f98bed2feaa087c": {
    "car": "ハイエースグランドキャビン 車両番号 0594",
    "condition": "禁煙・10人乗り",
@@ -228,7 +243,7 @@
   "1fa7a94061d34183": {
    "car": "ＲＡＶ４ ＨＥＶ 車両番号 4034",
    "condition": "禁煙車 ５人乗 ハイブリッド スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T12:00+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
@@ -615,6 +630,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "60f2422e4db78bbc": {
+   "car": "ルーミー 登録番号8869",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "枚方市駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 枚方市",
+   "start_shop": "トヨタレンタリース大阪 枚方市駅前店",
+   "tel": "072-843-1100"
+  },
   "64263896fa89fc06": {
    "car": "ルーミー 白河500わ0616",
    "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
@@ -629,6 +659,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "65242d4ef6261379": {
+   "car": "シエンタ 登録番号5522",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
   },
   "66eb0b0688c35455": {
    "car": "プリウス 郡山300わ1381",
@@ -678,7 +723,7 @@
   "6a4e60237d657e42": {
    "car": "シエンタHEV 登録番号4251",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T12:05+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
@@ -828,7 +873,7 @@
   "796dbe8d196a8ed5": {
    "car": "ヤリス 仙台501わ9331",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T10:25+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月5日",
