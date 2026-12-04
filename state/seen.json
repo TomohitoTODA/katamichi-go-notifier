@@ -630,6 +630,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "5c1c7cd76ccad7ab": {
+   "car": "プリウス 車両番号5156",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T13:20+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "武蔵境店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 武蔵野市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 武蔵境店",
+   "tel": "0422-55-0100"
+  },
   "5d040e2dfa291b21": {
    "car": "ヤリス 車両番号 432",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
