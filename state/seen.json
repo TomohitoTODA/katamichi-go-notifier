@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "01472fefc5542842": {
    "car": "ヤリス 車両番号 718",
@@ -1234,7 +1233,7 @@
   "9bca3a93bc8f8814": {
    "car": "ルーミー 福島501わ4086",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T18:45+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月6日",
