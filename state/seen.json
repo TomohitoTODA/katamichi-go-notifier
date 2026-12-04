@@ -1860,6 +1860,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 八王子駅前店",
    "tel": "042-648-0100"
   },
+  "df658f8880f6b2b5": {
+   "car": "ヤリス 仙台501わ9763",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T15:20+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月7日",
+   "reserve_shop": "いわき駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
+   "tel": "0246-85-5539"
+  },
   "e0a1a7ecb88d211d": {
    "car": "ルーミー 車両番号692",
    "condition": "禁煙 5人乗り",
