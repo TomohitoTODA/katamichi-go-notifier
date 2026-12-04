@@ -423,7 +423,7 @@
   "2fe0b6ba21a6f9ee": {
    "car": "プリウス 車両番号957",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
