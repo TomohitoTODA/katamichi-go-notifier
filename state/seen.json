@@ -930,6 +930,21 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
+  "7853e8cc2b345800": {
+   "car": "ヤリスクロス 仙台300わ8964",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T14:40+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月7日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 北上市",
+   "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
+   "tel": "019-606-3076"
+  },
   "78e682c718fa1d8e": {
    "car": "アクア 車両番号9071",
    "condition": "禁煙 5人乗り",
@@ -1680,6 +1695,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
   },
+  "db34136bcf39ad11": {
+   "car": "カローラクロスHV 宮城300わ7729",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T14:40+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月7日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 北上市",
+   "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
+   "tel": "019-606-3076"
+  },
   "dd055fe7396cc650": {
    "car": "ヤリス 車両番号 9285",
    "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
@@ -1817,7 +1847,7 @@
   },
   "efb51ccfedad2e33": {
    "car": "シエンタ 仙台502わ2086",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 7人乗り",
    "ended": false,
    "first_seen": "2026-12-04T14:35+09:00",
    "notified": false,
