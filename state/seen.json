@@ -675,6 +675,21 @@
    "start_shop": "トヨタレンタリース山形 山形空港店",
    "tel": "0237-47-0100"
   },
+  "54919134071e0592": {
+   "car": "ヤリスHV 仙台501わ9823",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T14:55+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月7日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "55c4fee5743a2293": {
    "car": "カローラHV 車両番号庄内300わ496",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -914,6 +929,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "6ff8dd9c209f61c9": {
+   "car": "カローラツーリング 仙台300わ6273",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T14:55+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月7日",
+   "reserve_shop": "新白河駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 西白河郡西郷村",
+   "start_shop": "トヨタレンタリース新福島 新白河駅新幹線口店",
+   "tel": "0248-21-0100"
   },
   "71704de322406f3c": {
    "car": "カローラツーリング 車両番号 5499",
@@ -1964,21 +1994,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
-  },
-  "f75d8304b362d723": {
-   "car": "カローラツーリング 宮城300わ6116",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-04T14:15+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月6日",
-   "reserve_shop": "郡山駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
-   "tel": "024-939-0100"
   },
   "f7974f1e047bf3f0": {
    "car": "アクア 白河500わ318",
