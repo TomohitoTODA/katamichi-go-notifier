@@ -1935,6 +1935,21 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
+  "e134e7470c90d21e": {
+   "car": "ヤリス 948",
+   "condition": "スタッドレス 禁煙 5人乗り ETC車載器",
+   "ended": false,
+   "first_seen": "2026-12-04T16:10+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "仙台駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 卸町店",
+   "tel": "022-213-0100"
+  },
   "e2eaa906cae65b7b": {
    "car": "カローラツーリング 車両番号0897",
    "condition": "禁煙・5人乗り スタッド",
@@ -1964,21 +1979,6 @@
    "start_place": "静岡県 牧之原市",
    "start_shop": "トヨタレンタリース静岡 富士山静岡空港店",
    "tel": "0120-921695"
-  },
-  "e87376f21099e8a9": {
-   "car": "ヤリス 948",
-   "condition": "スタッドレス 禁煙 5人乗り ETC車載器",
-   "ended": false,
-   "first_seen": "2026-12-04T16:00+09:00",
-   "notified": false,
-   "period": "2026年12月6日 ～ 12月8日",
-   "reserve_shop": "仙台駅西口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース新福島",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
-   "tel": "022-213-0100"
   },
   "e8a66830ec6b9cb1": {
    "car": "ライズ 車両番号 8870",
