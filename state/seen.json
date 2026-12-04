@@ -753,7 +753,7 @@
   "5e226764f61d5c1c": {
    "car": "タウンエースバン 登録番号4396",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
@@ -1799,6 +1799,21 @@
    "start_place": "神奈川県 横浜市神奈川区",
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
+  },
+  "db0abdb4722421b5": {
+   "car": "ヤリス 車両番号 4357",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T17:25+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
   },
   "db34136bcf39ad11": {
    "car": "カローラクロスHV 宮城300わ7729",
