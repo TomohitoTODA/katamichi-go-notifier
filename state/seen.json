@@ -48,9 +48,9 @@
   "07fd4905b63e0f64": {
    "car": "カローラＨＶ 車輛番号 1454",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T12:10+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
@@ -1503,7 +1503,7 @@
   "b8b74480f45a53f4": {
    "car": "ハイエース 登録番号2734",
    "condition": "禁煙 6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T16:25+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
