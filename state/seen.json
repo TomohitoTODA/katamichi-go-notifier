@@ -525,6 +525,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "4c374ed7ab9b67b6": {
+   "car": "ノア 車両番号4256",
+   "condition": "禁煙・8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T13:40+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "谷町店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 谷町店",
+   "tel": "06-6763-0100"
+  },
   "4c924398845f1dc1": {
    "car": "シエンタ 車両番号 4019",
    "condition": "禁煙 AT スタッドレス",
@@ -1188,7 +1203,7 @@
   "9d36eeb9f4ca7ae5": {
    "car": "ヤリス 山形500わ9827",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-02T22:40+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
@@ -1218,7 +1233,7 @@
   "a2f85f879857eee9": {
    "car": "ヤリス 車両番号山形500わ9286",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T10:25+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月4日",
