@@ -225,6 +225,21 @@
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
   },
+  "1fa7a94061d34183": {
+   "car": "ＲＡＶ４ ＨＥＶ 車両番号 4034",
+   "condition": "禁煙車 ５人乗 ハイブリッド スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-04T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "御殿場駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "中部",
+   "start_place": "静岡県 御殿場市",
+   "start_shop": "トヨタレンタリース静岡 御殿場駅前店",
+   "tel": "0550-81-0100"
+  },
   "206d3d8bace25a5f": {
    "car": "ヤリス 車両番号3581",
    "condition": "禁煙 5人乗り",
@@ -359,6 +374,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "3496ad5a2f1bf868": {
+   "car": "カローラツーリング 車両番号 2838",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
+   "ended": false,
+   "first_seen": "2026-12-04T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "366c784bf48f1b2b": {
    "car": "ヤリス 宮城502わ8187",
