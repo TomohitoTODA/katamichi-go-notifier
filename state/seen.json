@@ -1320,6 +1320,21 @@
    "start_shop": "トヨタモビリティサービス 赤羽駅前店",
    "tel": "03-3902-5766"
   },
+  "aab3a737decb5dd2": {
+   "car": "シエンタ 車両番号7558",
+   "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
+   "ended": true,
+   "first_seen": "2026-12-04T13:30+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "aae9e27df29ed31b": {
    "car": "ノア 車両番号1422",
    "condition": "禁煙・8人乗り スタッド",
@@ -1533,7 +1548,7 @@
   "c5d584a21c882216": {
    "car": "アクア 車両番号5405",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T13:15+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月6日",
