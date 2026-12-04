@@ -1833,7 +1833,7 @@
   "d3eceeab595116b7": {
    "car": "カローラHEV 車両番号 8148",
    "condition": "禁煙・5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-04T16:50+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
