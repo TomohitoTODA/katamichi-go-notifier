@@ -33,7 +33,7 @@
   "075c908454a4d467": {
    "car": "アクア 車両番号 2670",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-03T19:10+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月5日",
@@ -405,21 +405,6 @@
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
   },
-  "3de124c76b8f06c8": {
-   "car": "シエンタ 車両番号7446",
-   "condition": "禁煙・7人乗り",
-   "ended": false,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "堀川店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 堀川店",
-   "tel": "075-813-8200"
-  },
   "3f83138f6a3ce0f7": {
    "car": "カローラクロス 山形300わ2090",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -659,21 +644,6 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
-  },
-  "6bc0eb50644ea074": {
-   "car": "カローラツーリング 車両番号2796",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-02T22:40+09:00",
-   "notified": false,
-   "period": "2026年12月1日 ～ 12月3日",
-   "reserve_shop": "心斎橋船場店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 心斎橋船場店",
-   "tel": "06-6264-0100"
   },
   "6c31f0b470f42abd": {
    "car": "ルーミー 車両番号695",
