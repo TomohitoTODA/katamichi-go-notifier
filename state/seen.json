@@ -123,7 +123,7 @@
   "1010ff3d406d6101": {
    "car": "プリウス 仙台300わ7647",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T14:45+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月7日",
@@ -693,7 +693,7 @@
   "54919134071e0592": {
    "car": "ヤリスHV 仙台501わ9823",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T14:55+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月7日",
