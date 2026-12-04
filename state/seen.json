@@ -108,7 +108,7 @@
   "10f1ee501ba8c267": {
    "car": "プリウス 車両番号 3233",
    "condition": "禁煙車 ５人乗 ハイブリッド ノーマルタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-04T11:55+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
@@ -345,6 +345,21 @@
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
   },
+  "2c4d450bf43c0f28": {
+   "car": "ノアHEV 車両番号 2241",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-04T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "2db872159be20d83": {
    "car": "プリウス 山形300わ2522",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -569,6 +584,21 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
+  },
+  "50e565ca5dcad052": {
+   "car": "ノア 車輛番号 0729",
+   "condition": "禁煙 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-04T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月6日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
   },
   "51a7034158df6aec": {
    "car": "シエンタHV 青森501わ3128",
