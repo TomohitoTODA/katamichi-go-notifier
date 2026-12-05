@@ -198,7 +198,7 @@
   "10f64a5b3e959962": {
    "car": "ノア 車両番号山形300わ1989",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
@@ -1188,7 +1188,7 @@
   "a7649281f35595ef": {
    "car": "ヤリス 車両番号山形501わ729",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
