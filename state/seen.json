@@ -975,6 +975,21 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
+  "7a9e7b06ea81b0eb": {
+   "car": "RAV4 HEV 青森300わ3473",
+   "condition": "5人乗・禁煙車 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-06T08:15+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月12日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
+   "tel": "022-293-0100"
+  },
   "7aeb388fd059c389": {
    "car": "カローラHV 山形300わ2352",
    "condition": "A/T ４WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
