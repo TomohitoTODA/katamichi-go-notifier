@@ -1440,21 +1440,6 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
-  "b0d6ca09c6b693a6": {
-   "car": "プロボックスバン 車輛番号 6068",
-   "condition": "喫煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "浜松新幹線口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "静岡県 浜松市",
-   "start_shop": "トヨタレンタリース静岡 浜松新幹線口店",
-   "tel": "0120-926-317"
-  },
   "b2b2c4bce41f3571": {
    "car": "ヤリス 車両番号山形501わ738",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
