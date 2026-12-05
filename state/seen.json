@@ -30,6 +30,21 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
+  "04d3d3be712688c0": {
+   "car": "カローラスポーツHV 車輛番号 2662",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T12:45+09:00",
+   "notified": true,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
+  },
   "04f9930e29672a48": {
    "car": "ルーミー 車両番号695",
    "condition": "禁煙 5人乗り",
@@ -644,6 +659,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
    "tel": "022-213-0100"
+  },
+  "575a674dbfc6c5b8": {
+   "car": "シエンタHEV 車輛番号 8630",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T12:45+09:00",
+   "notified": true,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "池袋東口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 豊島区",
+   "start_shop": "トヨタモビリティサービス 池袋東口店",
+   "tel": "03-3987-2906"
   },
   "5c1c7cd76ccad7ab": {
    "car": "プリウス 車両番号5156",
