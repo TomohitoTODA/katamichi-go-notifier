@@ -1065,6 +1065,21 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
+  "7aeb388fd059c389": {
+   "car": "カローラHV 山形300わ2352",
+   "condition": "A/T ４WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
+   "ended": false,
+   "first_seen": "2026-12-05T09:50+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "7bc5a0dbec386423": {
    "car": "ルーミー いわき500わ3739",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
