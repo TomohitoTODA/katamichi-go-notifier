@@ -1155,6 +1155,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "9f5891da77451323": {
+   "car": "プリウス 車両番号5066",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T14:00+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月8日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "9f75ecbcebb16d46": {
    "car": "ハイエースGC 青森300わ3284",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
