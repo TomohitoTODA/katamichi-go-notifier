@@ -255,21 +255,6 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
-  "1d06d6979bb44a53": {
-   "car": "ノアHEV 車両番号 2895",
-   "condition": "禁煙・8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
-   "tel": "0120-921-758"
-  },
   "1fa7a94061d34183": {
    "car": "ＲＡＶ４ ＨＥＶ 車両番号 4034",
    "condition": "禁煙車 ５人乗 ハイブリッド スタッドレス",
@@ -1458,7 +1443,7 @@
   "c6bb9c45a8377328": {
    "car": "ライズHEV 車両番号4739",
    "condition": "禁煙 5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
@@ -1514,21 +1499,6 @@
    "start_place": "東京都 武蔵野市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 武蔵境店",
    "tel": "0422-55-0100"
-  },
-  "d32f220b78410c92": {
-   "car": "ハリアー 車両番号 9668",
-   "condition": "禁煙・5人乗り スタッドレスタイヤ装着",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "品川高輪口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 港区",
-   "start_shop": "トヨタモビリティサービス 品川高輪口店",
-   "tel": "03-3473-5021"
   },
   "d3eceeab595116b7": {
    "car": "カローラHEV 車両番号 8148",
