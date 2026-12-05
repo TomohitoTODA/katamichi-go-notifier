@@ -1590,6 +1590,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "ca8f9668809c84cb": {
+   "car": "ノア 登録番号5710",
+   "condition": "禁煙8人乗り スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-05T11:30+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月8日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "d0ff6b618ac23eb4": {
    "car": "カローラHV 弘前111",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
