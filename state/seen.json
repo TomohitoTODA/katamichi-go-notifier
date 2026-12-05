@@ -1158,7 +1158,7 @@
   "9f5891da77451323": {
    "car": "プリウス 車両番号5066",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T14:00+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月8日",
