@@ -1113,7 +1113,7 @@
   "932d36fe1c633aed": {
    "car": "カローラ 車両番号 2841",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T17:40+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
