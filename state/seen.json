@@ -753,7 +753,7 @@
   "617b16f3e8fee595": {
    "car": "アクア 山形501わ0481",
    "condition": "A/T ４WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T09:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
