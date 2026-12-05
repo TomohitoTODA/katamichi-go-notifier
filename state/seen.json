@@ -1578,7 +1578,7 @@
   "ca8f9668809c84cb": {
    "car": "ノア 登録番号5710",
    "condition": "禁煙8人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T11:30+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月8日",
