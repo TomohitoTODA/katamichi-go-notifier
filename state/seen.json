@@ -48,7 +48,7 @@
   "073aee8d3302478c": {
    "car": "シエンタHEV 車両番号690",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
