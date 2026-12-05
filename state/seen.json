@@ -840,6 +840,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "617b16f3e8fee595": {
+   "car": "アクア 山形501わ0481",
+   "condition": "A/T ４WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
+   "ended": false,
+   "first_seen": "2026-12-05T09:35+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "郡山駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
+   "tel": "024-939-0100"
+  },
   "62effe1ba08d9d6b": {
    "car": "ヤリス 仙台501わ9721",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -1665,21 +1680,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "d0ebfe524f199ff0": {
-   "car": "ヤリス 車輛番号 6402",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
-  },
   "d0ff6b618ac23eb4": {
    "car": "カローラHV 弘前111",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1728,7 +1728,7 @@
   "d97d2ad6503f8d02": {
    "car": "ミライース 車両番号山形580わ4685",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 4人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月5日",
@@ -2009,21 +2009,6 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
    "tel": "024-942-0100"
-  },
-  "f11f7d4fd981379d": {
-   "car": "アクア 車輛番号 8464",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "熱海駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "静岡県 熱海市",
-   "start_shop": "トヨタレンタリース静岡 熱海駅前店",
-   "tel": "0120-926-325"
   },
   "f4fab55c583ad8bf": {
    "car": "アルファード 車両番号山形300わ1892",
