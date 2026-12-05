@@ -1110,6 +1110,21 @@
    "start_shop": "トヨタレンタリース山形 庄内空港店",
    "tel": "0234-92-4100"
   },
+  "932d36fe1c633aed": {
+   "car": "カローラ 車両番号 2841",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T17:40+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
+  },
   "9330e23ed5573318": {
    "car": "ヤリスHV 車両番号4419",
    "condition": "禁煙 5人乗り",
