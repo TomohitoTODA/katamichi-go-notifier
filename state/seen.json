@@ -570,6 +570,21 @@
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
   },
+  "4363645460e72fe4": {
+   "car": "ライトエースV 車両番号351",
+   "condition": "喫煙 2/5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T09:05+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "赤羽駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 北区",
+   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
+   "tel": "03-3902-5766"
+  },
   "45391b6c6927be2a": {
    "car": "クラウンクロスオーバー車両番号8501",
    "condition": "禁煙 5人乗り",
@@ -1454,21 +1469,6 @@
    "start_place": "岩手県 花巻市",
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
-  },
-  "a85f9545622b011a": {
-   "car": "ライトエースV 車両番号351",
-   "condition": "喫煙 2/5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "赤羽駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 北区",
-   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
-   "tel": "03-3902-5766"
   },
   "aab3a737decb5dd2": {
    "car": "シエンタ 車両番号7558",
