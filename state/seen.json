@@ -363,7 +363,7 @@
   "2d990b7e62ac29b4": {
    "car": "アルファードHEV 青森300わ3091",
    "condition": "8人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T16:00+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月12日",
