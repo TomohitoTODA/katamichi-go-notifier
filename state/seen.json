@@ -603,7 +603,7 @@
   "4c924398845f1dc1": {
    "car": "シエンタ 車両番号 4019",
    "condition": "禁煙 AT スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月2日 ～ 12月4日",
