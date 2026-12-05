@@ -990,6 +990,21 @@
    "start_shop": "トヨタレンタリース新福島 新白河駅新幹線口店",
    "tel": "0248-21-0100"
   },
+  "7110ef74e42af3ea": {
+   "car": "ルーミー車両番号8041",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T09:55+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "国分寺駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 国分寺市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
+   "tel": "042-326-0100"
+  },
   "71704de322406f3c": {
    "car": "カローラツーリング 車両番号 5499",
    "condition": "５人乗り 禁煙車",
@@ -1589,6 +1604,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "d2aa6c7f3b8b7575": {
+   "car": "ヤリス 車両番号 7919",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T09:55+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月8日",
+   "reserve_shop": "武蔵境店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 武蔵野市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 武蔵境店",
+   "tel": "0422-55-0100"
   },
   "d32f220b78410c92": {
    "car": "ハリアー 車両番号 9668",
