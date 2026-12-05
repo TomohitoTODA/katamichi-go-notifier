@@ -138,7 +138,7 @@
   "0f8b8315988d0db2": {
    "car": "シエンタ 車両番号1409",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T06:05+09:00",
    "notified": false,
    "period": "2026年12月4日 ～ 12月7日",
@@ -209,6 +209,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-213-0100"
+  },
+  "1469d01bdd08d2f6": {
+   "car": "アクア 車輛番号 2599",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-05T17:20+09:00",
+   "notified": true,
+   "period": "2026年12月5日 ～ 12月7日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
   },
   "18163fba79a8a5c6": {
    "car": "カローラHV 八戸300わ1890",
