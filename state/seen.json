@@ -930,6 +930,21 @@
    "start_shop": "トヨタレンタリース山形 山形駅前店",
    "tel": "023-625-0100"
   },
+  "83c1086d2ea8b260": {
+   "car": "アクア 仙台502わ5465",
+   "condition": "禁煙 AT ナビ・ETC付き 5人乗り ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-12-06T14:30+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月11日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "8bcb29f2d1fd9a85": {
    "car": "ヤリス 920",
    "condition": "スタッドレス 禁煙 5人乗り ETC車載器",
