@@ -888,9 +888,9 @@
   "73519c0f02774a58": {
    "car": "アルファード 車両番号6111",
    "condition": "禁煙・8人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T15:45+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
    "reserve_shop": "羽田空港（国内線）店",
    "return_area": "近畿",
