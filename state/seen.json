@@ -1125,6 +1125,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 東村山駅前店",
    "tel": "042-390-0100"
   },
+  "a5c60c493f3d76be": {
+   "car": "ノア 車両番号3634",
+   "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-06T13:40+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月9日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "a7a2ffb0801268ed": {
    "car": "ヤリス 八戸500わ9428",
    "condition": "５人乗・禁煙車 スタッドレス",
