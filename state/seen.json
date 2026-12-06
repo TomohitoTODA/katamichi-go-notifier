@@ -165,21 +165,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "1469d01bdd08d2f6": {
-   "car": "アクア 車輛番号 2599",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T17:20+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "中野駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野駅前店",
-   "tel": "03-3383-0100"
-  },
   "158bf39c725b32b5": {
    "car": "アクア 宮城502わ8799",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り ｽﾀｯﾄﾞﾚｽ",
