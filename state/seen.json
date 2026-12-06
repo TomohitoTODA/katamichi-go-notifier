@@ -438,7 +438,7 @@
   "3c8258f14d9b5a97": {
    "car": "カローラスポーツHV 登録番号0152",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T16:50+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
