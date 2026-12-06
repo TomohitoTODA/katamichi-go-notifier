@@ -1143,7 +1143,7 @@
   "9751a7391bdf96ae": {
    "car": "ヤリス 車両番号1528",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T15:10+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
@@ -1739,21 +1739,6 @@
    "start_place": "福島県 いわき市",
    "start_shop": "トヨタレンタリース新福島 いわき駅前店",
    "tel": "0246-85-5539"
-  },
-  "ef47d20b840b3640": {
-   "car": "ハリアーHV 車輛番号 1718",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
   },
   "efb51ccfedad2e33": {
    "car": "シエンタ 仙台502わ2086",
