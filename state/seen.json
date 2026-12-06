@@ -555,21 +555,6 @@
    "start_shop": "トヨタレンタリース宮城 新幹線古川駅前店",
    "tel": "0229-23-0100"
   },
-  "505d28d66c47d6cb": {
-   "car": "ヤリス 車両番号 8711",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-05T08:15+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "新幹線鹿児島中央駅西口店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 鹿児島市",
-   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
-   "tel": "099-285-0100"
-  },
   "507721d371aef4e5": {
    "car": "アルファードHEV 車両番号 3421",
    "condition": "禁煙・7人乗り",
@@ -1799,6 +1784,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
+  },
+  "f5ef8b289bafbb95": {
+   "car": "ヤリス 車両番号 8711",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-06T09:55+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "新幹線鹿児島中央駅西口店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 鹿児島市",
+   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
+   "tel": "099-285-0100"
   }
  }
 }
