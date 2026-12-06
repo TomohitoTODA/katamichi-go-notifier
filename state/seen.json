@@ -423,7 +423,7 @@
   "4743ebe92ef4cc83": {
    "car": "ヤリスHV 登録番号0444",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T12:20+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
