@@ -30,21 +30,6 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
-  "04d3d3be712688c0": {
-   "car": "カローラスポーツHV 車輛番号 2662",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-05T12:45+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "中野駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野駅前店",
-   "tel": "03-3383-0100"
-  },
   "04f9930e29672a48": {
    "car": "ルーミー 車両番号695",
    "condition": "禁煙 5人乗り",
@@ -225,21 +210,6 @@
    "start_shop": "トヨタレンタリース岩手 二戸駅新幹線口店",
    "tel": "019-606-3076"
   },
-  "19aa594304c4eacf": {
-   "car": "アクア 車両番号9116",
-   "condition": "禁煙・5人乗り・ノーマル",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "京都駅新幹線口店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
-   "tel": "075-682-0800"
-  },
   "1fa7a94061d34183": {
    "car": "ＲＡＶ４ ＨＥＶ 車両番号 4034",
    "condition": "禁煙車 ５人乗 ハイブリッド スタッドレス",
@@ -299,21 +269,6 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
-  },
-  "2c4d450bf43c0f28": {
-   "car": "ノアHEV 車両番号 2241",
-   "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
   },
   "2d990b7e62ac29b4": {
    "car": "アルファードHEV 青森300わ3091",
@@ -434,21 +389,6 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
-  },
-  "40c2a2749eaf00e4": {
-   "car": "カローラツーリングＨＶ 車両番号2985",
-   "condition": "禁煙・5人乗り スタッド",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "りんくうタウン駅前店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "近畿",
-   "start_place": "大阪府 泉佐野市",
-   "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
-   "tel": "072-463-0100"
   },
   "4363645460e72fe4": {
    "car": "ライトエースV 車両番号351",
@@ -795,21 +735,6 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
-  "68ad0c5a7c595f97": {
-   "car": "シエンタHV 車両番号7692",
-   "condition": "禁煙・7人乗り・ノーマル",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "堀川店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 堀川店",
-   "tel": "075-813-8200"
-  },
   "696cf0ea0368ecfe": {
    "car": "ルーミー 車両番号3489",
    "condition": "禁煙車 ５人乗り",
@@ -959,21 +884,6 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
-  },
-  "7c8ec76975076a7e": {
-   "car": "カローラツーリング 車両番号2798",
-   "condition": "禁煙・5人乗り ノーマル",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "静岡新幹線口店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "中部",
-   "start_place": "静岡県 静岡市",
-   "start_shop": "トヨタレンタリース静岡 静岡新幹線口店",
-   "tel": "0120-926-307"
   },
   "835a544f5c675c4d": {
    "car": "ヤリスHV 郡山500わ4612",
@@ -1335,21 +1245,6 @@
    "start_shop": "トヨタレンタリース山形 山形空港店",
    "tel": "0237-47-0100"
   },
-  "b629ad359b117068": {
-   "car": "ヤリスＨＶ 車両番号5499",
-   "condition": "禁煙・5人乗り ノーマル",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月5日",
-   "reserve_shop": "京都駅新幹線口店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
-   "tel": "075-682-0800"
-  },
   "bdca75bbe26562ef": {
    "car": "シエンタ 車両番号 4669",
    "condition": "禁煙 AT スタッドレスタイヤ ナビ/ETC付き 7人乗り",
@@ -1634,21 +1529,6 @@
    "start_place": "東京都 八王子市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
    "tel": "042-667-0100"
-  },
-  "e4b29f768da7207f": {
-   "car": "プリウス2.0 車両番号4999",
-   "condition": "禁煙・5人乗り・ノーマル",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月5日",
-   "reserve_shop": "富士山静岡空港店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "中部",
-   "start_place": "静岡県 牧之原市",
-   "start_shop": "トヨタレンタリース静岡 富士山静岡空港店",
-   "tel": "0120-921695"
   },
   "e8a66830ec6b9cb1": {
    "car": "ライズ 車両番号 8870",
