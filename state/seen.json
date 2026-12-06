@@ -420,6 +420,21 @@
    "start_shop": "トヨタレンタリース静岡 静岡新幹線口店",
    "tel": "0120-926-307"
   },
+  "4743ebe92ef4cc83": {
+   "car": "ヤリスHV 登録番号0444",
+   "condition": "禁煙車 5人乗",
+   "ended": false,
+   "first_seen": "2026-12-06T12:20+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "4c374ed7ab9b67b6": {
    "car": "ノア 車両番号4256",
    "condition": "禁煙・8人乗り",
@@ -765,6 +780,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "6ce4f99f377cf86d": {
+   "car": "アルファードHEV 登録番号9495",
+   "condition": "禁煙車 8人乗 スタッド付",
+   "ended": false,
+   "first_seen": "2026-12-06T12:20+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "西長堀駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 西長堀駅前店",
+   "tel": "06-6531-7155"
+  },
   "6ff8dd9c209f61c9": {
    "car": "カローラツーリング 仙台300わ6273",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -944,6 +974,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
+  },
+  "8f0e77dcf291703a": {
+   "car": "タウンエースバン 車両番号4406",
+   "condition": "禁煙車 5人乗",
+   "ended": false,
+   "first_seen": "2026-12-06T12:20+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "枚方市駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 枚方市",
+   "start_shop": "トヨタレンタリース大阪 枚方市駅前店",
+   "tel": "072-843-1100"
   },
   "8fb268537500ace6": {
    "car": "プリウス 青森300わ2929",
@@ -1544,6 +1589,21 @@
    "start_place": "東京都 町田市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 町田店",
    "tel": "042-725-0140"
+  },
+  "eb3587b3a6f0d6a6": {
+   "car": "シエンタHEV 登録番号9857",
+   "condition": "禁煙車 7人乗 スタッド付",
+   "ended": false,
+   "first_seen": "2026-12-06T12:20+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "大阪駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪駅前店",
+   "tel": "06-6347-0100"
   },
   "ed51619fb9f5cdb6": {
    "car": "ヴォクシー 仙台300わ8484",
