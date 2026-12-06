@@ -1263,7 +1263,7 @@
   "aa3927ebf8881404": {
    "car": "カローラツーリング 車両番号1478",
    "condition": "禁煙 5人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-05T13:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月8日",
