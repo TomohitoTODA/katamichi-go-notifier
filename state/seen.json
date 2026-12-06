@@ -435,6 +435,21 @@
    "start_shop": "トヨタモビリティサービス 日暮里駅前店",
    "tel": "03-5604-0100"
   },
+  "3c8258f14d9b5a97": {
+   "car": "カローラスポーツHV 登録番号0152",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-06T16:50+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "3cc5c55114e11fd1": {
    "car": "ヤリス 宮城502わ4483",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -539,6 +554,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "4e10b7f51f7bdc8e": {
+   "car": "カローラツーリング 車両番号2005",
+   "condition": "禁煙5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-06T16:50+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "4f1e16bd7222bbe2": {
    "car": "カローラHV 仙台300わ6902",
@@ -1694,6 +1724,21 @@
    "start_place": "東京都 八王子市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
    "tel": "042-667-0100"
+  },
+  "e884a4c3b058fd3c": {
+   "car": "プリウス 登録番号4783",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-06T16:50+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "e8a66830ec6b9cb1": {
    "car": "ライズ 車両番号 8870",
