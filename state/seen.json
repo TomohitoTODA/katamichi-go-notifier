@@ -180,6 +180,21 @@
    "start_shop": "トヨタモビリティサービス 中野駅前店",
    "tel": "03-3383-0100"
   },
+  "158bf39c725b32b5": {
+   "car": "アクア 宮城502わ8799",
+   "condition": "禁煙 AT ナビ・ETC付き 5人乗り ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-12-06T14:40+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月10日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "18163fba79a8a5c6": {
    "car": "カローラHV 八戸300わ1890",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
