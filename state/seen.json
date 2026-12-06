@@ -405,21 +405,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "3b5e4a4b07212a5e": {
-   "car": "RAV4 青森300わ3100",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月2日 ～ 12月9日",
-   "reserve_shop": "日暮里駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "関東",
-   "start_place": "東京都 荒川区",
-   "start_shop": "トヨタモビリティサービス 日暮里駅前店",
-   "tel": "03-5604-0100"
-  },
   "3c8258f14d9b5a97": {
    "car": "カローラスポーツHV 登録番号0152",
    "condition": "禁煙 5人乗り",
@@ -614,21 +599,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
-  },
-  "51a7034158df6aec": {
-   "car": "シエンタHV 青森501わ3128",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 12月6日",
-   "reserve_shop": "山形空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "山形県 東根市",
-   "start_shop": "トヨタレンタリース山形 山形空港店",
-   "tel": "0237-47-0100"
   },
   "54919134071e0592": {
    "car": "ヤリスHV 仙台501わ9823",
@@ -1635,21 +1605,6 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
-  "e0a45cf2d8555978": {
-   "car": "ヤリス 青森501わ3740",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月10日",
-   "reserve_shop": "仙台空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 岩沼市",
-   "start_shop": "トヨタレンタリース宮城 仙台空港店",
-   "tel": "0223-22-0100"
-  },
   "e134e7470c90d21e": {
    "car": "ヤリス 948",
    "condition": "スタッドレス 禁煙 5人乗り ETC車載器",
@@ -1769,21 +1724,6 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
    "tel": "024-942-0100"
-  },
-  "f08369904c55e19e": {
-   "car": "シエンタHV 八戸501わ229",
-   "condition": "7人乗・禁煙・スタッドレス装着",
-   "ended": true,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月8日",
-   "reserve_shop": "仙台駅東口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
-   "tel": "022-293-0100"
   },
   "f0ff055526325f8f": {
    "car": "ヤリス 車両番号山形500わ9659",
