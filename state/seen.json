@@ -1563,7 +1563,7 @@
   "d99831565055dff8": {
    "car": "アルファ－ド 車両番号878",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T15:10+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
