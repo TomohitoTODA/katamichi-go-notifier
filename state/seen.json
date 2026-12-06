@@ -783,7 +783,7 @@
   "6ce4f99f377cf86d": {
    "car": "アルファードHEV 登録番号9495",
    "condition": "禁煙車 8人乗 スタッド付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T12:20+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
