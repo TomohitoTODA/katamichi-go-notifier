@@ -198,7 +198,7 @@
   "1d90987da7c10c46": {
    "car": "アルファード 車両番号4681",
    "condition": "禁煙・8人乗",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-06T13:25+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
@@ -1128,7 +1128,7 @@
   "a4ac7d10b79705c1": {
    "car": "アルファード 車両番号6815",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T13:45+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月9日",
