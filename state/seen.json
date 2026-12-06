@@ -1455,21 +1455,6 @@
    "start_shop": "トヨタレンタリース山形 米沢駅前店",
    "tel": "0238-26-0100"
   },
-  "c3865b5dd6990e7f": {
-   "car": "ノアHV 八戸300わ2535",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
-   "first_seen": "2026-12-05T06:05+09:00",
-   "notified": false,
-   "period": "2026年11月29日 ～ 12月6日",
-   "reserve_shop": "庄内空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "山形県 酒田市",
-   "start_shop": "トヨタレンタリース山形 庄内空港店",
-   "tel": "0234-92-4100"
-  },
   "c5d584a21c882216": {
    "car": "アクア 車両番号5405",
    "condition": "禁煙 5人乗り",
