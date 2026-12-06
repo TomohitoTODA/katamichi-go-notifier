@@ -1143,7 +1143,7 @@
   "a5c60c493f3d76be": {
    "car": "ノア 車両番号3634",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T13:40+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月9日",
