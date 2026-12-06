@@ -363,7 +363,7 @@
   "35230b1d4caf8dcb": {
    "car": "ヤリス 車両番号4273",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-06T15:05+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
@@ -1110,6 +1110,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "9751a7391bdf96ae": {
+   "car": "ヤリス 車両番号1528",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-06T15:10+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "9767750f338ed4fc": {
    "car": "ヤリス 宮城502わ5477",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -1514,6 +1529,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "d99831565055dff8": {
+   "car": "アルファ－ド 車両番号878",
+   "condition": "禁煙 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-06T15:10+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月8日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
   },
   "db34136bcf39ad11": {
    "car": "カローラクロスHV 宮城300わ7729",
