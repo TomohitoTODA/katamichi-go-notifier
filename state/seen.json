@@ -165,6 +165,21 @@
    "start_shop": "トヨタレンタリース岩手 二戸駅新幹線口店",
    "tel": "019-606-3076"
   },
+  "184cb7480984ed93": {
+   "car": "ライトエースV 車両番号351",
+   "condition": "喫煙 2/5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T12:25+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "赤羽駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 北区",
+   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
+   "tel": "03-3902-5766"
+  },
   "1d90987da7c10c46": {
    "car": "アルファード 車両番号4681",
    "condition": "禁煙・8人乗",
@@ -449,21 +464,6 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
-  },
-  "4363645460e72fe4": {
-   "car": "ライトエースV 車両番号351",
-   "condition": "喫煙 2/5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "赤羽駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 北区",
-   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
-   "tel": "03-3902-5766"
   },
   "45391b6c6927be2a": {
    "car": "クラウンクロスオーバー車両番号8501",
@@ -1443,7 +1443,7 @@
   "d0956a7d108649fe": {
    "car": "ノアHV 車両番号 9310",
    "condition": "禁煙 8人乗り スタッドレスタイヤ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T12:20+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
@@ -1694,6 +1694,21 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
+  },
+  "ebdba6fe70784878": {
+   "car": "ハリアーHV 車両番号3193",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-07T12:25+09:00",
+   "notified": true,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "f0ff055526325f8f": {
    "car": "ヤリス 車両番号山形500わ9659",
