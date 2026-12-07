@@ -1893,7 +1893,7 @@
   "edf0a40310c75c6c": {
    "car": "アルファード",
    "condition": "禁煙車8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T17:00+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
