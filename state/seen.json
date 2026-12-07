@@ -1920,21 +1920,6 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
-  "ebdba6fe70784878": {
-   "car": "ハリアーHV 車両番号3193",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-07T12:25+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "edf0a40310c75c6c": {
    "car": "アルファード",
    "condition": "禁煙車8人乗り",
