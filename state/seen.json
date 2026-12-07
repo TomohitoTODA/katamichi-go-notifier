@@ -1353,7 +1353,7 @@
   "b613ffb217e5413e": {
    "car": "ヴォクシー 八戸300わ1745",
    "condition": "8人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月1日 ～ 12月7日",
