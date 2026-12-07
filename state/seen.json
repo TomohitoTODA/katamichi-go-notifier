@@ -150,21 +150,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "1717882d7a2dae74": {
-   "car": "ノアHV 郡山300わ1353",
-   "condition": "禁煙 AT ETC車載機",
-   "ended": false,
-   "first_seen": "2026-12-07T10:25+09:00",
-   "notified": false,
-   "period": "2026年12月15日 ～ 12月17日",
-   "reserve_shop": "仙台駅西口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース新福島",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
-   "tel": "022-213-0100"
-  },
   "18163fba79a8a5c6": {
    "car": "カローラHV 八戸300わ1890",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
