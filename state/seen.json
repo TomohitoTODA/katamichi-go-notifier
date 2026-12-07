@@ -105,6 +105,21 @@
    "start_shop": "トヨタレンタリース大分 大分空港店",
    "tel": "0978-67-0007"
   },
+  "0a9994496057a6f3": {
+   "car": "シエンタHEV 車輛番号 8630",
+   "condition": "禁煙 7人乗り",
+   "ended": true,
+   "first_seen": "2026-12-07T12:30+09:00",
+   "notified": false,
+   "period": "2026年12月5日 ～ 12月8日",
+   "reserve_shop": "池袋東口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 豊島区",
+   "start_shop": "トヨタモビリティサービス 池袋東口店",
+   "tel": "03-3987-2906"
+  },
   "0f8b8315988d0db2": {
    "car": "シエンタ 車両番号1409",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
@@ -584,21 +599,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
-  },
-  "575a674dbfc6c5b8": {
-   "car": "シエンタHEV 車輛番号 8630",
-   "condition": "禁煙 7人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": true,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "池袋東口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 豊島区",
-   "start_shop": "トヨタモビリティサービス 池袋東口店",
-   "tel": "03-3987-2906"
   },
   "59aa08ac36bbc72b": {
    "car": "ライズHEV 車両番号5196",
@@ -1698,9 +1698,9 @@
   "ebdba6fe70784878": {
    "car": "ハリアーHV 車両番号3193",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T12:25+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
@@ -1743,7 +1743,7 @@
   "f92c06353aa7e8ca": {
    "car": "アクア 郡山500わ4333",
    "condition": "禁煙・AT",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月8日",
