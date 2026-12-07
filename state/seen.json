@@ -48,7 +48,7 @@
   "02849d389809f20b": {
    "car": "ヤリス 車両番号 山形501わ0831",
    "condition": "A/T・2WD・禁煙・ナビ付・ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
