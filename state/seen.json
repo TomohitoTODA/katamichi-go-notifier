@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "01472fefc5542842": {
    "car": "ヤリス 車両番号 718",
@@ -225,6 +224,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "279cbdba5005fd7f": {
+   "car": "プリウス 宮城300わ5956",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T11:25+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月10日",
+   "reserve_shop": "いわき駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
+   "tel": "0246-85-5539"
   },
   "2886cbcdceaf036a": {
    "car": "ヤリス 車両番号3978",
@@ -1051,6 +1065,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "9d13a96ef96c257a": {
+   "car": "カローラクロスHV 宮城300わ6577",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T11:25+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月10日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 一関市",
+   "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
+   "tel": "019-606-3076"
+  },
   "9f5891da77451323": {
    "car": "プリウス 車両番号5066",
    "condition": "禁煙 5人乗り",
@@ -1545,21 +1574,6 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
    "tel": "024-942-0100"
-  },
-  "f26b919867148014": {
-   "car": "プリウス 宮城300わ5718",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T10:40+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月9日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
   },
   "f92c06353aa7e8ca": {
    "car": "アクア 郡山500わ4333",
