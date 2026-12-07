@@ -543,7 +543,7 @@
   "4e10b7f51f7bdc8e": {
    "car": "カローラツーリング 車両番号2005",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
