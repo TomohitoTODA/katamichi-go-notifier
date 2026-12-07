@@ -1,5 +1,20 @@
 {
  "seen": {
+  "000f2666c51c65e1": {
+   "car": "アルファード 車両番号3100",
+   "condition": "禁煙・8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T13:45+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "01472fefc5542842": {
    "car": "ヤリス 車両番号 718",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
@@ -255,6 +270,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "25f06ec384352c89": {
+   "car": "ノア 車両番号4740",
+   "condition": "禁煙・8人乗",
+   "ended": false,
+   "first_seen": "2026-12-07T13:45+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "総合予約室",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "279cbdba5005fd7f": {
    "car": "プリウス 宮城300わ5956",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -480,12 +510,27 @@
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
   },
+  "490e6cbed568b586": {
+   "car": "ノア 車両番号4762",
+   "condition": "禁煙・8人乗",
+   "ended": false,
+   "first_seen": "2026-12-07T13:45+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "4b650cea8a7b0e19": {
    "car": "カローラツーリング (スタッドレスタイヤ) 車両番号 1466",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T13:40+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
    "reserve_shop": "中野坂上店",
    "return_area": "近畿",
@@ -1203,7 +1248,7 @@
   "a885751c51259e24": {
    "car": "ヴォクシーHEV 車両番号1072",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T11:05+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
