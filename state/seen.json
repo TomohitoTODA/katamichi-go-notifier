@@ -150,21 +150,6 @@
    "start_shop": "トヨタレンタリース大分 大分空港店",
    "tel": "0978-67-0007"
   },
-  "0a9994496057a6f3": {
-   "car": "シエンタHEV 車輛番号 8630",
-   "condition": "禁煙 7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月8日",
-   "reserve_shop": "池袋東口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 豊島区",
-   "start_shop": "トヨタモビリティサービス 池袋東口店",
-   "tel": "03-3987-2906"
-  },
   "1010ff3d406d6101": {
    "car": "プリウス 仙台300わ7647",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -303,7 +288,7 @@
   "2193aea75fe84d9e": {
    "car": "カローラツーリング 車両番号 881",
    "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T17:20+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
