@@ -873,7 +873,7 @@
   "73fad87732643d72": {
    "car": "ヤリス 車両番号3692",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
