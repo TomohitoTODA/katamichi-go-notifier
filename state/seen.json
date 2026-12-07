@@ -360,6 +360,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "3c7c06a2a89fdd0c": {
+   "car": "ヤリス 宮城502わ7874",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T10:45+09:00",
+   "notified": false,
+   "period": "2026年12月4日 ～ 12月9日",
+   "reserve_shop": "福島駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース福島 福島駅前店",
+   "tel": "024-524-0100"
+  },
   "4363645460e72fe4": {
    "car": "ライトエースV 車両番号351",
    "condition": "喫煙 2/5人乗り",
@@ -1094,21 +1109,6 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
-  },
-  "abf56bafeab4c7fb": {
-   "car": "ヤリス 宮城502わ7874",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月7日",
-   "reserve_shop": "福島駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース福島 福島駅前店",
-   "tel": "024-524-0100"
   },
   "ad6b8eb33c048272": {
    "car": "アルファードHEV 青森300わ3182",
