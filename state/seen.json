@@ -1413,9 +1413,9 @@
   "c95ac78b940b16ef": {
    "car": "カローラクロスHEV (スタッドレスタイヤ) 車両番号 6088",
    "condition": "禁煙・5人乗り・4WD・ベビーシート 1",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T13:20+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
    "reserve_shop": "日暮里駅前店",
    "return_area": "近畿",
