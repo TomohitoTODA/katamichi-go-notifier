@@ -630,6 +630,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 武蔵境店",
    "tel": "0422-55-0100"
   },
+  "5c27312ba29a450e": {
+   "car": "プリウス 車両番号3425",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T15:45+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "歌島橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 歌島橋店",
+   "tel": "06-6473-0100"
+  },
   "5d040e2dfa291b21": {
    "car": "ヤリス 車両番号 432",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
