@@ -813,7 +813,7 @@
   "7a20238289e2bebe": {
    "car": "シエンタ 車両番号8213",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月9日",
@@ -1380,6 +1380,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "c9e45e47a4d4a8b9": {
+   "car": "プリウス 宮城300わ6332",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月10日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 花巻市",
+   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
+   "tel": "019-606-3076"
+  },
   "cd7aabf41ae9728f": {
    "car": "プリウス 車両番号696",
    "condition": "禁煙車 ５人乗り",
@@ -1469,21 +1484,6 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
-  },
-  "d9b085efbd275493": {
-   "car": "プリウス 宮城300わ6332",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T11:35+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月10日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 盛岡市",
-   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
-   "tel": "019-606-3076"
   },
   "db981d0e9cc96526": {
    "car": "クラウンクロスオーバーHEV 車両番号3817",
