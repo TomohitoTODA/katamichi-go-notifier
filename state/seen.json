@@ -1308,7 +1308,7 @@
   "bce1187cb48917c3": {
    "car": "ヤリスHEV 車両番号4188",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T11:45+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
