@@ -315,21 +315,6 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
-  "288d926f051c41b7": {
-   "car": "ヤリスHV 車両番号3084",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T13:50+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月10日",
-   "reserve_shop": "熱海駅前店",
-   "return_area": "関東",
-   "return_shop": "トヨタモビリティサービス",
-   "start_area": "中部",
-   "start_place": "静岡県 熱海市",
-   "start_shop": "トヨタレンタリース静岡 熱海駅前店",
-   "tel": "0120-926-325"
-  },
   "292f6eeb43c4eb28": {
    "car": "ノア 宮城300わ5918",
    "condition": "禁煙 AT ナビ・ETC付き 8人乗り ｽﾀｯﾄﾞﾚｽ",
@@ -1484,6 +1469,21 @@
    "start_place": "岩手県 花巻市",
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
+  },
+  "ca85881ba282d8ed": {
+   "car": "ヤリスHV 車両番号3084",
+   "condition": "禁煙 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-07T14:35+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "熱海駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 熱海市",
+   "start_shop": "トヨタレンタリース静岡 熱海駅前店",
+   "tel": "0120-926-325"
   },
   "cd7aabf41ae9728f": {
    "car": "プリウス 車両番号696",
