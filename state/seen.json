@@ -240,6 +240,21 @@
    "start_shop": "トヨタモビリティサービス 赤羽駅前店",
    "tel": "03-3902-5766"
   },
+  "1d0b8fff967f607c": {
+   "car": "カローラツーリングHV 車両番号山形300わ2324",
+   "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-07T16:30+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "仙台駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
+   "tel": "022-213-0100"
+  },
   "1d90987da7c10c46": {
    "car": "アルファード 車両番号4681",
    "condition": "禁煙・8人乗",
@@ -378,7 +393,7 @@
   "2aa980ac49e6fd05": {
    "car": "シエンタHV 車両番号7599",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-07T12:20+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
