@@ -615,21 +615,6 @@
    "start_shop": "トヨタレンタリース宮城 新幹線古川駅前店",
    "tel": "0229-23-0100"
   },
-  "507721d371aef4e5": {
-   "car": "アルファードHEV 車両番号 3421",
-   "condition": "禁煙・7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 大田区",
-   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
-   "tel": "03-3744-0100"
-  },
   "50866f8fbe263a1d": {
    "car": "ヤリスＨＶ 白河500わ308",
    "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
@@ -1529,21 +1514,6 @@
    "start_place": "東京都 武蔵野市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 武蔵境店",
    "tel": "0422-55-0100"
-  },
-  "d3eceeab595116b7": {
-   "car": "カローラHEV 車両番号 8148",
-   "condition": "禁煙・5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
-   "tel": "0120-921-758"
   },
   "d50196d6e8f5a528": {
    "car": "カローラツーリング 車両番号4894",
