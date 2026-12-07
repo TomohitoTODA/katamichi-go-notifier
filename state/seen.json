@@ -948,7 +948,7 @@
   "8e438ab769d76837": {
    "car": "ノア 車両番号山形300わ1912",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T10:20+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
