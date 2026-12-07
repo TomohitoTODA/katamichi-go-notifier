@@ -63,7 +63,7 @@
   "04d8a64f9f85ce95": {
    "car": "ヴォクシーHEV 車両番号1075",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T11:10+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
