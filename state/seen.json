@@ -1143,7 +1143,7 @@
   "927c6ae3e05b8393": {
    "car": "プリウス 車両番号山形300わ1851",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T16:25+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
