@@ -1008,7 +1008,7 @@
   "8e363828fb26915b": {
    "car": "アルファード 車両番号4787",
    "condition": "禁煙・8人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T13:50+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月10日",
