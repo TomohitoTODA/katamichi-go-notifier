@@ -348,7 +348,7 @@
   "2aa067a178e6e564": {
    "car": "アクア 山形501わ0507",
    "condition": "A/T 2WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
@@ -918,7 +918,7 @@
   "7aeb388fd059c389": {
    "car": "カローラHV 山形300わ2352",
    "condition": "A/T ４WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月7日",
