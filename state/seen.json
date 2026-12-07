@@ -318,7 +318,7 @@
   "2aa980ac49e6fd05": {
    "car": "シエンタHV 車両番号7599",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T12:20+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
