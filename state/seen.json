@@ -195,6 +195,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "2491bfb8fcfc4f48": {
+   "car": "カローラクロスHEV 車両番号905",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": true,
+   "first_seen": "2026-12-07T11:00+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "2886cbcdceaf036a": {
    "car": "ヤリス 車両番号3978",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
@@ -915,21 +930,6 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
-  "9330e23ed5573318": {
-   "car": "ヤリスHV 車両番号4419",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月7日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
-  },
   "9412f977bfd97e5e": {
    "car": "ヤリス 車両番号724",
    "condition": "禁煙 5人乗り",
@@ -1319,21 +1319,6 @@
    "start_place": "静岡県 静岡市",
    "start_shop": "トヨタレンタリース静岡 八幡店",
    "tel": "0120-0100-43"
-  },
-  "df658f8880f6b2b5": {
-   "car": "ヤリス 仙台501わ9763",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月7日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
   },
   "e0a1a7ecb88d211d": {
    "car": "ルーミー 車両番号692",
