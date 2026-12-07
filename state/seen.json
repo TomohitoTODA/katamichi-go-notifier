@@ -1890,6 +1890,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "edf0a40310c75c6c": {
+   "car": "アルファード",
+   "condition": "禁煙車8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T17:00+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
+  },
   "f0ff055526325f8f": {
    "car": "ヤリス 車両番号山形500わ9659",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
