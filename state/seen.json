@@ -1410,6 +1410,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "c95ac78b940b16ef": {
+   "car": "カローラクロスHEV (スタッドレスタイヤ) 車両番号 6088",
+   "condition": "禁煙・5人乗り・4WD・ベビーシート 1",
+   "ended": false,
+   "first_seen": "2026-12-07T13:20+09:00",
+   "notified": true,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "日暮里駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 荒川区",
+   "start_shop": "トヨタモビリティサービス 日暮里駅前店",
+   "tel": "03-5604-0100"
+  },
   "c9e45e47a4d4a8b9": {
    "car": "プリウス 宮城300わ6332",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
