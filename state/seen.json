@@ -300,6 +300,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "2193aea75fe84d9e": {
+   "car": "カローラツーリング 車両番号 881",
+   "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-07T17:20+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "2491bfb8fcfc4f48": {
    "car": "カローラクロスHEV 車両番号905",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
