@@ -15,6 +15,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
   },
+  "0196058f4f557daf": {
+   "car": "ヤリスHV 車両番号7407",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T13:35+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "02849d389809f20b": {
    "car": "ヤリス 車両番号 山形501わ0831",
    "condition": "A/T・2WD・禁煙・ナビ付・ETC付 スタッドレス",
