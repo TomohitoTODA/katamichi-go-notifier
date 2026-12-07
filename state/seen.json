@@ -900,6 +900,21 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
+  "81c8e260359a303d": {
+   "car": "プリウス 車両番号5686",
+   "condition": "禁煙・５人乗",
+   "ended": false,
+   "first_seen": "2026-12-07T14:20+09:00",
+   "notified": true,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "835a544f5c675c4d": {
    "car": "ヤリスHV 郡山500わ4612",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -1394,6 +1409,21 @@
    "start_place": "山形県 米沢市",
    "start_shop": "トヨタレンタリース山形 米沢駅前店",
    "tel": "0238-26-0100"
+  },
+  "c45eb284b0540b10": {
+   "car": "プリウス 車両番号5538",
+   "condition": "禁煙・５人乗",
+   "ended": false,
+   "first_seen": "2026-12-07T14:20+09:00",
+   "notified": true,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
   },
   "c5d584a21c882216": {
    "car": "アクア 車両番号5405",
