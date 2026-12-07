@@ -1173,7 +1173,7 @@
   "a2008281c8198cb1": {
    "car": "ヤリス 車両番号4304",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T11:40+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
