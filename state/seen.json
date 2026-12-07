@@ -585,21 +585,6 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
-  "4e10b7f51f7bdc8e": {
-   "car": "カローラツーリング 車両番号2005",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
-  },
   "4fffc85bb6da4575": {
    "car": "フィールダー 八戸500わ9155",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1784,21 +1769,6 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
    "tel": "024-942-0100"
-  },
-  "f35cd40e61a318cb": {
-   "car": "カローラスポーツHV 登録番号4961",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T12:20+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 大田区",
-   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
-   "tel": "03-3744-0100"
   },
   "f92c06353aa7e8ca": {
    "car": "アクア 郡山500わ4333",
