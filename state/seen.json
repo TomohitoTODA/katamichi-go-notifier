@@ -735,6 +735,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "61b4b58433789c0c": {
+   "car": "アクア 車両番号5404",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-07T18:45+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月9日",
+   "reserve_shop": "高尾店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
+   "tel": "042-667-0100"
+  },
   "651b8e4a6a7f989c": {
    "car": "アルファード 車両番号3315",
    "condition": "禁煙 8人乗り",
@@ -1308,7 +1323,7 @@
   "a4ac7d10b79705c1": {
    "car": "アルファード 車両番号6815",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月9日",
@@ -1529,21 +1544,6 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
-  },
-  "c5d584a21c882216": {
-   "car": "アクア 車両番号5405",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月6日",
-   "reserve_shop": "高尾店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 八王子市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
-   "tel": "042-667-0100"
   },
   "c6bb9c45a8377328": {
    "car": "ライズHEV 車両番号4739",
