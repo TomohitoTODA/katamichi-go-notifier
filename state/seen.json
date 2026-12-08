@@ -675,6 +675,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "51b838fba044f198": {
+   "car": "ヤリス 車両番号 1155",
+   "condition": "禁煙車 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-08T10:40+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月12日",
+   "reserve_shop": "昭和通り店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "中部",
+   "start_place": "静岡県 静岡市",
+   "start_shop": "トヨタレンタリース静岡 昭和通り店",
+   "tel": "054-252-0100"
+  },
   "59aa08ac36bbc72b": {
    "car": "ライズHEV 車両番号5196",
    "condition": "禁煙 5人乗り",
