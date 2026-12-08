@@ -330,6 +330,21 @@
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
   },
+  "224c933d322c7585": {
+   "car": "ルーミー 車両番号4048",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T11:55+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "2491bfb8fcfc4f48": {
    "car": "カローラクロスHEV 車両番号905",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
