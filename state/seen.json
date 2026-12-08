@@ -1008,9 +1008,9 @@
   "81c8e260359a303d": {
    "car": "プリウス 車両番号5686",
    "condition": "禁煙・５人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T14:20+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
    "reserve_shop": "羽田空港（国内線）店",
    "return_area": "近畿",
