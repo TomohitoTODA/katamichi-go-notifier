@@ -93,7 +93,7 @@
   "153c8df9974ee032": {
    "car": "アルファードHEV 車両番号 5091",
    "condition": "禁煙車 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T16:45+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
@@ -1233,7 +1233,7 @@
   "c8e2c7790c628792": {
    "car": "アクア 車両番号 40",
    "condition": "禁煙・5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-08T14:00+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
