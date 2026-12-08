@@ -798,7 +798,7 @@
   "7b2fabb0c17a97bf": {
    "car": "ノア 車両番号2941",
    "condition": "禁煙車 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T12:10+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
