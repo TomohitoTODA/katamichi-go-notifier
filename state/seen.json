@@ -675,6 +675,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "4a0fdc0f158c8b8a": {
+   "car": "RAV4HV 車両番号8416",
+   "condition": "禁煙5人乗り ｽﾀｯﾄﾞﾚｽ付",
+   "ended": false,
+   "first_seen": "2026-12-08T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "4b650cea8a7b0e19": {
    "car": "カローラツーリング (スタッドレスタイヤ) 車両番号 1466",
    "condition": "禁煙・5人乗り",
@@ -959,6 +974,21 @@
    "start_place": "東京都 八王子市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
    "tel": "042-667-0100"
+  },
+  "6edc946cb9107ce4": {
+   "car": "カローラツーリング 車両番号4074",
+   "condition": "禁煙5人乗り ｽﾀｯﾄﾞﾚｽ付",
+   "ended": false,
+   "first_seen": "2026-12-08T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
   },
   "7110ef74e42af3ea": {
    "car": "ルーミー車両番号8041",
