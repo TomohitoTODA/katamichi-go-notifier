@@ -495,6 +495,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "4c8827564cdc7f8c": {
+   "car": "ヤリス 白河500わ540",
+   "condition": "禁煙 AT ナビ・ETC車載器付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T20:20+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "4fffc85bb6da4575": {
    "car": "フィールダー 八戸500わ9155",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
