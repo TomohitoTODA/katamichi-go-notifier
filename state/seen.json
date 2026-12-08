@@ -285,21 +285,6 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
-  "2aa980ac49e6fd05": {
-   "car": "シエンタHV 車両番号7599",
-   "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-07T12:20+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "吾妻橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 墨田区",
-   "start_shop": "トヨタモビリティサービス 吾妻橋店",
-   "tel": "03-3626-5300"
-  },
   "2d990b7e62ac29b4": {
    "car": "アルファードHEV 青森300わ3091",
    "condition": "8人乗・禁煙車 スタッドレス",
@@ -648,7 +633,7 @@
   "6edc946cb9107ce4": {
    "car": "カローラツーリング 車両番号4074",
    "condition": "禁煙5人乗り ｽﾀｯﾄﾞﾚｽ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T12:15+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
