@@ -1740,6 +1740,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "d69671e65a735d5f": {
+   "car": "アクア 車両番号7714",
+   "condition": "禁煙・５人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T11:00+09:00",
+   "notified": true,
+   "period": "2026年12月8日 ～ 12月9日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
+  },
   "d99831565055dff8": {
    "car": "アルファ－ド 車両番号878",
    "condition": "禁煙 8人乗り",
@@ -1818,7 +1833,7 @@
   "e134e7470c90d21e": {
    "car": "ヤリス 948",
    "condition": "スタッドレス 禁煙 5人乗り ETC車載器",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月6日 ～ 12月8日",
