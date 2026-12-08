@@ -678,7 +678,7 @@
   "4a0fdc0f158c8b8a": {
    "car": "RAV4HV 車両番号8416",
    "condition": "禁煙5人乗り ｽﾀｯﾄﾞﾚｽ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T12:15+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
