@@ -318,7 +318,7 @@
   "21d4d4f736cd9346": {
    "car": "プリウス 郡山300わ1032",
    "condition": "禁煙 AT ETC車載器 ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T09:55+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月10日",
@@ -603,7 +603,7 @@
   "37b3e72b5a52ff3a": {
    "car": "カローラツーリング 車両番号2801",
    "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T12:05+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
@@ -1908,7 +1908,7 @@
   "d521fb96733afa69": {
    "car": "ノア 車両番号3156",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T12:00+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
