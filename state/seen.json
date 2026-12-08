@@ -618,7 +618,7 @@
   "38c6a84d6113e4b3": {
    "car": "プリウス 車両番号4963",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T12:00+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
