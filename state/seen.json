@@ -105,6 +105,21 @@
    "start_shop": "トヨタレンタリース大阪 枚方市駅前店",
    "tel": "072-843-1100"
   },
+  "153c8df9974ee032": {
+   "car": "アルファードHEV 車両番号 5091",
+   "condition": "禁煙車 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T16:45+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
+  },
   "18163fba79a8a5c6": {
    "car": "カローラHV 八戸300わ1890",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -138,7 +153,7 @@
   "1d0b8fff967f607c": {
    "car": "カローラツーリングHV 車両番号山形300わ2324",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T16:30+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
