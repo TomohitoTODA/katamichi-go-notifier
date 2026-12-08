@@ -180,21 +180,6 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
-  "153c8df9974ee032": {
-   "car": "アルファードHEV 車両番号 5091",
-   "condition": "禁煙車 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T15:50+09:00",
-   "notified": false,
-   "period": "2026年12月8日 ～ 12月10日",
-   "reserve_shop": "吾妻橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 墨田区",
-   "start_shop": "トヨタモビリティサービス 吾妻橋店",
-   "tel": "03-3626-5300"
-  },
   "18163fba79a8a5c6": {
    "car": "カローラHV 八戸300わ1890",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1724,21 +1709,6 @@
    "start_place": "静岡県 静岡市",
    "start_shop": "トヨタレンタリース静岡 八幡店",
    "tel": "0120-0100-43"
-  },
-  "df6b56bb45db53c3": {
-   "car": "カローラツーリング 車両番号4076",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T12:20+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "浅草橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 台東区",
-   "start_shop": "トヨタモビリティサービス 浅草橋店",
-   "tel": "03-5821-6324"
   },
   "df74a6ca15ff19e5": {
    "car": "アクア 車両番号 7900",
