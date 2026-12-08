@@ -588,7 +588,7 @@
   "5c27312ba29a450e": {
    "car": "プリウス 車両番号3425",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T15:45+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
