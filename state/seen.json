@@ -1140,6 +1140,21 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
+  "7b2fabb0c17a97bf": {
+   "car": "ノア 車両番号2941",
+   "condition": "禁煙車 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "81c8e260359a303d": {
    "car": "プリウス 車両番号5686",
    "condition": "禁煙・５人乗",
