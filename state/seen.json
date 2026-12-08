@@ -945,21 +945,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
-  "932d36fe1c633aed": {
-   "car": "カローラ 車両番号 2841",
-   "condition": "禁煙・5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月6日 ～ 12月8日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
-   "tel": "0120-921-758"
-  },
   "964bbadefbdfd53e": {
    "car": "シエンタ 仙台502わ2086",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 7人乗り",
