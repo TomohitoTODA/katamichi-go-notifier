@@ -408,7 +408,7 @@
   "2d990b7e62ac29b4": {
    "car": "アルファードHEV 青森300わ3091",
    "condition": "8人乗・禁煙車 スタッドレス",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月5日 ～ 12月12日",
@@ -783,7 +783,7 @@
   "67ad15ceb9c34347": {
    "car": "カローラHV 青森300わ2778",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月10日",
