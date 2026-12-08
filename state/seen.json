@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "000f2666c51c65e1": {
    "car": "アルファード 車両番号3100",
@@ -499,7 +498,7 @@
   "4c8827564cdc7f8c": {
    "car": "ヤリス 白河500わ540",
    "condition": "禁煙 AT ナビ・ETC車載器付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T20:20+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
