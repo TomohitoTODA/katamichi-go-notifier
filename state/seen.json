@@ -1533,7 +1533,7 @@
   "fe1972b4f5c3d7a7": {
    "car": "アルファードHEV 車両番号 5083",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T13:50+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
