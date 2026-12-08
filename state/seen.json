@@ -1514,6 +1514,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "fe1972b4f5c3d7a7": {
+   "car": "アルファードHEV 車両番号 5083",
+   "condition": "禁煙・8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T13:50+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
   }
  }
 }
