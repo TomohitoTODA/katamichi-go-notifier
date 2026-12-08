@@ -60,6 +60,21 @@
    "start_shop": "トヨタレンタリース京都 三条京阪北店",
    "tel": "075-762-0115"
   },
+  "0252a9681d5a1325": {
+   "car": "ルーミー 車両番号3397",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
+  },
   "02849d389809f20b": {
    "car": "ヤリス 車両番号 山形501わ0831",
    "condition": "A/T・2WD・禁煙・ナビ付・ETC付 スタッドレス",
@@ -735,21 +750,6 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
-  "61b4b58433789c0c": {
-   "car": "アクア 車両番号5404",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T18:45+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "高尾店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 八王子市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
-   "tel": "042-667-0100"
-  },
   "651b8e4a6a7f989c": {
    "car": "アルファード 車両番号3315",
    "condition": "禁煙 8人乗り",
@@ -839,6 +839,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "6e45bf581ab571c1": {
+   "car": "アクア 車両番号5404",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "高尾店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
+   "tel": "042-667-0100"
   },
   "7110ef74e42af3ea": {
    "car": "ルーミー車両番号8041",
@@ -1380,21 +1395,6 @@
    "start_shop": "トヨタモビリティサービス 吾妻橋店",
    "tel": "03-3626-5300"
   },
-  "aa1ef8a86aecfde4": {
-   "car": "ヤリス 車両番号4961",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-07T18:50+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "福生駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 福生市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 福生駅前店",
-   "tel": "042-551-0100"
-  },
   "aa3927ebf8881404": {
    "car": "カローラツーリング 車両番号1478",
    "condition": "禁煙 5人乗り（スタッドレスタイヤ）",
@@ -1574,6 +1574,21 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
+  },
+  "c7544e7d39bf67e4": {
+   "car": "ヤリス 車両番号4961",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-08T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月8日 ～ 12月10日",
+   "reserve_shop": "福生駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 福生市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 福生駅前店",
+   "tel": "042-551-0100"
   },
   "c95ac78b940b16ef": {
    "car": "カローラクロスHEV (スタッドレスタイヤ) 車両番号 6088",
@@ -1830,13 +1845,13 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
    "tel": "042-667-0100"
   },
-  "e313cfb2704a3411": {
+  "e382b09d0ac4b577": {
    "car": "ヤリス 車両番号1992",
    "condition": "禁煙 5人乗り",
    "ended": false,
-   "first_seen": "2026-12-07T18:40+09:00",
+   "first_seen": "2026-12-08T10:30+09:00",
    "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
+   "period": "2026年12月8日 ～ 12月10日",
    "reserve_shop": "京都駅新幹線口店",
    "return_area": "中部",
    "return_shop": "トヨタレンタリース静岡",
