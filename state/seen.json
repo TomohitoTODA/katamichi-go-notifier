@@ -390,6 +390,21 @@
    "start_shop": "トヨタレンタリース大阪 新大阪店",
    "tel": "06-6301-0100"
   },
+  "38f8d58a32401333": {
+   "car": "シエンタ 車両番号5317",
+   "condition": "禁煙7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T13:20+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
+  },
   "3c7c06a2a89fdd0c": {
    "car": "ヤリス 宮城502わ7874",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
