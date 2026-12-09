@@ -33,7 +33,7 @@
   "02228817a9b4ab07": {
    "car": "ヤリスHV 車両番号8151",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T15:50+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
@@ -525,21 +525,6 @@
    "start_shop": "トヨタレンタリース大阪 歌島橋店",
    "tel": "06-6473-0100"
   },
-  "67ad15ceb9c34347": {
-   "car": "カローラHV 青森300わ2778",
-   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月3日 ～ 12月10日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "岩手県 盛岡市",
-   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
-   "tel": "019-606-3076"
-  },
   "68e3c59c25460a06": {
    "car": "シエンタ 車両番号4106",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ付き）",
@@ -704,21 +689,6 @@
    "start_place": "福島県 会津若松市",
    "start_shop": "トヨタレンタリース新福島 会津若松駅店",
    "tel": "0242-32-0100"
-  },
-  "7a9e7b06ea81b0eb": {
-   "car": "RAV4 HEV 青森300わ3473",
-   "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月6日 ～ 12月12日",
-   "reserve_shop": "仙台駅東口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
-   "tel": "022-293-0100"
   },
   "7b2fabb0c17a97bf": {
    "car": "ノア 車両番号2941",
@@ -1034,21 +1004,6 @@
    "start_place": "青森県 青森市",
    "start_shop": "トヨタレンタリース青森 新青森駅西口店",
    "tel": "017-782-7298"
-  },
-  "ad6b8eb33c048272": {
-   "car": "アルファードHEV 青森300わ3182",
-   "condition": "8人乗・禁煙車 スタッドレス",
-   "ended": true,
-   "first_seen": "2026-12-07T09:35+09:00",
-   "notified": false,
-   "period": "2026年12月5日 ～ 12月12日",
-   "reserve_shop": "中目黒山手通り店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "関東",
-   "start_place": "東京都 目黒区",
-   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
-   "tel": "03-5725-3210"
   },
   "b9a30495fd4b9bed": {
    "car": "ヤリスHV 車両番号山形500わ9512",
