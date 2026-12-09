@@ -1038,7 +1038,7 @@
   "9d95fd26a689eecf": {
    "car": "シエンタ 車両番号 8865",
    "condition": "禁煙・7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T14:00+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
