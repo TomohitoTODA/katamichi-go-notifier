@@ -255,6 +255,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "28ec0a3d7b53860e": {
+   "car": "アクア 車両番号1668",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T15:05+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
+  },
   "292f6eeb43c4eb28": {
    "car": "ノア 宮城300わ5918",
    "condition": "禁煙 AT ナビ・ETC付き 8人乗り ｽﾀｯﾄﾞﾚｽ",
@@ -959,6 +974,21 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
    "tel": "024-942-0100"
+  },
+  "98947f98c61578e1": {
+   "car": "アルファード 車両番号1572",
+   "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-09T15:05+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "昭和通り店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 静岡市",
+   "start_shop": "トヨタレンタリース静岡 昭和通り店",
+   "tel": "054-252-0100"
   },
   "9d13a96ef96c257a": {
    "car": "カローラクロスHV 宮城300わ6577",
