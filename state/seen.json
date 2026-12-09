@@ -270,6 +270,21 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
+  "2b79177fa6c394f6": {
+   "car": "ルーミー 白河500わ517",
+   "condition": "５人乗り 禁煙 AT",
+   "ended": false,
+   "first_seen": "2026-12-09T20:50+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "仙台空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 岩沼市",
+   "start_shop": "トヨタレンタリース宮城 仙台空港店",
+   "tel": "0223-22-0100"
+  },
   "2d990b7e62ac29b4": {
    "car": "アルファードHEV 青森300わ3091",
    "condition": "8人乗・禁煙車 スタッドレス",
