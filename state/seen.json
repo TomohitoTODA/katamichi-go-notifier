@@ -123,7 +123,7 @@
   "18163fba79a8a5c6": {
    "car": "カローラHV 八戸300わ1890",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-07T09:35+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月10日",
@@ -1154,6 +1154,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "d48fad18a95f3bc8": {
+   "car": "カローラスポーツHV 庄内300わ0503",
+   "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-09T09:50+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "卸町店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 卸町店",
+   "tel": "022-237-0100"
   },
   "d50196d6e8f5a528": {
    "car": "カローラツーリング 車両番号4894",
