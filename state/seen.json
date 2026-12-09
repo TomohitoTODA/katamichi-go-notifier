@@ -93,7 +93,7 @@
   "11f39e9792d0f467": {
    "car": "タウンエースバン 車両番号4406",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-08T11:35+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
