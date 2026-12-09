@@ -60,6 +60,21 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
+  "05e87567f841069f": {
+   "car": "カローラツーリングHV 車輛番号 0943",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-09T12:20+09:00",
+   "notified": true,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "品川高輪口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 港区",
+   "start_shop": "トヨタモビリティサービス 品川高輪口店",
+   "tel": "03-3473-5021"
+  },
   "14495de2769e85d2": {
    "car": "ヤリス 山形501わ0719",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -89,6 +104,21 @@
    "start_place": "岩手県 二戸市",
    "start_shop": "トヨタレンタリース岩手 二戸駅新幹線口店",
    "tel": "019-606-3076"
+  },
+  "1823164aad7212a2": {
+   "car": "カローラツーリング 車輛番号 1392",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T12:20+09:00",
+   "notified": true,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "184cb7480984ed93": {
    "car": "ライトエースV 車両番号351",
@@ -1409,6 +1439,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
+  },
+  "dc52b9087fd40f3d": {
+   "car": "ヤリス 車輛番号 7727",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-09T12:20+09:00",
+   "notified": true,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "de725e3ca77fbaca": {
    "car": "ヤリス 車両番号 8711",
