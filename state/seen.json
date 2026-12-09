@@ -423,7 +423,7 @@
   "414fbddad24cb596": {
    "car": "アクア 山形501わ0512",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T09:35+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
