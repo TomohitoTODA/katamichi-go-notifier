@@ -963,7 +963,7 @@
   "86fa99b178832abd": {
    "car": "カムリ 仙台300わ6583",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T15:40+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月12日",
