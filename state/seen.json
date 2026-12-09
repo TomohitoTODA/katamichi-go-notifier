@@ -1443,9 +1443,9 @@
   "dc52b9087fd40f3d": {
    "car": "ヤリス 車輛番号 7727",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
