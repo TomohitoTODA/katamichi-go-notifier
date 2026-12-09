@@ -753,7 +753,7 @@
   "75fbe8c5c2205311": {
    "car": "ノアHEV (スタッドレスタイヤ) 車両番号 1940",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:50+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -1623,7 +1623,7 @@
   "e311311bc01cc1b0": {
    "car": "タウンエースV 車両番号2461",
    "condition": "禁煙 2/5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T15:10+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
