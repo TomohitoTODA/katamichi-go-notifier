@@ -1635,6 +1635,21 @@
    "start_shop": "トヨタモビリティサービス 中野駅前店",
    "tel": "03-3383-0100"
   },
+  "e3d59c11ba203bec": {
+   "car": "プリウス 白河300わ191",
+   "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-09T16:40+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "本町店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 本町店",
+   "tel": "022-224-0100"
+  },
   "e519352bda20541e": {
    "car": "ノア 車両番号4740",
    "condition": "禁煙・8人乗",
