@@ -378,7 +378,7 @@
   "38f8d58a32401333": {
    "car": "シエンタ 車両番号5317",
    "condition": "禁煙7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:20+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -1035,6 +1035,21 @@
    "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
    "tel": "019-606-3076"
   },
+  "9d95fd26a689eecf": {
+   "car": "シエンタ 車両番号 8865",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T14:00+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 常滑市",
+   "start_shop": "トヨタレンタリース愛知 中部国際空港店",
+   "tel": "0120-001-319"
+  },
   "a1b396c2b881fb9d": {
    "car": "カローラツーリング 車両番号1792",
    "condition": "禁煙5人乗り",
@@ -1668,7 +1683,7 @@
   "e85c6180e694f376": {
    "car": "カローラツーリング 車両番号3124",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:25+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -1683,7 +1698,7 @@
   "ea88943542345d2d": {
    "car": "アクア 車輛番号 6092",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -1728,7 +1743,7 @@
   "f05da771913e7bd2": {
    "car": "クラウンクロスオーバーHEV 青森300わ3098",
    "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:10+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月16日",
