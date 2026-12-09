@@ -813,7 +813,7 @@
   "7a5f40c5986ac982": {
    "car": "ヤリスHV 車両番号山形500わ9176",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
@@ -1293,7 +1293,7 @@
   "b9a30495fd4b9bed": {
    "car": "ヤリスHV 車両番号山形500わ9512",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月9日",
