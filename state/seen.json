@@ -555,6 +555,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "5b5e7de764ba62d2": {
+   "car": "ルーミー 登録番号4589",
+   "condition": "禁煙車 5人乗 スタッドレス付",
+   "ended": false,
+   "first_seen": "2026-12-09T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "西長堀駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 西長堀駅前店",
+   "tel": "06-6531-7155"
+  },
   "5c27312ba29a450e": {
    "car": "プリウス 車両番号3425",
    "condition": "禁煙車 5人乗り",
@@ -573,7 +588,7 @@
   "628d2ee04ffbb27b": {
    "car": "ノア 車両番号1286",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:05+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -719,6 +734,21 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
+  },
+  "78bbb80d5be3fe75": {
+   "car": "ハリアーＨＶ 車両番号7544",
+   "condition": "禁煙車 5人乗 スタッドレス付",
+   "ended": true,
+   "first_seen": "2026-12-09T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "品川高輪口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 港区",
+   "start_shop": "トヨタモビリティサービス 品川高輪口店",
+   "tel": "03-3473-5021"
   },
   "7a20238289e2bebe": {
    "car": "シエンタ 車両番号8213",
@@ -1125,6 +1155,21 @@
    "start_shop": "トヨタレンタリース青森 新青森駅西口店",
    "tel": "017-782-7298"
   },
+  "ab139dc847b01063": {
+   "car": "ノア 登録番号5727",
+   "condition": "禁煙車 8人乗 スタッド付",
+   "ended": false,
+   "first_seen": "2026-12-09T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
+  },
   "ab54b772551b15cc": {
    "car": "ヤリス 車両番号7631",
    "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
@@ -1203,7 +1248,7 @@
   "c1ad7ba48e4e7ca3": {
    "car": "ノア 車両番号1894",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:05+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -1293,7 +1338,7 @@
   "ca1137a3073cd87c": {
    "car": "ノア 車両番号3637",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:05+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
