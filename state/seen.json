@@ -708,7 +708,7 @@
   "754226812a896132": {
    "car": "シエンタHV 弘前500わ595",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月14日",
@@ -1443,7 +1443,7 @@
   "d48fad18a95f3bc8": {
    "car": "カローラスポーツHV 庄内300わ0503",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -1754,6 +1754,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
+  },
+  "f7b4d88f76d45321": {
+   "car": "プリウスPHV 車両番号 483",
+   "condition": "禁煙・5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-09T14:05+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
   },
   "fa2103386511b065": {
    "car": "ノアHV 宮城300わ6930",
