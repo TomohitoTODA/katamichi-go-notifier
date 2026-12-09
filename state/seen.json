@@ -90,6 +90,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "105da27e9f4fc704": {
+   "car": "シエンタHEV 車両番号3950",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T15:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "横浜駅中央西口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市神奈川区",
+   "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
+   "tel": "045-314-0100"
+  },
   "14495de2769e85d2": {
    "car": "ヤリス 山形501わ0719",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -599,6 +614,21 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
+  },
+  "61573d9eb9d0ae3e": {
+   "car": "カローラツーリングHEV 車両番号1355",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T15:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "横浜駅中央西口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市神奈川区",
+   "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
+   "tel": "045-314-0100"
   },
   "628d2ee04ffbb27b": {
    "car": "ノア 車両番号1286",
@@ -1170,6 +1200,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "ac36c78cc80674a6": {
+   "car": "シエンタHEV 車両番号3958",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T15:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "横浜駅中央西口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市神奈川区",
+   "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
+   "tel": "045-314-0100"
+  },
   "af2194c374d75b85": {
    "car": "ＲＡＶ4 登録番号4053",
    "condition": "禁煙5人乗り スタッドレス",
@@ -1574,6 +1619,21 @@
    "start_place": "福岡県 福岡市博多区",
    "start_shop": "トヨタレンタリース福岡 福岡空港店",
    "tel": "092-621-0100"
+  },
+  "e311311bc01cc1b0": {
+   "car": "タウンエースV 車両番号2461",
+   "condition": "禁煙 2/5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T15:10+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月11日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
   },
   "e519352bda20541e": {
    "car": "ノア 車両番号4740",
