@@ -1398,7 +1398,7 @@
   "db3a33934132421a": {
    "car": "ノア 登録番号2585",
    "condition": "禁煙車 8人乗 スタッド付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
