@@ -225,6 +225,21 @@
    "start_shop": "トヨタレンタリース新福島 いわき駅前店",
    "tel": "0246-85-5539"
   },
+  "286bfeedc7aff1b9": {
+   "car": "ヤリス 車両番号 8711",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T07:55+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "新幹線鹿児島中央駅西口店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 鹿児島市",
+   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
+   "tel": "099-285-0100"
+  },
   "28b039092b045951": {
    "car": "ライズHEV 車両番号3757",
    "condition": "禁煙 5人乗り",
@@ -1634,21 +1649,6 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
-  },
-  "de725e3ca77fbaca": {
-   "car": "ヤリス 車両番号 8711",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月9日 ～ 12月11日",
-   "reserve_shop": "新幹線鹿児島中央駅西口店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 鹿児島市",
-   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
-   "tel": "099-285-0100"
   },
   "df97d30fd266f41e": {
    "car": "プリウス 山形500わ9677",
