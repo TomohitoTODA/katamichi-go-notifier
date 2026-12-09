@@ -420,21 +420,6 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
-  "3c7c06a2a89fdd0c": {
-   "car": "ヤリス 宮城502わ7874",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月4日 ～ 12月9日",
-   "reserve_shop": "福島駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース福島 福島駅前店",
-   "tel": "024-524-0100"
-  },
   "414fbddad24cb596": {
    "car": "アクア 山形501わ0512",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -933,7 +918,7 @@
   "8e363828fb26915b": {
    "car": "アルファード 車両番号4787",
    "condition": "禁煙・8人乗",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月10日",
@@ -1590,21 +1575,6 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
-  "e1055535e6f48353": {
-   "car": "アクア 登録番号 5993",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-09T13:25+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "福岡空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース宮崎",
-   "start_area": "九州",
-   "start_place": "福岡県 福岡市博多区",
-   "start_shop": "トヨタレンタリース福岡 福岡空港店",
-   "tel": "092-621-0100"
-  },
   "e311311bc01cc1b0": {
    "car": "タウンエースV 車両番号2461",
    "condition": "禁煙 2/5人乗り",
@@ -1664,21 +1634,6 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
-  },
-  "eb08b565bb99ed36": {
-   "car": "ヤリス 仙台502わ･966",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月10日",
-   "reserve_shop": "福島駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
-   "tel": "024-531-0100"
   },
   "edf0a40310c75c6c": {
    "car": "アルファード",
