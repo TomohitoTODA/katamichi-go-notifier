@@ -570,6 +570,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "56a6dc0fac229ea4": {
+   "car": "ヤリス 仙台502わ5253",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-09T16:10+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月13日",
+   "reserve_shop": "青森予約センター（営業時間 9:00-17:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース仙台",
+   "start_area": "東北",
+   "start_place": "青森県 八戸市",
+   "start_shop": "トヨタレンタリース青森 八戸駅西口店",
+   "tel": "017-782-7298"
+  },
   "5873bea81816cd28": {
    "car": "ノア 車両番号 6499",
    "condition": "禁煙・8人乗り",
@@ -1293,7 +1308,7 @@
   "c1ad7ba48e4e7ca3": {
    "car": "ノア 車両番号1894",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
