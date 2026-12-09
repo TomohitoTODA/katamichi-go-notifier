@@ -108,9 +108,9 @@
   "1823164aad7212a2": {
    "car": "カローラツーリング 車輛番号 1392",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
@@ -183,7 +183,7 @@
   "21e9a68cfdca59f8": {
    "car": "ルーミー 車両番号4048",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
@@ -1563,7 +1563,7 @@
   "fb02637be6f6bf21": {
    "car": "ノア 車輛番号 0782",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
