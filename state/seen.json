@@ -1053,7 +1053,7 @@
   "94e6cdc215b52065": {
    "car": "ヤリス 福島501わ4346",
    "condition": "禁煙 AT スタッドレス ETC ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T20:05+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月11日",
