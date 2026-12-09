@@ -210,21 +210,6 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
-  "2491bfb8fcfc4f48": {
-   "car": "カローラクロスHEV 車両番号905",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月9日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
-  },
   "26c24f336a7acb9d": {
    "car": "アルファードHV 車両番号5667",
    "condition": "禁煙 8人乗り",
@@ -783,7 +768,7 @@
   "781bdb81dfd185bf": {
    "car": "シエンタHEV 車両番号4729",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:55+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
