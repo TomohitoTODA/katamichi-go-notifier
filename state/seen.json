@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0276bcca27c4f5cd": {
    "car": "ルーミー 車両番号2227",
@@ -270,21 +269,6 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
-  },
-  "292f6eeb43c4eb28": {
-   "car": "ノア 宮城300わ5918",
-   "condition": "禁煙 AT ナビ・ETC付き 8人乗り ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月6日 ～ 12月11日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 花巻市",
-   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
-   "tel": "019-606-3076"
   },
   "2d990b7e62ac29b4": {
    "car": "アルファードHEV 青森300わ3091",
@@ -754,7 +738,7 @@
   "69bf03fdac5a36f1": {
    "car": "アクア 車両番号5397",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T14:50+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -1215,6 +1199,21 @@
    "start_place": "大分県 国東市",
    "start_shop": "トヨタレンタリース大分 大分空港店",
    "tel": "0978-67-0007"
+  },
+  "94393ac888b1bf10": {
+   "car": "ノア 宮城300わ5918",
+   "condition": "禁煙 AT ナビ・ETC付き 8人乗り ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-12-10T15:50+09:00",
+   "notified": false,
+   "period": "2026年12月6日 ～ 12月13日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 花巻市",
+   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
+   "tel": "019-606-3076"
   },
   "94e6cdc215b52065": {
    "car": "ヤリス 福島501わ4346",
