@@ -918,7 +918,7 @@
   "83bee83ec9928a8f": {
    "car": "ルーミー 白河500わ517",
    "condition": "５人乗り 禁煙 AT",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T20:55+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -1383,7 +1383,7 @@
   "c17de153aeef7881": {
    "car": "アルファード 車両番号1563",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
