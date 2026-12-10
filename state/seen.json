@@ -2028,7 +2028,7 @@
   "f5b80955b54c4f6a": {
    "car": "ノア 登録番号5928",
    "condition": "禁煙8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T11:25+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
