@@ -120,21 +120,6 @@
    "start_shop": "トヨタレンタリース名古屋 西春店",
    "tel": "0120-921-758"
   },
-  "1823164aad7212a2": {
-   "car": "カローラツーリング 車輛番号 1392",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月9日 ～ 12月11日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "1d0b8fff967f607c": {
    "car": "カローラツーリングHV 車両番号山形300わ2324",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -359,21 +344,6 @@
    "start_place": "静岡県 静岡市",
    "start_shop": "トヨタレンタリース静岡 八幡店",
    "tel": "0120-0100-43"
-  },
-  "34ec6486c9e85a83": {
-   "car": "ヤリスクロス 車両番号2959",
-   "condition": "禁煙 ５人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月8日 ～ 12月10日",
-   "reserve_shop": "成田空港店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
   },
   "37b3e72b5a52ff3a": {
    "car": "カローラツーリング 車両番号2801",
