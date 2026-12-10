@@ -933,7 +933,7 @@
   "7e72d641dd0d497c": {
    "car": "ｶﾛｰﾗﾂｰﾘﾝｸﾞ 登録番号9401",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T15:30+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
