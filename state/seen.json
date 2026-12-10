@@ -1683,7 +1683,7 @@
   "e11a4be508f3b12c": {
    "car": "ヤリスHV 弘前500わ232",
    "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T17:00+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月16日",
@@ -1833,7 +1833,7 @@
   "fa2103386511b065": {
    "car": "ノアHV 宮城300わ6930",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月11日",
