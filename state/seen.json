@@ -873,7 +873,7 @@
   "80a6b17ac452db15": {
    "car": "ヤリス 車両番号3521",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:10+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
