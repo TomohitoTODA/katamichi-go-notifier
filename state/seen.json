@@ -540,6 +540,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "517c3e78d91ec19e": {
+   "car": "ヤリス 白河500わ943",
+   "condition": "禁煙 AT ETC車載器 ナビ 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T15:00+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月13日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "51b838fba044f198": {
    "car": "ヤリス 車両番号 1155",
    "condition": "禁煙車 5人乗り",
