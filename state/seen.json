@@ -1758,7 +1758,7 @@
   "daa19d3631646e88": {
    "car": "シエンタHEV 車両番号3958",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T13:55+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
