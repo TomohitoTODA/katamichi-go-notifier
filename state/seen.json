@@ -513,7 +513,7 @@
   "517c3e78d91ec19e": {
    "car": "ヤリス 白河500わ943",
    "condition": "禁煙 AT ETC車載器 ナビ 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T15:00+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月13日",
