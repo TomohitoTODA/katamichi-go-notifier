@@ -558,7 +558,7 @@
   "56a6dc0fac229ea4": {
    "car": "ヤリス 仙台502わ5253",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T16:10+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月13日",
