@@ -423,9 +423,9 @@
   "3e824250b6efbd86": {
    "car": "ヤリスクロス 車両番号2957",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T12:25+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
    "reserve_shop": "浅草橋店",
    "return_area": "近畿",
