@@ -615,6 +615,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "5edf2e302fde0b39": {
+   "car": "シエンタHEV 車両番号2299",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T13:50+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "調布店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 調布市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
+   "tel": "042-481-0100"
+  },
   "61573d9eb9d0ae3e": {
    "car": "カローラツーリングHEV 車両番号1355",
    "condition": "禁煙 5人乗り",
@@ -704,21 +719,6 @@
    "start_place": "静岡県 富士市",
    "start_shop": "トヨタレンタリース静岡 新富士駅前店",
    "tel": "0545-63-0100"
-  },
-  "6e45bf581ab571c1": {
-   "car": "アクア 車両番号5404",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月8日 ～ 12月10日",
-   "reserve_shop": "高尾店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 八王子市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
-   "tel": "042-667-0100"
   },
   "6e4c6bea40c153f4": {
    "car": "ヤリスHEV 車両番号1655",
@@ -1169,6 +1169,21 @@
    "start_place": "静岡県 静岡市",
    "start_shop": "トヨタレンタリース静岡 昭和通り店",
    "tel": "054-252-0100"
+  },
+  "9a4c82aef79005f8": {
+   "car": "アクア 車両番号5404",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T13:50+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "高尾店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
+   "tel": "042-667-0100"
   },
   "9d13a96ef96c257a": {
    "car": "カローラクロスHV 宮城300わ6577",
@@ -1949,21 +1964,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
-  },
-  "f5b80955b54c4f6a": {
-   "car": "ノア 登録番号5928",
-   "condition": "禁煙8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T11:25+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "なんばターミナル店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
-   "tel": "06-6647-0100"
   },
   "f7b4d88f76d45321": {
    "car": "プリウスPHV 車両番号 483",
