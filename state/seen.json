@@ -1308,7 +1308,7 @@
   "9fb13f3e4db1c7c8": {
    "car": "プリウス 会津300わ454",
    "condition": "5人乗り・禁煙車・ＡＴ・ＥＴＣ車載器",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T18:25+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月14日",
