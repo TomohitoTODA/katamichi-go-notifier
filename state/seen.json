@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "000f2666c51c65e1": {
    "car": "アルファード 車両番号3100",
@@ -124,7 +123,7 @@
   "13d3b6ab47a0e7d9": {
    "car": "カローラ 登録番号9383",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T11:25+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -1096,6 +1095,21 @@
    "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
    "tel": "03-5725-3210"
   },
+  "916328b08bd2781a": {
+   "car": "カローラツーリング 登録番号9032",
+   "condition": "禁煙5人乗り スタッドレス",
+   "ended": true,
+   "first_seen": "2026-12-10T11:40+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "中目黒山手通り店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 目黒区",
+   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
+   "tel": "03-5725-3210"
+  },
   "927c6ae3e05b8393": {
    "car": "プリウス 車両番号山形300わ1851",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -1144,7 +1158,7 @@
   "9bb799289c3b2884": {
    "car": "カローラツーリング 登録番号2448",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T11:25+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -1875,6 +1889,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "ede91ce14677dce4": {
+   "car": "カローラツーリング 登録番号3657",
+   "condition": "禁煙5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T11:40+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "中目黒山手通り店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 目黒区",
+   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
+   "tel": "03-5725-3210"
   },
   "edf0a40310c75c6c": {
    "car": "アルファード",
