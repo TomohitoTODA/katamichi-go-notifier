@@ -753,7 +753,7 @@
   "728ce0de355a0738": {
    "car": "ノアHEV 車両番号 8370",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T12:45+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -1439,6 +1439,21 @@
    "start_place": "東京都 墨田区",
    "start_shop": "トヨタモビリティサービス 錦糸町店",
    "tel": "03-3635-0100"
+  },
+  "b51f29cd048843b3": {
+   "car": "ルーミー 車両番号 4632",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T12:50+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 金山駅前店",
+   "tel": "0120-921-758"
   },
   "b612c058582ab868": {
    "car": "ルーミー 青森501わ5032",
