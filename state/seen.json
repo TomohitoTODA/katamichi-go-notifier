@@ -1683,9 +1683,9 @@
   "cfc48f09f80cb1b5": {
    "car": "パッソ 車両番号2575",
    "condition": "禁煙・５人乗り・スタッドレス",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-10T11:55+09:00",
-   "notified": false,
+   "notified": true,
    "period": "2026年12月10日 ～ 12月11日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
