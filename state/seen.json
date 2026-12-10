@@ -738,7 +738,7 @@
   "7339c0583bb94018": {
    "car": "アクア 車両番号3239",
    "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T10:25+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
