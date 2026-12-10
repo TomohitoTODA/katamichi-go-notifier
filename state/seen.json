@@ -1668,7 +1668,7 @@
   "df97d30fd266f41e": {
    "car": "プリウス 山形500わ9677",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
