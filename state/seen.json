@@ -1875,21 +1875,6 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
-  "ede91ce14677dce4": {
-   "car": "カローラツーリング 登録番号3657",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T11:40+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "中目黒山手通り店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 目黒区",
-   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
-   "tel": "03-5725-3210"
-  },
   "edf0a40310c75c6c": {
    "car": "アルファード",
    "condition": "禁煙車8人乗り",
