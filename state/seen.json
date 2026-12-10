@@ -165,21 +165,6 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
-  "20c0bff3015606eb": {
-   "car": "ヤリス 車両番号 5578",
-   "condition": "禁煙・５人乗り",
-   "ended": false,
-   "first_seen": "2026-12-10T16:55+09:00",
-   "notified": false,
-   "period": "2026年12月11日 ～ 12月13日",
-   "reserve_shop": "福岡空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース宮崎",
-   "start_area": "九州",
-   "start_place": "福岡県 福岡市博多区",
-   "start_shop": "トヨタレンタリース福岡 福岡空港店",
-   "tel": "092-621-0100"
-  },
   "2193aea75fe84d9e": {
    "car": "カローラツーリング 車両番号 881",
    "condition": "禁煙車 ５人乗 ガソリン車 スタッドレス",
