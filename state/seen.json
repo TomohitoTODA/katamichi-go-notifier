@@ -513,7 +513,7 @@
   "4fffc85bb6da4575": {
    "car": "フィールダー 八戸500わ9155",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月3日 ～ 12月10日",
@@ -1814,6 +1814,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
+  },
+  "f8314bd25f354be3": {
+   "car": "カローラHV 仙台300わ7775",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T10:00+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月13日",
+   "reserve_shop": "福島空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 石川郡玉川村",
+   "start_shop": "トヨタレンタリース新福島 福島空港店",
+   "tel": "0247-57-1371"
   },
   "fa2103386511b065": {
    "car": "ノアHV 宮城300わ6930",
