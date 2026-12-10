@@ -1443,7 +1443,7 @@
   "ab54b772551b15cc": {
    "car": "ヤリス 車両番号7631",
    "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
