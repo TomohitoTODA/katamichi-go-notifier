@@ -738,7 +738,7 @@
   "6e4c6bea40c153f4": {
    "car": "ヤリスHEV 車両番号1655",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T10:30+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -1758,7 +1758,7 @@
   "da89af04bce290f5": {
    "car": "ヤリス 山形501わ602",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T10:30+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
