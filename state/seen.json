@@ -678,7 +678,7 @@
   "675ffcbb3cd3a959": {
    "car": "ライズHEV 車両番号3757",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T10:05+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -948,7 +948,7 @@
   "80c14e3a7b14d132": {
    "car": "シエンタHEV 山形500わ9677",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
@@ -1049,6 +1049,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "8e363828fb26915b": {
+   "car": "アルファード 車両番号4787",
+   "condition": "禁煙・8人乗",
+   "ended": true,
+   "first_seen": "2026-12-10T13:40+09:00",
+   "notified": false,
+   "period": "2026年12月7日 ～ 12月10日",
+   "reserve_shop": "りんくうタウン駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 泉佐野市",
+   "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
+   "tel": "072-463-0100"
   },
   "8e438ab769d76837": {
    "car": "ノア 車両番号山形300わ1912",
@@ -1323,7 +1338,7 @@
   "a962b4e421ee5ace": {
    "car": "ヤリスHV 山形501わ1135",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
