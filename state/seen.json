@@ -30,6 +30,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "0276bcca27c4f5cd": {
+   "car": "ルーミー 車両番号2227",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "037f78d50935ef98": {
    "car": "ヤリス 車両番号 7271",
    "condition": "禁煙・5人乗り",
@@ -689,6 +704,21 @@
    "start_place": "東京都 八王子市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
    "tel": "042-667-0100"
+  },
+  "6e4c6bea40c153f4": {
+   "car": "ヤリスHEV 車両番号1655",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   },
   "72da4dc4f0171653": {
    "car": "ノア 車両番号4580",
@@ -1515,6 +1545,21 @@
    "start_shop": "トヨタレンタリース新福島 泉駅前店",
    "tel": "0246-75-1550"
   },
+  "d200078e1b987f1f": {
+   "car": "アクア 車両番号4781",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
+   "ended": false,
+   "first_seen": "2026-12-10T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "錦糸町店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 錦糸町店",
+   "tel": "03-3635-0100"
+  },
   "d2826de5f11c1267": {
    "car": "ノアHV 車両番号9359",
    "condition": "禁煙 8人乗り",
@@ -1619,6 +1664,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
+  },
+  "da89af04bce290f5": {
+   "car": "ヤリス 山形501わ602",
+   "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-10T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "新白河駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "福島県 西白河郡西郷村",
+   "start_shop": "トヨタレンタリース新福島 新白河駅新幹線口店",
+   "tel": "0248-21-0100"
   },
   "db981d0e9cc96526": {
    "car": "クラウンクロスオーバーHEV 車両番号3817",
@@ -1845,6 +1905,21 @@
    "start_shop": "トヨタレンタリース新福島 福島空港店",
    "tel": "0247-57-1371"
   },
+  "f862d320e09ec0eb": {
+   "car": "ヤリス 車両番号2529",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
+   "ended": true,
+   "first_seen": "2026-12-10T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "本郷三丁目駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 文京区",
+   "start_shop": "トヨタモビリティサービス 本郷三丁目駅前店",
+   "tel": "03-3817-7100"
+  },
   "fa2103386511b065": {
    "car": "ノアHV 宮城300わ6930",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
@@ -1859,6 +1934,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "fadd22bd7888e272": {
+   "car": "シエンタ 車両番号山形501わ306",
+   "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "仙台駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
+   "tel": "022-213-0100"
   }
  }
 }
