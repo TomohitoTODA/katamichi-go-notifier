@@ -420,21 +420,6 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
-  "3d5efa47ca33ec37": {
-   "car": "ｱﾙﾌｧｰﾄﾞ 登録番号0476",
-   "condition": "禁煙・8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T15:20+09:00",
-   "notified": false,
-   "period": "2026年12月11日 ～ 12月13日",
-   "reserve_shop": "なんばターミナル店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
-   "tel": "06-6647-0100"
-  },
   "3e824250b6efbd86": {
    "car": "ヤリスクロス 車両番号2957",
    "condition": "禁煙 5人乗り",
@@ -884,21 +869,6 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 西三条店",
    "tel": "075-811-1100"
-  },
-  "78e00ac9b64f0ac9": {
-   "car": "ｱﾙﾌｧｰﾄﾞ 登録番号9443",
-   "condition": "禁煙・8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T15:30+09:00",
-   "notified": false,
-   "period": "2026年12月11日 ～ 12月13日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "03-3744-0100"
   },
   "7a5f40c5986ac982": {
    "car": "ヤリスHV 車両番号山形500わ9176",
