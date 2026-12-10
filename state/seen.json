@@ -930,6 +930,21 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
+  "7e9ec53ffc0ab252": {
+   "car": "シエンタ 車両番号 4036",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T12:40+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "80a6b17ac452db15": {
    "car": "ヤリス 車両番号3521",
    "condition": "禁煙 5人乗り",
@@ -2058,7 +2073,7 @@
   "fce5e677b56666d2": {
    "car": "アルファードHV 車両番号8921",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T12:25+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
