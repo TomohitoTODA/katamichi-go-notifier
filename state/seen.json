@@ -1428,7 +1428,7 @@
   "aa230ae83c56bc6e": {
    "car": "カローラツーリングHV 車両番号1364",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T18:55+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
