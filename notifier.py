@@ -403,7 +403,35 @@ def send_listing(routes: list[Route], cars: list[Car], seen: dict,
 
 def _load_cars(html_path: str | None) -> list[Car]:
     html = Path(html_path).read_text(encoding="utf-8") if html_path else fetch_html()
-    return parse_cars(html)
+    cars = parse_cars(html)
+    # まれにサイトが別形式のページ（会社名・都道府県・受付終了の帯がない）を返す。
+    # それを信じると全車が「新着」扱いになって二重通知が起きるので、その回は見送る。
+    if cars and sum(1 for c in cars if not c.start_place) > len(cars) / 2:
+        raise RuntimeError("ページがいつもと違う形式で返されたため、この回は見送りました")
+    return cars
+
+
+# ---------------------------------------------------------------- 監視強化（直前期間）
+
+BOOST_GAP = 150  # 強化期間中は、1回の実行の中で約2.5分あけてもう一度チェックする
+
+
+def boost_active(now: datetime | None = None) -> bool:
+    """config.json の "boost" で指定した日付・時間帯なら True。
+
+    例: "boost": [{"dates": ["2026-12-18", "2026-12-19"], "hours": [9, 18]}]
+        → 12/18・12/19 の 9:00〜17:59（日本時間）
+    """
+    now = now or now_jst()
+    try:
+        cfg = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    for b in cfg.get("boost", []):
+        h0, h1 = (b.get("hours") or [0, 24])[:2]
+        if now.strftime("%Y-%m-%d") in b.get("dates", []) and h0 <= now.hour < h1:
+            return True
+    return False
 
 
 # ---------------------------------------------------------------- メイン
@@ -590,7 +618,14 @@ def main() -> int:
     a = p.parse_args()
     if a.route:
         return edit_routes(*a.route, pref=a.pref, keywords=a.keywords, dry_run=a.dry_run, html_path=a.html)
-    return run(a)
+    started = time.monotonic()
+    rc = run(a)
+    if not a.test and not a.html and boost_active():
+        wait = BOOST_GAP - (time.monotonic() - started)
+        print(f"監視強化期間：{max(wait, 0):.0f}秒後にもう一度チェックします")
+        time.sleep(max(wait, 0))
+        rc = run(a)
+    return rc
 
 
 if __name__ == "__main__":

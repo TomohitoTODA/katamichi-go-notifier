@@ -112,3 +112,31 @@ def test_fetch_failure_is_soft(tmp_path, monkeypatch):
     assert len(sent) == 2 and sent[1][0].startswith("✅")
     saved = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
     assert "fetch_fail_count" not in saved and len(saved["seen"]) == 3
+
+
+def test_variant_page_is_skipped(tmp_path, monkeypatch):
+    """会社名・都道府県のない別形式ページの回は見送り、既読リストを壊さない。"""
+    sent, html = _setup(tmp_path, monkeypatch)
+    _run(html, FIXTURE)
+    before = (tmp_path / "seen.json").read_text(encoding="utf-8")
+    sent.clear()
+    variant = FIXTURE.replace("トヨタモビリティサービス 羽田空港（国内線）店", "羽田空港（国内線）")
+    import re
+    variant = re.sub(r"<small>（[^）]*）</small>", "", variant)
+    variant = variant.replace("show-entry-end", "")
+    _run(html, variant)
+    assert sent == []
+    after = json.loads((tmp_path / "seen.json").read_text(encoding="utf-8"))
+    assert after["seen"] == json.loads(before)["seen"] and after["fetch_fail_count"] == 1
+
+
+def test_boost_window(tmp_path, monkeypatch):
+    from datetime import datetime
+    cfg = tmp_path / "config.json"
+    cfg.write_text(json.dumps({"routes": [], "boost": [{"dates": ["2026-12-19"], "hours": [9, 18]}]}), encoding="utf-8")
+    monkeypatch.setattr(notifier, "CONFIG_PATH", cfg)
+    J = notifier.JST
+    assert notifier.boost_active(datetime(2026, 12, 19, 9, 0, tzinfo=J))
+    assert notifier.boost_active(datetime(2026, 12, 19, 17, 59, tzinfo=J))
+    assert not notifier.boost_active(datetime(2026, 12, 19, 18, 0, tzinfo=J))
+    assert not notifier.boost_active(datetime(2026, 12, 18, 12, 0, tzinfo=J))
