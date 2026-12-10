@@ -1515,6 +1515,21 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
+  "b7585506580b15f7": {
+   "car": "プリウス 宮城300わ5228",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-10T19:00+09:00",
+   "notified": false,
+   "period": "2026年12月9日 ～ 12月12日",
+   "reserve_shop": "泉駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 泉駅前店",
+   "tel": "0246-75-1550"
+  },
   "b89519cd001426b5": {
    "car": "カローラ 車両番号 2840",
    "condition": "禁煙・5人乗り",
@@ -1679,21 +1694,6 @@
    "start_place": "静岡県 熱海市",
    "start_shop": "トヨタレンタリース静岡 熱海駅前店",
    "tel": "0120-926-325"
-  },
-  "cb8fd785ad062fa4": {
-   "car": "プリウス 宮城300わ5228",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T15:40+09:00",
-   "notified": false,
-   "period": "2026年12月9日 ～ 12月12日",
-   "reserve_shop": "泉駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース岩手",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 泉駅前店",
-   "tel": "0246-75-1550"
   },
   "cfc48f09f80cb1b5": {
    "car": "パッソ 車両番号2575",
