@@ -1380,21 +1380,6 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
-  "ac36c78cc80674a6": {
-   "car": "シエンタHEV 車両番号3958",
-   "condition": "禁煙 7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T15:10+09:00",
-   "notified": false,
-   "period": "2026年12月9日 ～ 12月11日",
-   "reserve_shop": "横浜駅中央西口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "神奈川県 横浜市神奈川区",
-   "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
-   "tel": "045-314-0100"
-  },
   "aeedafc53b8f0c49": {
    "car": "ハイエースバン 車両番号620",
    "condition": "禁煙 6人乗り",
@@ -1769,6 +1754,21 @@
    "start_place": "福島県 西白河郡西郷村",
    "start_shop": "トヨタレンタリース新福島 新白河駅新幹線口店",
    "tel": "0248-21-0100"
+  },
+  "daa19d3631646e88": {
+   "car": "シエンタHEV 車両番号3958",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-10T13:55+09:00",
+   "notified": false,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "横浜駅中央西口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市神奈川区",
+   "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
+   "tel": "045-314-0100"
   },
   "db981d0e9cc96526": {
    "car": "クラウンクロスオーバーHEV 車両番号3817",
