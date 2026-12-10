@@ -1500,6 +1500,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "c43eda0cd7178fe7": {
+   "car": "プリウス 車両番号2587",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-10T12:20+09:00",
+   "notified": true,
+   "period": "2026年12月10日 ～ 12月12日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
+  },
   "c45eb284b0540b10": {
    "car": "プリウス 車両番号5538",
    "condition": "禁煙・５人乗",
