@@ -603,7 +603,7 @@
   "5916ce9f80953479": {
    "car": "ノア 車輛番号 1006",
    "condition": "禁煙 8人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T12:55+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
