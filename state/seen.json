@@ -675,6 +675,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "5caa9d62211a357c": {
+   "car": "ヤリス 車両番号 1217",
+   "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-11T18:05+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "三条京阪北店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 三条京阪北店",
+   "tel": "075-762-0115"
+  },
   "5db2fd254d11ec5d": {
    "car": "シエンタHEV 車両番号4251",
    "condition": "禁煙車 7人乗り",
