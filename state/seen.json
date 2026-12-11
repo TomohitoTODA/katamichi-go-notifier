@@ -675,6 +675,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "5db2fd254d11ec5d": {
+   "car": "シエンタHEV 車両番号4251",
+   "condition": "禁煙車 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T16:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
+  },
   "5edf2e302fde0b39": {
    "car": "シエンタHEV 車両番号2299",
    "condition": "禁煙 7人乗り",
@@ -1529,6 +1544,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "c0e3538dd0e35c15": {
+   "car": "アクア 郡山500わ2962",
+   "condition": "禁煙 ETC ナビ スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T16:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月13日",
+   "reserve_shop": "米沢駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "山形県 米沢市",
+   "start_shop": "トヨタレンタリース山形 米沢駅前店",
+   "tel": "0238-26-0100"
   },
   "c17de153aeef7881": {
    "car": "アルファード 車両番号1563",
