@@ -168,7 +168,7 @@
   "1b687f62a3d4054e": {
    "car": "ヤリスＨＶ 車両番号7666",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T17:20+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
