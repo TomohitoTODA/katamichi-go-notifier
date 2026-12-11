@@ -420,6 +420,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "3cdbd4c8120e5d8d": {
+   "car": "シエンタHEV 車両番号5945",
+   "condition": "禁煙7人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-11T10:50+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "御殿場駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "静岡県 御殿場市",
+   "start_shop": "トヨタレンタリース静岡 御殿場駅前店",
+   "tel": "0550-81-0100"
+  },
   "3e824250b6efbd86": {
    "car": "ヤリスクロス 車両番号2957",
    "condition": "禁煙 5人乗り",
