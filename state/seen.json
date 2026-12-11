@@ -840,6 +840,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
    "tel": "045-228-0100"
   },
+  "6da0d1e45653ac04": {
+   "car": "アクア 車両番号5404",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T11:55+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "高尾店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
+   "tel": "042-667-0100"
+  },
   "728ce0de355a0738": {
    "car": "ノアHEV 車両番号 8370",
    "condition": "禁煙・8人乗り",
@@ -1289,21 +1304,6 @@
    "start_place": "静岡県 静岡市",
    "start_shop": "トヨタレンタリース静岡 昭和通り店",
    "tel": "054-252-0100"
-  },
-  "9a4c82aef79005f8": {
-   "car": "アクア 車両番号5404",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T13:50+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "高尾店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 八王子市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 高尾店",
-   "tel": "042-667-0100"
   },
   "9d13a96ef96c257a": {
    "car": "カローラクロスHV 宮城300わ6577",
