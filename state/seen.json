@@ -1818,7 +1818,7 @@
   "d6880b9a486199b8": {
    "car": "ノアHEV 車両番号 1256",
    "condition": "禁煙車 ８人乗 ハイブリッド スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T10:20+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
