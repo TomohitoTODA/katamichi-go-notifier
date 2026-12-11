@@ -63,9 +63,9 @@
   "0c232ed19bcbcfb5": {
    "car": "ノア 車輛番号 1007",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T12:50+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
@@ -1803,9 +1803,9 @@
   "e8973e0e17be5f07": {
    "car": "ノア 車輛番号 0520",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T12:55+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
    "reserve_shop": "羽田空港（国内線）店",
    "return_area": "近畿",
