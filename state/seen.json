@@ -678,7 +678,7 @@
   "5db2fd254d11ec5d": {
    "car": "シエンタHEV 車両番号4251",
    "condition": "禁煙車 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T16:15+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
