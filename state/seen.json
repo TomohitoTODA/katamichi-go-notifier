@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "01364b8d6bfa4dd2": {
    "car": "パッソ いわき500わ4274",
@@ -304,7 +303,7 @@
   "3785a18ae3f9ba4d": {
    "car": "プリウス 仙台300わ8870",
    "condition": "禁煙車 ＡＴ/2ＷＤ スタッドレス ナビ・ＥＴＣ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T07:35+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
