@@ -1170,6 +1170,21 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
+  "940ffe3655c1db2d": {
+   "car": "ルーミー ５７５",
+   "condition": "禁煙 スタッドレス ナビ・ETC付き",
+   "ended": false,
+   "first_seen": "2026-12-11T16:55+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "94393ac888b1bf10": {
    "car": "ノア 宮城300わ5918",
    "condition": "禁煙 AT ナビ・ETC付き 8人乗り ｽﾀｯﾄﾞﾚｽ",
