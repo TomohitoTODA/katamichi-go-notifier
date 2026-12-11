@@ -708,7 +708,7 @@
   "68e3c59c25460a06": {
    "car": "シエンタ 車両番号4106",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月8日 ～ 12月10日",
