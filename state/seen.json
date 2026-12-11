@@ -345,6 +345,21 @@
    "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
    "tel": "075-682-0800"
   },
+  "3b226f44ab461be2": {
+   "car": "アクア 福島501わ4632",
+   "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T13:15+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月12日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
+  },
   "3cdbd4c8120e5d8d": {
    "car": "シエンタHEV 車両番号5945",
    "condition": "禁煙7人乗り スタッドレスタイヤ",
