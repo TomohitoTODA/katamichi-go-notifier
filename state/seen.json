@@ -3,7 +3,7 @@
   "01364b8d6bfa4dd2": {
    "car": "パッソ いわき500わ4274",
    "condition": "AT・禁煙車・５人乗り・ナビ・ＥＴＣ付き",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T18:45+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -74,6 +74,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "0c5a9663a0dbfb37": {
+   "car": "アルファードHV 車両番号 4580",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ付",
+   "ended": false,
+   "first_seen": "2026-12-11T10:00+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "105da27e9f4fc704": {
    "car": "シエンタHEV 車両番号3950",
