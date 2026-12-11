@@ -195,21 +195,6 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
-  "286bfeedc7aff1b9": {
-   "car": "ヤリス 車両番号 8711",
-   "condition": "禁煙車 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T07:55+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "新幹線鹿児島中央駅西口店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 鹿児島市",
-   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
-   "tel": "099-285-0100"
-  },
   "28ec0a3d7b53860e": {
    "car": "アクア 車両番号1668",
    "condition": "禁煙 5人乗り",
@@ -224,6 +209,21 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
+  },
+  "29089b637af26c6b": {
+   "car": "ヤリス 車両番号 8848",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T12:38+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "鹿児島空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 霧島市",
+   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
+   "tel": "0995-58-2306"
   },
   "310f0052620194a4": {
    "car": "プリウス 青森300わ3344",
