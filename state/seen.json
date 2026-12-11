@@ -843,7 +843,7 @@
   "728ce0de355a0738": {
    "car": "ノアHEV 車両番号 8370",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T12:45+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -2219,6 +2219,21 @@
    "start_place": "東京都 文京区",
    "start_shop": "トヨタモビリティサービス 本郷三丁目駅前店",
    "tel": "03-3817-7100"
+  },
+  "f8a098e7842bd986": {
+   "car": "ヤリス 八戸500わ8534",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-11T11:30+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月18日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
+   "tel": "022-293-0100"
   },
   "fa2103386511b065": {
    "car": "ノアHV 宮城300わ6930",
