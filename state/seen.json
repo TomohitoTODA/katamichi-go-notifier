@@ -1185,21 +1185,6 @@
    "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
    "tel": "03-5725-3210"
   },
-  "92f64e8576ffcfee": {
-   "car": "シエンタ 車両番号2015",
-   "condition": "禁煙・7人乗り・ﾉｰﾏﾙﾀｲﾔ",
-   "ended": false,
-   "first_seen": "2026-12-10T12:25+09:00",
-   "notified": false,
-   "period": "2026年12月11日 ～ 12月13日",
-   "reserve_shop": "大分空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース長崎",
-   "start_area": "九州",
-   "start_place": "大分県 国東市",
-   "start_shop": "トヨタレンタリース大分 大分空港店",
-   "tel": "0978-67-0007"
-  },
   "9342e1c4deb1249b": {
    "car": "ヤリス 車両番号山形501わ1391",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
