@@ -1,5 +1,20 @@
 {
  "seen": {
+  "009331e992d00d43": {
+   "car": "アルファードHEV 車両番号 0480",
+   "condition": "禁煙8人乗り ｽﾀｯﾄﾞﾚｽ付",
+   "ended": false,
+   "first_seen": "2026-12-11T16:00+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "01364b8d6bfa4dd2": {
    "car": "パッソ いわき500わ4274",
    "condition": "AT・禁煙車・５人乗り・ナビ・ＥＴＣ付き",
@@ -378,7 +393,7 @@
   "3cdbd4c8120e5d8d": {
    "car": "シエンタHEV 車両番号5945",
    "condition": "禁煙7人乗り スタッドレスタイヤ",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-11T10:50+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -1215,6 +1230,21 @@
    "start_shop": "トヨタレンタリース静岡 昭和通り店",
    "tel": "054-252-0100"
   },
+  "9bc5676d473dc86b": {
+   "car": "ハイエースバン 車両番号7081",
+   "condition": "禁煙 3/6人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T16:00+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "心斎橋船場店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 心斎橋船場店",
+   "tel": "06-6264-0100"
+  },
   "9c02c94deffc5e96": {
    "car": "アルファード8709",
    "condition": "禁煙・7名乗・スタッドレス",
@@ -1545,21 +1575,6 @@
    "start_shop": "トヨタレンタリース京都 三条京阪北店",
    "tel": "075-762-0115"
   },
-  "c3bb64eeeea92ac0": {
-   "car": "シエンタ 登録番号5632",
-   "condition": "禁煙7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-11T12:35+09:00",
-   "notified": false,
-   "period": "2026年12月11日 ～ 12月13日",
-   "reserve_shop": "なんばターミナル店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
-   "tel": "06-6647-0100"
-  },
   "c43eda0cd7178fe7": {
    "car": "プリウス 車両番号2587",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
@@ -1698,7 +1713,7 @@
   "d5322cac7b2fd4f8": {
    "car": "ヤリスHEV 車両番号1655",
    "condition": "禁煙 5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-11T09:45+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -1938,7 +1953,7 @@
   "f786dd71879bb18a": {
    "car": "カローラツーリングHV 車両番号8911",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T15:55+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
