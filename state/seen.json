@@ -543,7 +543,7 @@
   "4ae802e04e972727": {
    "car": "カローラツーリング 車両番号2811",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T12:05+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -1335,6 +1335,21 @@
    "start_shop": "トヨタレンタリース静岡 昭和通り店",
    "tel": "054-252-0100"
   },
+  "9c02c94deffc5e96": {
+   "car": "アルファード8709",
+   "condition": "禁煙・7名乗・スタッドレス",
+   "ended": true,
+   "first_seen": "2026-12-11T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月14日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "9d13a96ef96c257a": {
    "car": "カローラクロスHV 宮城300わ6577",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -1484,6 +1499,21 @@
    "start_place": "東京都 墨田区",
    "start_shop": "トヨタモビリティサービス 吾妻橋店",
    "tel": "03-3626-5300"
+  },
+  "a99cc0f21e30c08d": {
+   "car": "アルファード1697",
+   "condition": "禁煙・8名乗",
+   "ended": false,
+   "first_seen": "2026-12-11T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月14日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
   },
   "aa230ae83c56bc6e": {
    "car": "カローラツーリングHV 車両番号1364",
