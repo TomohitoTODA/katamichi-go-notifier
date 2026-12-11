@@ -1755,21 +1755,6 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
-  "e311311bc01cc1b0": {
-   "car": "タウンエースV 車両番号2461",
-   "condition": "禁煙 2/5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T15:10+09:00",
-   "notified": false,
-   "period": "2026年12月9日 ～ 12月11日",
-   "reserve_shop": "中野駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野駅前店",
-   "tel": "03-3383-0100"
-  },
   "e3d59c11ba203bec": {
    "car": "プリウス 白河300わ191",
    "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
