@@ -15,21 +15,6 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
-  "0276bcca27c4f5cd": {
-   "car": "ルーミー 車両番号2227",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-10T10:30+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "成田空港店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
-  },
   "037f78d50935ef98": {
    "car": "ヤリス 車両番号 7271",
    "condition": "禁煙・5人乗り",
@@ -779,21 +764,6 @@
    "start_place": "神奈川県 横浜市西区",
    "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
    "tel": "045-228-0100"
-  },
-  "6e4c6bea40c153f4": {
-   "car": "ヤリスHEV 車両番号1655",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-10T10:30+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "成田空港店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
   },
   "728ce0de355a0738": {
    "car": "ノアHEV 車両番号 8370",
@@ -1665,6 +1635,21 @@
    "start_shop": "トヨタレンタリース青森 八戸駅西口店",
    "tel": "017-782-7298"
   },
+  "bfd564f99112b106": {
+   "car": "ルーミー 車両番号2227",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T09:45+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "c17de153aeef7881": {
    "car": "アルファード 車両番号1563",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
@@ -1859,6 +1844,21 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
+  },
+  "d5322cac7b2fd4f8": {
+   "car": "ヤリスHEV 車両番号1655",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T09:45+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   },
   "d5d60862558f1f20": {
    "car": "ヤリスクロスHEV 車両番号3806",
