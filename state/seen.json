@@ -255,21 +255,6 @@
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
   },
-  "29089b637af26c6b": {
-   "car": "ヤリス 車両番号 8848",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-11T12:38+09:00",
-   "notified": false,
-   "period": "2026年12月11日 ～ 12月13日",
-   "reserve_shop": "鹿児島空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 霧島市",
-   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
-   "tel": "0995-58-2306"
-  },
   "310f0052620194a4": {
    "car": "プリウス 青森300わ3344",
    "condition": "5人乗・禁煙車 スタッドレス",
@@ -329,6 +314,21 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
+  },
+  "387cf2b1db8e0a57": {
+   "car": "カローラフィールダー 八戸500わ9268",
+   "condition": "5人乗・禁煙車 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T17:15+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月18日",
+   "reserve_shop": "福島空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "福島県 石川郡玉川村",
+   "start_shop": "トヨタレンタリース新福島 福島空港店",
+   "tel": "0247-57-1371"
   },
   "38ae353d5e1e0f84": {
    "car": "ヤリス 車両番号4961",
@@ -885,6 +885,21 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
+  "76b1fe2af50c7256": {
+   "car": "ヤリス 車両番号 8936",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T17:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "新幹線鹿児島中央駅西口店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 鹿児島市",
+   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
+   "tel": "099-285-0100"
+  },
   "77d136fbc9f44032": {
    "car": "カローラツーリング 車両番号2695",
    "condition": "禁煙・5人乗り ノーマル",
@@ -1290,6 +1305,21 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
+  "9d39b36b0bf88ac4": {
+   "car": "ヤリス 八戸500わ9208",
+   "condition": "5人乗・禁煙車 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T17:15+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月18日",
+   "reserve_shop": "仙台空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "宮城県 岩沼市",
+   "start_shop": "トヨタレンタリース宮城 仙台空港店",
+   "tel": "0223-22-0100"
+  },
   "9d95fd26a689eecf": {
    "car": "シエンタ 車両番号 8865",
    "condition": "禁煙・7人乗り",
@@ -1334,6 +1364,21 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
+  },
+  "9ff9cd59532bae66": {
+   "car": "ヤリス 青森501わ5091",
+   "condition": "5人乗・禁煙車 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T17:15+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月18日",
+   "reserve_shop": "郡山店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース新福島 郡山店",
+   "tel": "024-922-0100"
   },
   "a47b6bd1d5b98902": {
    "car": "ルーミー 車両番号3397",
@@ -1484,6 +1529,21 @@
    "start_place": "福島県 いわき市",
    "start_shop": "トヨタレンタリース新福島 泉駅前店",
    "tel": "0246-75-1550"
+  },
+  "b7e2a27a5b2db27b": {
+   "car": "ヤリス 車両番号 8848",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T17:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "鹿児島空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 霧島市",
+   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
+   "tel": "0995-58-2306"
   },
   "b89519cd001426b5": {
    "car": "カローラ 車両番号 2840",
