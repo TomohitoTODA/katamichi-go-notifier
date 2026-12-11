@@ -213,7 +213,7 @@
   "26c24f336a7acb9d": {
    "car": "アルファードHV 車両番号5667",
    "condition": "禁煙 8人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-09T12:30+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月11日",
