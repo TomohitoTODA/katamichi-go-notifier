@@ -183,7 +183,7 @@
   "22a874db5e8a5555": {
    "car": "プリウス 宮城300わ5956",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T09:45+09:00",
    "notified": false,
    "period": "2026年12月7日 ～ 12月13日",
