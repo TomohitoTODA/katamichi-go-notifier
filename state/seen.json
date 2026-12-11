@@ -15,6 +15,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "038c3a9784e9be58": {
+   "car": "カローラツーリング 車輛番号 0180",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T12:55+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "成田空港店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "05e87567f841069f": {
    "car": "カローラツーリングHV 車輛番号 0943",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
@@ -47,7 +62,7 @@
   },
   "0c232ed19bcbcfb5": {
    "car": "ノア 車輛番号 1007",
-   "condition": "禁煙 8人乗り",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
    "ended": false,
    "first_seen": "2026-12-11T12:50+09:00",
    "notified": true,
@@ -569,6 +584,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "5916ce9f80953479": {
+   "car": "ノア 車輛番号 1006",
+   "condition": "禁煙 8人乗り スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T12:55+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
   },
   "5b08a9bc4faad7b4": {
    "car": "ヤリス 車両番号山形500わ9662",
@@ -1769,6 +1799,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "e8973e0e17be5f07": {
+   "car": "ノア 車輛番号 0520",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-11T12:55+09:00",
+   "notified": true,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
   },
   "edf7a3401f6dc5fe": {
    "car": "ヴォクシーHEV 車両番号1283",
