@@ -600,6 +600,21 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
+  "507294449e5f538e": {
+   "car": "アルファードHV0092",
+   "condition": "禁煙・8名乗・スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-11T12:15+09:00",
+   "notified": true,
+   "period": "2026年12月11日 ～ 12月14日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "517c3e78d91ec19e": {
    "car": "ヤリス 白河500わ943",
    "condition": "禁煙 AT ETC車載器 ナビ 5人乗り",
@@ -1503,7 +1518,7 @@
   "a99cc0f21e30c08d": {
    "car": "アルファード1697",
    "condition": "禁煙・8名乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T12:10+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月14日",
@@ -1788,7 +1803,7 @@
   "c8a685106f00b647": {
    "car": "シエンタHV 車両番号3006",
    "condition": "禁煙・7人乗り・スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T12:05+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -1979,6 +1994,21 @@
    "start_place": "東京都 中央区",
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
+  },
+  "d91cb8c5ce919b12": {
+   "car": "ヤリスクロスＨＶ1803",
+   "condition": "禁煙・5名乗・スタッドレス",
+   "ended": true,
+   "first_seen": "2026-12-11T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月11日 ～ 12月14日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
   },
   "d99831565055dff8": {
    "car": "アルファ－ド 車両番号878",
