@@ -45,6 +45,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "0c232ed19bcbcfb5": {
+   "car": "ノア 車輛番号 1007",
+   "condition": "禁煙 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-11T12:50+09:00",
+   "notified": true,
+   "period": "2026年12月11日 ～ 12月13日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "0c5a9663a0dbfb37": {
    "car": "アルファードHV 車両番号 4580",
    "condition": "禁煙 8人乗り スタッドレスタイヤ付",
