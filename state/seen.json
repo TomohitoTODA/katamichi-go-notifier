@@ -270,6 +270,21 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
+  "28e1858bfd68ae08": {
+   "car": "ノア 宮城300わ5599",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T09:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "山形駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "山形県 山形市",
+   "start_shop": "トヨタレンタリース山形 山形駅西口店",
+   "tel": "023-607-1100"
+  },
   "28ec0a3d7b53860e": {
    "car": "アクア 車両番号1668",
    "condition": "禁煙 5人乗り",
@@ -734,6 +749,21 @@
    "start_place": "東京都 調布市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
    "tel": "042-481-0100"
+  },
+  "5f47df2843991655": {
+   "car": "ヴォクシーHV 宮城300わ6667",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T09:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
   },
   "60474ccade84b37e": {
    "car": "カローラHV 車両番号庄内300わ604",
@@ -1968,7 +1998,7 @@
   "e5e409bc484d0610": {
    "car": "アクア 仙台502わ5373",
    "condition": "禁煙車/AT/5人乗/2WD/ｽﾀｯﾄﾞﾚｽ/ﾅﾋﾞ･ETC車載器･ﾄﾞﾗﾚｺ付き",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T19:15+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
@@ -2129,21 +2159,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
-  },
-  "fa2103386511b065": {
-   "car": "ノアHV 宮城300わ6930",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月8日 ～ 12月11日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 盛岡市",
-   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
-   "tel": "019-606-3076"
   },
   "fadd22bd7888e272": {
    "car": "シエンタ 車両番号山形501わ306",
