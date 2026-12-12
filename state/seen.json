@@ -570,21 +570,6 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
-  "4d95ee8d66459baf": {
-   "car": "ヤリス 白河500わ513",
-   "condition": "禁煙 AT ナビ ETC 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-11T10:20+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "仙台空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース新福島",
-   "start_area": "東北",
-   "start_place": "宮城県 岩沼市",
-   "start_shop": "トヨタレンタリース宮城 仙台空港店",
-   "tel": "0223-22-0100"
-  },
   "517c3e78d91ec19e": {
    "car": "ヤリス 白河500わ943",
    "condition": "禁煙 AT ETC車載器 ナビ 5人乗り",
@@ -629,21 +614,6 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
-  },
-  "545ab82769756c6e": {
-   "car": "アクア 郡山500わ3891",
-   "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-09T13:10+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "仙台新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース新福島",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
-   "tel": "022-291-0100"
   },
   "56a6dc0fac229ea4": {
    "car": "ヤリス 仙台502わ5253",
@@ -1500,21 +1470,6 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
-  "a8b632e5a89c6a3b": {
-   "car": "アクア ９３４",
-   "condition": "禁煙 スタッドレス ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-11T19:00+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "本町店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース新福島",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 本町店",
-   "tel": "022-224-0100"
-  },
   "a8bc39c5cf924fb2": {
    "car": "アクア 青森501わ2994",
    "condition": "5人乗・禁煙車 スタッドレス",
@@ -2114,21 +2069,6 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
-  },
-  "e3d59c11ba203bec": {
-   "car": "プリウス 白河300わ191",
-   "condition": "ＡＴ 禁煙 ナビ ＥＴＣ スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-09T16:40+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "本町店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース新福島",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 本町店",
-   "tel": "022-224-0100"
   },
   "e5e409bc484d0610": {
    "car": "アクア 仙台502わ5373",
