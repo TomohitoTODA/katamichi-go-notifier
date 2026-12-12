@@ -1578,7 +1578,7 @@
   "abeb34c718724068": {
    "car": "ヤリス車両番号0286",
    "condition": "禁煙・5名乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-12T15:30+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
