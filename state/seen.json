@@ -195,21 +195,6 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
-  "1f496867d4b8a82f": {
-   "car": "アルファードHV 車両番号 6759",
-   "condition": "禁煙 8人乗り スタッドレスタイヤ付",
-   "ended": true,
-   "first_seen": "2026-12-10T13:35+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月12日",
-   "reserve_shop": "浅草橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 台東区",
-   "start_shop": "トヨタモビリティサービス 浅草橋店",
-   "tel": "03-5821-6324"
-  },
   "21e9a68cfdca59f8": {
    "car": "ルーミー 車両番号4048",
    "condition": "禁煙 5人乗り",
