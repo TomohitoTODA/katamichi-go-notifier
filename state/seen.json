@@ -1308,9 +1308,9 @@
   "9018137842b6d069": {
    "car": "ヤリスクロス 車輛番号 2947",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T14:55+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
    "reserve_shop": "中目黒山手通り店",
    "return_area": "近畿",
@@ -1698,7 +1698,7 @@
   "b6254d7538cc765e": {
    "car": "ハイエースバン 車両番号山形400わ3787",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T10:15+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月12日",
@@ -2043,7 +2043,7 @@
   "d8d1d3e8b94dca3e": {
    "car": "ハイエースバン 車両番号 1607",
    "condition": "商用タイプ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T12:15+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月15日",
