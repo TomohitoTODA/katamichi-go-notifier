@@ -303,7 +303,7 @@
   "2541699eb231f55f": {
    "car": "ヤリスHV 宮城502わ5092",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T09:45+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月15日",
@@ -1979,6 +1979,21 @@
    "start_place": "山形県 米沢市",
    "start_shop": "トヨタレンタリース山形 米沢駅前店",
    "tel": "0238-26-0100"
+  },
+  "c0f5588709c54823": {
+   "car": "アルファード 車両番号5390",
+   "condition": "禁煙8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T13:45+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "c17de153aeef7881": {
    "car": "アルファード 車両番号1563",
