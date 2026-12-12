@@ -855,6 +855,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "63dab429e43448c4": {
+   "car": "アルファードHV 仙台300わ8100",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り ※チャイルドシート、ベビーシート各1脚ずつ積載有",
+   "ended": false,
+   "first_seen": "2026-12-12T10:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "成田空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "63dde59988e718c0": {
    "car": "ヤリス 車両番号4073",
    "condition": "禁煙・AT・ナビ・ETC車載器・５人乗り・スタッドレス",
@@ -1679,6 +1694,21 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
+  },
+  "b13da83c29bd65d6": {
+   "car": "アルファードHV 仙台300わ9338",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T10:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "成田空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   },
   "b51f29cd048843b3": {
    "car": "ルーミー 車両番号 4632",
