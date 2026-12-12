@@ -108,7 +108,7 @@
   "0f345bc30bd3ac77": {
    "car": "プリウス 車両番号393",
    "condition": "ｽﾀｯﾄﾞﾚｽ/4WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T10:35+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
@@ -1245,6 +1245,21 @@
    "start_shop": "トヨタレンタリース静岡 富士山静岡空港店",
    "tel": "0120-921695"
   },
+  "7d548582ba9ddbad": {
+   "car": "ヤリス 車両番号0975",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T13:30+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "西長堀駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 西長堀駅前店",
+   "tel": "06-6531-7155"
+  },
   "7dbd61c823d8e7f2": {
    "car": "ヤリスHV 青森501わ4196",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1878,7 +1893,7 @@
   "bc055d085149988a": {
    "car": "ノア 車両番号1641",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T13:15+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
