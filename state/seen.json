@@ -1188,7 +1188,7 @@
   "9342e1c4deb1249b": {
    "car": "ヤリス 車両番号山形501わ1391",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T09:15+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
