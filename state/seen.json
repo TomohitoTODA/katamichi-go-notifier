@@ -1338,7 +1338,7 @@
   "88627cc0c86161de": {
    "car": "ルーミー 車両番号 8412",
    "condition": "５人乗り 禁煙車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T12:10+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月15日",
@@ -2403,7 +2403,7 @@
   "ed8cbfb31242826b": {
    "car": "シエンタ 車両番号8252",
    "condition": "禁煙7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T12:00+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
