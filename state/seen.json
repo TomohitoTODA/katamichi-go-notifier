@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "009331e992d00d43": {
    "car": "アルファードHEV 車両番号 0480",
@@ -1144,7 +1143,7 @@
   "86300e48bdde1d64": {
    "car": "ルーミー 仙台502わ5353",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T17:45+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
