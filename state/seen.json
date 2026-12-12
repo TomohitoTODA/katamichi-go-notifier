@@ -105,6 +105,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "0fbc6e38014e1f3d": {
+   "car": "ヤリス 仙台501わ9790",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T10:10+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "郡山駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
+   "tel": "024-942-0100"
+  },
   "105da27e9f4fc704": {
    "car": "シエンタHEV 車両番号3950",
    "condition": "禁煙 7人乗り",
@@ -869,6 +884,21 @@
    "start_place": "神奈川県 横浜市神奈川区",
    "start_shop": "トヨタレンタリース神奈川 横浜駅中央西口店",
    "tel": "045-314-0100"
+  },
+  "66ac2bdbea27f86e": {
+   "car": "ヤリス 仙台501わ9883",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T10:10+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "泉駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 泉駅前店",
+   "tel": "0246-75-1550"
   },
   "66dea6a581f9dcf0": {
    "car": "ヤリス 車輛番号 9511",
