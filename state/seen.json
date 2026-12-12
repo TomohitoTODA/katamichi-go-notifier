@@ -1488,9 +1488,9 @@
   "8d1c9f759d415841": {
    "car": "ヤリスクロス 車輛番号 2958",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T15:00+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
