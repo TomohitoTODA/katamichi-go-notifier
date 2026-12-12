@@ -600,21 +600,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
-  "4f7f8b0dfac87e4e": {
-   "car": "ヤリス 車両番号 506",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ付",
-   "ended": true,
-   "first_seen": "2026-12-12T10:00+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
-  },
   "517c3e78d91ec19e": {
    "car": "ヤリス 白河500わ943",
    "condition": "禁煙 AT ETC車載器 ナビ 5人乗り",
