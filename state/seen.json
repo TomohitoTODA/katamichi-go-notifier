@@ -960,21 +960,6 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
-  "76b1fe2af50c7256": {
-   "car": "ヤリス 車両番号 8936",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-11T17:15+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "新幹線鹿児島中央駅西口店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 鹿児島市",
-   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
-   "tel": "099-285-0100"
-  },
   "77d136fbc9f44032": {
    "car": "カローラツーリング 車両番号2695",
    "condition": "禁煙・5人乗り ノーマル",
@@ -1109,6 +1094,21 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
+  },
+  "83c7e834b023d704": {
+   "car": "ヤリス 車両番号 8936",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T06:15+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "新幹線鹿児島中央駅西口店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 鹿児島市",
+   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
+   "tel": "099-285-0100"
   },
   "853d71adbd7cfbbb": {
    "car": "ハイエースバン 車輛番号 7574",
@@ -1590,6 +1590,21 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
+  "b299a540e2fe7f9d": {
+   "car": "ヤリス 車両番号 8848",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T06:15+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "鹿児島空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 霧島市",
+   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
+   "tel": "0995-58-2306"
+  },
   "b51f29cd048843b3": {
    "car": "ルーミー 車両番号 4632",
    "condition": "禁煙・5人乗り",
@@ -1634,21 +1649,6 @@
    "start_place": "岩手県 花巻市",
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
-  },
-  "b7e2a27a5b2db27b": {
-   "car": "ヤリス 車両番号 8848",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-11T17:15+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "鹿児島空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 霧島市",
-   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
-   "tel": "0995-58-2306"
   },
   "b89519cd001426b5": {
    "car": "カローラ 車両番号 2840",
