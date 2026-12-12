@@ -300,6 +300,21 @@
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
   },
+  "271f0c2781db7dab": {
+   "car": "アルファード 車両番号5274",
+   "condition": "禁煙・8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "なんばターミナル店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
+   "tel": "06-6647-0100"
+  },
   "28e1858bfd68ae08": {
    "car": "ノア 宮城300わ5599",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
@@ -2085,6 +2100,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "d7d3f0f491d24113": {
+   "car": "ノア 車両番号4761",
+   "condition": "禁煙8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "da89af04bce290f5": {
    "car": "ヤリス 山形501わ602",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -2294,6 +2324,21 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
+  },
+  "ed8cbfb31242826b": {
+   "car": "シエンタ 車両番号8252",
+   "condition": "禁煙7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "堀川店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 堀川店",
+   "tel": "075-813-8200"
   },
   "edf7a3401f6dc5fe": {
    "car": "ヴォクシーHEV 車両番号1283",
