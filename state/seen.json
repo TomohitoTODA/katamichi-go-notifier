@@ -285,6 +285,21 @@
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
   },
+  "2f441ed274c5902f": {
+   "car": "プリウス 宮城300わ5228",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T09:10+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 北上市",
+   "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
+   "tel": "019-606-3076"
+  },
   "316b266136dbcaab": {
    "car": "シエンタHEV 車両番号4193",
    "condition": "禁煙 7人乗り",
@@ -1080,21 +1095,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
-  "83c1086d2ea8b260": {
-   "car": "アクア 仙台502わ5465",
-   "condition": "禁煙 AT ナビ・ETC付き 5人乗り ｽﾀｯﾄﾞﾚｽ",
-   "ended": true,
-   "first_seen": "2026-12-09T12:30+09:00",
-   "notified": false,
-   "period": "2026年12月6日 ～ 12月11日",
-   "reserve_shop": "福島駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
-   "tel": "024-531-0100"
-  },
   "8553a49ac0259abb": {
    "car": "プリウス 車両番号 3275",
    "condition": "禁煙車 ５人乗 ハイブリッド スタッドレス",
@@ -1544,21 +1544,6 @@
    "start_place": "岩手県 花巻市",
    "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
    "tel": "019-606-3076"
-  },
-  "b7585506580b15f7": {
-   "car": "プリウス 宮城300わ5228",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T19:00+09:00",
-   "notified": false,
-   "period": "2026年12月9日 ～ 12月12日",
-   "reserve_shop": "泉駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 泉駅前店",
-   "tel": "0246-75-1550"
   },
   "b7e2a27a5b2db27b": {
    "car": "ヤリス 車両番号 8848",
