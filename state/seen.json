@@ -633,7 +633,7 @@
   "4f7f8b0dfac87e4e": {
    "car": "ヤリス 車両番号 506",
    "condition": "禁煙 5人乗り スタッドレスタイヤ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T10:00+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
