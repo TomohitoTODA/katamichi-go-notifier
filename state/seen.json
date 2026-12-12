@@ -213,7 +213,7 @@
   "18b64e109a5468c2": {
    "car": "プリウス 車両番号7638",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T12:05+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
@@ -2160,6 +2160,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "d8d1d3e8b94dca3e": {
+   "car": "ハイエースバン 車両番号 1607",
+   "condition": "商用タイプ",
+   "ended": false,
+   "first_seen": "2026-12-12T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "福生駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 福生市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 福生駅前店",
+   "tel": "042-551-0100"
+  },
   "da89af04bce290f5": {
    "car": "ヤリス 山形501わ602",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -2414,6 +2429,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
+  },
+  "f13ca2f519a20dee": {
+   "car": "ルーミー 車両番号 3852",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-12T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "八王子駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 八王子駅前店",
+   "tel": "042-648-0100"
   },
   "f786dd71879bb18a": {
    "car": "カローラツーリングHV 車両番号8911",
