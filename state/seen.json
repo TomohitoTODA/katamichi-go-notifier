@@ -888,7 +888,7 @@
   "63dab429e43448c4": {
    "car": "アルファードHV 仙台300わ8100",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り ※チャイルドシート、ベビーシート各1脚ずつ積載有",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T10:15+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
