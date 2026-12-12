@@ -60,6 +60,21 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
+  "056a4b01c791905f": {
+   "car": "タント車両番号5002",
+   "condition": "禁煙・5名乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T14:45+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 高針店",
+   "tel": "0120-001-319"
+  },
   "05e87567f841069f": {
    "car": "カローラツーリングHV 車輛番号 0943",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
@@ -333,7 +348,7 @@
   "28d336cee8dfcaea": {
    "car": "ノア車両番号5444",
    "condition": "禁煙・8名乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T14:35+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -633,7 +648,7 @@
   "4add8ec8d7866756": {
    "car": "プリウス 車両番号 192",
    "condition": "禁煙 AT スタッドレスタイヤ ナビ/ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T13:25+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月17日",
