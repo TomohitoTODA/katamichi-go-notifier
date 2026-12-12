@@ -645,6 +645,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "4a9164673d34ca2d": {
+   "car": "アクア 車輛番号 5969",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-12T15:00+09:00",
+   "notified": true,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "4add8ec8d7866756": {
    "car": "プリウス 車両番号 192",
    "condition": "禁煙 AT スタッドレスタイヤ ナビ/ETC付き 5人乗り",
@@ -1470,6 +1485,21 @@
    "start_shop": "トヨタレンタリース名古屋 三河安城新幹線口店",
    "tel": "0120-921-758"
   },
+  "8d1c9f759d415841": {
+   "car": "ヤリスクロス 車輛番号 2958",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-12T15:00+09:00",
+   "notified": true,
+   "period": "2026年12月12日 ～ 12月14日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "8fd5376522ff94ab": {
    "car": "カローラツーリングＨＶ3539",
    "condition": "禁煙・5名乗・スタッドレス",
@@ -2268,9 +2298,9 @@
   "d2bdf04e7fd6ed83": {
    "car": "ノアHEV 車両番号 1004",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T14:55+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
