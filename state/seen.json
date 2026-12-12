@@ -1023,7 +1023,7 @@
   "67cb855de009de33": {
    "car": "ルーミー 車両番号 6109",
    "condition": "５人乗り 禁煙車",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T12:20+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月15日",
