@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 2,
  "seen": {
   "009331e992d00d43": {
    "car": "アルファードHEV 車両番号 0480",
@@ -1594,7 +1593,7 @@
   "abeb34c718724068": {
    "car": "ヤリス車両番号0286",
    "condition": "禁煙・5名乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T15:30+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
