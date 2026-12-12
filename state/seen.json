@@ -33,7 +33,7 @@
   "038c3a9784e9be58": {
    "car": "カローラツーリング 車輛番号 0180",
    "condition": "禁煙 5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-11T12:55+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -438,7 +438,7 @@
   "3e522f0d9b797219": {
    "car": "ヤリスクロス 青森300わ2812",
    "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-12T11:05+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月18日",
