@@ -1335,21 +1335,6 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
-  "94393ac888b1bf10": {
-   "car": "ノア 宮城300わ5918",
-   "condition": "禁煙 AT ナビ・ETC付き 8人乗り ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
-   "first_seen": "2026-12-10T15:50+09:00",
-   "notified": false,
-   "period": "2026年12月6日 ～ 12月13日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 花巻市",
-   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
-   "tel": "019-606-3076"
-  },
   "9652315442c07cec": {
    "car": "アクア 仙台502わ2667",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
@@ -1499,21 +1484,6 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山店",
    "tel": "024-922-0100"
-  },
-  "a69ac1c89612e51a": {
-   "car": "カローラ 仙台300わ7775",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-12T09:40+09:00",
-   "notified": false,
-   "period": "2026年12月10日 ～ 12月13日",
-   "reserve_shop": "福島空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 石川郡玉川村",
-   "start_shop": "トヨタレンタリース新福島 福島空港店",
-   "tel": "0247-57-1371"
   },
   "a89bae8e555e3b06": {
    "car": "ノアHEV 車両番号 0629",
@@ -2204,6 +2174,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 堀川店",
    "tel": "075-813-8200"
+  },
+  "efe693deab9597ad": {
+   "car": "シエンタ（HEV) 車両番号6289",
+   "condition": "禁煙・7名乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T15:15+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
   },
   "f0387f0982fbddf6": {
    "car": "ノアHEV車両番号9785",
