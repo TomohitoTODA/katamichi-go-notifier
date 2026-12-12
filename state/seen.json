@@ -1320,6 +1320,21 @@
    "start_shop": "トヨタレンタリース新福島 福島空港店",
    "tel": "0247-57-1371"
   },
+  "88627cc0c86161de": {
+   "car": "ルーミー 車両番号 8412",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-12T12:10+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "沼津店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "中部",
+   "start_place": "静岡県 沼津市",
+   "start_shop": "トヨタレンタリース静岡 沼津店",
+   "tel": "0120-926-312"
+  },
   "8a9f69667cd5d47c": {
    "car": "シエンタ 青森501わ2668",
    "condition": "7人乗・禁煙車 スタッドレス",
@@ -2088,7 +2103,7 @@
   "d52beca2b762f12f": {
    "car": "シエンタ 車両番号8256",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T12:05+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
