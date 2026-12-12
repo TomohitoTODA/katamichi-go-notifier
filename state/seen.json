@@ -240,6 +240,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "2541699eb231f55f": {
+   "car": "ヤリスHV 宮城502わ5092",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T09:45+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 花巻市",
+   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
+   "tel": "019-606-3076"
+  },
   "28e1858bfd68ae08": {
    "car": "ノア 宮城300わ5599",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
@@ -690,6 +705,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "5c6c40cb368d4bbb": {
+   "car": "カローラツーリング 仙台300わ6602",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T09:45+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 一関市",
+   "start_shop": "トヨタレンタリース岩手 一ノ関駅西口店",
+   "tel": "019-606-3076"
+  },
   "5caa9d62211a357c": {
    "car": "ヤリス 車両番号 1217",
    "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
@@ -869,6 +899,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "67e5ae0d286a8bc3": {
+   "car": "ヤリスHV 宮城502わ4202",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-12T09:45+09:00",
+   "notified": false,
+   "period": "2026年12月12日 ～ 12月15日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 盛岡市",
+   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
+   "tel": "019-606-3076"
   },
   "69bf03fdac5a36f1": {
    "car": "アクア 車両番号5397",
