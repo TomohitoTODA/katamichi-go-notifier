@@ -1038,7 +1038,7 @@
   "73f07aee139ebb91": {
    "car": "プリウス 八戸300わ1872",
    "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T15:20+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月18日",
@@ -1113,7 +1113,7 @@
   "7ab548e484fdc542": {
    "car": "ヤリス 車両番号 9225",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T10:05+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
