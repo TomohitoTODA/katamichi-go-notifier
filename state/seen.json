@@ -1533,7 +1533,7 @@
   "bc1e526773d0eda4": {
    "car": "ヤリス 車両番号7401",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T16:55+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
@@ -1848,7 +1848,7 @@
   "e119bfa549b195ec": {
    "car": "ヤリス 車両番号3897",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T11:30+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月14日",
