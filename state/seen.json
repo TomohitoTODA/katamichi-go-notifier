@@ -1335,6 +1335,21 @@
    "start_shop": "トヨタレンタリース名古屋 金山駅前店",
    "tel": "0120-921-758"
   },
+  "b5b86b9b1f9adbb1": {
+   "car": "アクシオ 車両番号6753",
+   "condition": "禁煙5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T13:50+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
+  },
   "b612c058582ab868": {
    "car": "ルーミー 青森501わ5032",
    "condition": "5人乗・禁煙車 スタッドレス",
