@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -1564,7 +1563,7 @@
   "c0e3538dd0e35c15": {
    "car": "アクア 郡山500わ2962",
    "condition": "禁煙 ETC ナビ スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T16:15+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月13日",
