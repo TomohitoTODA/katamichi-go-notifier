@@ -75,6 +75,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "0ab88abf8f4840c6": {
+   "car": "カムリ 登録番号3559",
+   "condition": "禁煙 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-13T15:50+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "横浜みなとみらい店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市西区",
+   "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
+   "tel": "045-228-0100"
+  },
   "0c232ed19bcbcfb5": {
    "car": "ノア 車輛番号 1007",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
@@ -285,6 +300,21 @@
    "start_shop": "トヨタレンタリース山形 山形駅西口店",
    "tel": "023-607-1100"
   },
+  "29fac9e48051f4ea": {
+   "car": "ヴォクシー 登録番号1074",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T15:50+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
+  },
   "2a4847a45db182c0": {
    "car": "カローラツーリングＨＶ 福島300わ3335",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
@@ -464,6 +494,21 @@
    "start_place": "東京都 豊島区",
    "start_shop": "トヨタモビリティサービス 池袋東口店",
    "tel": "03-3987-2906"
+  },
+  "3f5ee0de320935b3": {
+   "car": "ヤリス 登録番号1683",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T15:50+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "横浜みなとみらい店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市西区",
+   "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
+   "tel": "045-228-0100"
   },
   "40605d0dae5615fc": {
    "car": "ヤリス ９２０",
@@ -854,6 +899,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "732eff7e8475ccfa": {
+   "car": "ヤリス 郡山500わ5184",
+   "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-13T15:50+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月15日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
   },
   "77d136fbc9f44032": {
    "car": "カローラツーリング 車両番号2695",
