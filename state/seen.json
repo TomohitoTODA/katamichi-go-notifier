@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -675,21 +674,6 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
-  },
-  "502ed3ad273d3c6e": {
-   "car": "ヤリス 車両番号0286",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-13T13:55+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 豊川市",
-   "start_shop": "トヨタレンタリース名古屋 豊川インター店",
-   "tel": "0120-921-758"
   },
   "517c3e78d91ec19e": {
    "car": "ヤリス 白河500わ943",
