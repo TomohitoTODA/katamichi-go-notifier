@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -739,7 +738,7 @@
   "5b08a9bc4faad7b4": {
    "car": "ヤリス 車両番号山形500わ9662",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T09:15+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
@@ -799,7 +798,7 @@
   "60474ccade84b37e": {
    "car": "カローラHV 車両番号庄内300わ604",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T09:20+09:00",
    "notified": false,
    "period": "2026年12月11日 ～ 12月13日",
