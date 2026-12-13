@@ -1578,7 +1578,7 @@
   "b612c058582ab868": {
    "car": "ルーミー 青森501わ5032",
    "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-09T13:10+09:00",
    "notified": false,
    "period": "2026年12月9日 ～ 12月16日",
