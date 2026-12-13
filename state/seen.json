@@ -1410,21 +1410,6 @@
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
   },
-  "b299a540e2fe7f9d": {
-   "car": "ヤリス 車両番号 8848",
-   "condition": "禁煙車 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-13T06:15+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "鹿児島空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 霧島市",
-   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
-   "tel": "0995-58-2306"
-  },
   "b51f29cd048843b3": {
    "car": "ルーミー 車両番号 4632",
    "condition": "禁煙・5人乗り",
