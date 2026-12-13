@@ -60,6 +60,21 @@
    "start_shop": "トヨタレンタリース愛知 高針店",
    "tel": "0120-001-319"
   },
+  "0708063d200aba41": {
+   "car": "シエンタ 車両番号2984",
+   "condition": "禁煙・7人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-13T13:10+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "0c232ed19bcbcfb5": {
    "car": "ノア 車輛番号 1007",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
