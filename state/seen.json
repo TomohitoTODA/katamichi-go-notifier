@@ -1953,7 +1953,7 @@
   "e48784a20f59b25a": {
    "car": "プリウス 登録番号3425",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T12:05+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -2013,7 +2013,7 @@
   "e93326eaac38d18c": {
    "car": "ツーリングＨＶ 車両番号0624",
    "condition": "禁煙5人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T12:05+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
