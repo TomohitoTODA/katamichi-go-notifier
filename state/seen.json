@@ -258,7 +258,7 @@
   "28d336cee8dfcaea": {
    "car": "ノア車両番号5444",
    "condition": "禁煙・8名乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T14:35+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -374,6 +374,21 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
+  },
+  "3842e3d3838a09b5": {
+   "car": "86 車両番号3773",
+   "condition": "禁煙4人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T14:00+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "成田空港店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   },
   "387cf2b1db8e0a57": {
    "car": "カローラフィールダー 八戸500わ9268",
@@ -1155,6 +1170,21 @@
    "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
    "tel": "024-531-0100"
   },
+  "9784093252836b83": {
+   "car": "アルファード 車両番号4901",
+   "condition": "禁煙8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-13T14:00+09:00",
+   "notified": true,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "98e6f837c94dab22": {
    "car": "シエンタHEV 車両番号山形501わ299",
    "condition": "A/T 4WD 禁煙車 ナビ付 ETC付 スタッドレス 7人乗り",
@@ -1619,6 +1649,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "d6486e24a1865d70": {
+   "car": "シエンタ 車両番号4097",
+   "condition": "禁煙7人乗り スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-13T14:00+09:00",
+   "notified": false,
+   "period": "2026年12月13日 ～ 12月15日",
+   "reserve_shop": "赤羽駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 北区",
+   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
+   "tel": "03-3902-5766"
   },
   "d6880b9a486199b8": {
    "car": "ノアHEV 車両番号 1256",
