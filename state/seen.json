@@ -483,7 +483,7 @@
   "429ca94c4496406e": {
    "car": "アルファード 車両番号0968",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T10:15+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
