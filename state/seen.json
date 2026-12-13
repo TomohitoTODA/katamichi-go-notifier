@@ -525,6 +525,21 @@
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
   },
+  "4426f1bb081c69d5": {
+   "car": "ノアＨＥＶ 車両番号 3130",
+   "condition": "ﾅﾋﾞ・ETC・スタッドレスタイヤ・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T08:50+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月18日",
+   "reserve_shop": "新横浜駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市港北区",
+   "start_shop": "トヨタレンタリース神奈川 新横浜駅前店",
+   "tel": "045-439-5566"
+  },
   "45e044118d3a7a53": {
    "car": "プリウス2.0 車両番号5114",
    "condition": "禁煙・5人乗り ノーマル",
@@ -809,6 +824,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "76619aafe1e4f2c9": {
+   "car": "カローラクロスHV 宮城300わ6577",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T08:50+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
   },
   "77d136fbc9f44032": {
    "car": "カローラツーリング 車両番号2695",
