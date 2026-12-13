@@ -405,21 +405,6 @@
    "start_shop": "トヨタレンタリース静岡 八幡店",
    "tel": "0120-0100-43"
   },
-  "345ae8bedaa7e93e": {
-   "car": "ヤリス 車両番号 8936",
-   "condition": "禁煙車 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-13T10:05+09:00",
-   "notified": false,
-   "period": "2026年12月15日 ～ 12月16日",
-   "reserve_shop": "新幹線鹿児島中央駅西口店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 鹿児島市",
-   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
-   "tel": "099-285-0100"
-  },
   "3655ffedd33f0fc7": {
    "car": "シエンタ 車両番号7178",
    "condition": "禁煙7人乗り",
