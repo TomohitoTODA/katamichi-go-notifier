@@ -1875,6 +1875,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 福生駅前店",
    "tel": "042-551-0100"
   },
+  "d93b2d7694c2559f": {
+   "car": "アクア 車両番号8902",
+   "condition": "禁煙5人乗り ｽﾀｯﾄﾞﾚｽ付",
+   "ended": false,
+   "first_seen": "2026-12-13T12:40+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "三条京阪北店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 三条京阪北店",
+   "tel": "075-762-0115"
+  },
   "daa19d3631646e88": {
    "car": "シエンタHEV 車両番号3958",
    "condition": "禁煙 7人乗り",
