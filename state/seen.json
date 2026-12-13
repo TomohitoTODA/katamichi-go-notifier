@@ -45,21 +45,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
-  "03b090efbd01cf1a": {
-   "car": "カローラ 宮城300わ6664",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:50+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "福島駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
-   "tel": "024-531-0100"
-  },
   "053f009de2d47726": {
    "car": "アルファードHEV 車両番号 5307",
    "condition": "禁煙車 8人乗り",
@@ -690,36 +675,6 @@
    "start_shop": "トヨタレンタリース京都 三条京阪北店",
    "tel": "075-762-0115"
   },
-  "5f47df2843991655": {
-   "car": "ヴォクシーHV 宮城300わ6667",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:15+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "福島駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
-   "tel": "024-531-0100"
-  },
-  "63dab429e43448c4": {
-   "car": "アルファードHV 仙台300わ8100",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り ※チャイルドシート、ベビーシート各1脚ずつ積載有",
-   "ended": true,
-   "first_seen": "2026-12-12T10:15+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "成田空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
-  },
   "6682f86be9b768f6": {
    "car": "ヤリスHEV 車両番号1679",
    "condition": "禁煙 5人乗り",
@@ -1004,21 +959,6 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
-  },
-  "86300e48bdde1d64": {
-   "car": "ルーミー 仙台502わ5353",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T17:45+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "成田空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
   },
   "88627cc0c86161de": {
    "car": "ルーミー 車両番号 8412",
@@ -1319,21 +1259,6 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
-  },
-  "b13da83c29bd65d6": {
-   "car": "アルファードHV 仙台300わ9338",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T10:15+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "成田空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "関東",
-   "start_place": "千葉県 成田市",
-   "start_shop": "トヨタモビリティサービス 成田空港店",
-   "tel": "0476-32-1020"
   },
   "b51f29cd048843b3": {
    "car": "ルーミー 車両番号 4632",
