@@ -360,6 +360,21 @@
    "start_shop": "トヨタレンタリース静岡 八幡店",
    "tel": "0120-0100-43"
   },
+  "345ae8bedaa7e93e": {
+   "car": "ヤリス 車両番号 8936",
+   "condition": "禁煙車 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-13T10:05+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月16日",
+   "reserve_shop": "新幹線鹿児島中央駅西口店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 鹿児島市",
+   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
+   "tel": "099-285-0100"
+  },
   "3785a18ae3f9ba4d": {
    "car": "プリウス 仙台300わ8870",
    "condition": "禁煙車 ＡＴ/2ＷＤ スタッドレス ナビ・ＥＴＣ付",
@@ -1109,21 +1124,6 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
-  },
-  "83c7e834b023d704": {
-   "car": "ヤリス 車両番号 8936",
-   "condition": "禁煙車 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-13T06:15+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "新幹線鹿児島中央駅西口店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 鹿児島市",
-   "start_shop": "トヨタレンタリース鹿児島 新幹線鹿児島中央駅西口店",
-   "tel": "099-285-0100"
   },
   "853d71adbd7cfbbb": {
    "car": "ハイエースバン 車輛番号 7574",
