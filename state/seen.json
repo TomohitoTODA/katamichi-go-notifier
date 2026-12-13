@@ -270,36 +270,6 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
-  "22a874db5e8a5555": {
-   "car": "プリウス 宮城300わ5956",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-10T09:45+09:00",
-   "notified": false,
-   "period": "2026年12月7日 ～ 12月13日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
-  },
-  "2541699eb231f55f": {
-   "car": "ヤリスHV 宮城502わ5092",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:45+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 花巻市",
-   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
-   "tel": "019-606-3076"
-  },
   "271f0c2781db7dab": {
    "car": "アルファード 車両番号5274",
    "condition": "禁煙・8人乗り",
@@ -825,21 +795,6 @@
    "start_shop": "トヨタレンタリース静岡 浜松新幹線口店",
    "tel": "0120-926-317"
   },
-  "67e5ae0d286a8bc3": {
-   "car": "ヤリスHV 宮城502わ4202",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:45+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "岩手県 盛岡市",
-   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
-   "tel": "019-606-3076"
-  },
   "6da0d1e45653ac04": {
    "car": "アクア 車両番号5404",
    "condition": "禁煙 5人乗り",
@@ -1184,21 +1139,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
-  },
-  "9652315442c07cec": {
-   "car": "アクア 仙台502わ2667",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:40+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "郡山駅東口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
-   "tel": "024-942-0100"
   },
   "9784093252836b83": {
    "car": "アルファード 車両番号4901",
@@ -1604,21 +1544,6 @@
    "start_place": "愛知県 西春日井郡",
    "start_shop": "トヨタレンタリース愛知 名古屋空港店",
    "tel": "0120-001-319"
-  },
-  "d0eed409a112bbf8": {
-   "car": "ヤリスHV 仙台502わ1827",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:25+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "福島駅新幹線口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 福島市",
-   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
-   "tel": "024-531-0100"
   },
   "d4920ff285198878": {
    "car": "ヤリス 青森501わ3947",
