@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -79,7 +78,7 @@
   "0708063d200aba41": {
    "car": "シエンタ 車両番号2984",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T13:10+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -990,6 +989,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "95d15bdb72f7b3a5": {
+   "car": "ヤリス 車両番号 3081",
+   "condition": "禁煙 5人乗り ノーマルタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-14T10:10+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "立川駅南口店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 立川市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
+   "tel": "042-523-0100"
   },
   "9784093252836b83": {
    "car": "アルファード 車両番号4901",
