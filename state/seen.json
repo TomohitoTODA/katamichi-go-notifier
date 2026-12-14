@@ -1530,6 +1530,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "dfa5f0bd996e5587": {
+   "car": "ヤリス 車両番号 706",
+   "condition": "禁煙 5人乗り ノーマルタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-14T15:35+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "横浜みなとみらい店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市西区",
+   "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
+   "tel": "045-228-0100"
+  },
   "e0a93a4c2caf1fc2": {
    "car": "シエンタ 青森501わ4925",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
