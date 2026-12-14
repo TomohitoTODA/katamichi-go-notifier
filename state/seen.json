@@ -183,7 +183,7 @@
   "1ee4a68fcaab7fb6": {
    "car": "ノアHEV 登録番号3710",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T17:00+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
