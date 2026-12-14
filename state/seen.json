@@ -1080,6 +1080,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "c600eee3bfc7075d": {
+   "car": "シエンタ 車両番号1308",
+   "condition": "禁煙・７人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T11:55+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
+  },
   "c8b7ab9cd6ef2838": {
    "car": "アクア 車両番号 6953",
    "condition": "禁煙・5人乗り",
