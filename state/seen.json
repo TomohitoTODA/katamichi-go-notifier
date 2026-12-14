@@ -1338,7 +1338,7 @@
   "d5e105abd7d262ab": {
    "car": "ノア 車両番号8154",
    "condition": "禁煙8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T15:25+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
