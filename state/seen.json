@@ -483,7 +483,7 @@
   "4b0546e92f254fee": {
    "car": "シエンタ 車両番号686",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T13:25+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
