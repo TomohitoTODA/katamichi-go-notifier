@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -529,7 +528,7 @@
   "732eff7e8475ccfa": {
    "car": "ヤリス 郡山500わ5184",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T15:50+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月15日",
