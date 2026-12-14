@@ -1635,6 +1635,21 @@
    "start_shop": "トヨタモビリティサービス 中野坂上店",
    "tel": "03-3379-7100"
   },
+  "eec6c4afbafa1b92": {
+   "car": "ハイエースバン 宮城401わ2502",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 9人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T09:05+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "f0387f0982fbddf6": {
    "car": "ノアHEV車両番号9785",
    "condition": "禁煙・8名乗り",
