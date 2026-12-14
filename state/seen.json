@@ -195,6 +195,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "242fd30d443e89a9": {
+   "car": "シエンタ 車両番号7695",
+   "condition": "禁煙・7人乗り ノーマル",
+   "ended": false,
+   "first_seen": "2026-12-14T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "堀川店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 堀川店",
+   "tel": "075-813-8200"
+  },
   "271f0c2781db7dab": {
    "car": "アルファード 車両番号5274",
    "condition": "禁煙・8人乗り",
@@ -524,6 +539,21 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
+  },
+  "719a1d8d87c4db08": {
+   "car": "ノアHV 車両番号3612",
+   "condition": "禁煙・8人乗り スタッド",
+   "ended": false,
+   "first_seen": "2026-12-14T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "総合予約室",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
   },
   "732eff7e8475ccfa": {
    "car": "ヤリス 郡山500わ5184",
@@ -1020,6 +1050,21 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
+  "b83049f0498da3bf": {
+   "car": "ハイエースバン 車両番号5454",
+   "condition": "禁煙・9人乗り・スタッド",
+   "ended": false,
+   "first_seen": "2026-12-14T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "bc055d085149988a": {
    "car": "ノア 車両番号1641",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
@@ -1098,7 +1143,7 @@
   "c600eee3bfc7075d": {
    "car": "シエンタ 車両番号1308",
    "condition": "禁煙・７人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T11:55+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
