@@ -378,7 +378,7 @@
   "3e522f0d9b797219": {
    "car": "ヤリスクロス 青森300わ2812",
    "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T11:05+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月18日",
