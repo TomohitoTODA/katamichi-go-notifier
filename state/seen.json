@@ -633,7 +633,7 @@
   "7096ccb2a9915b67": {
    "car": "ヴォクシー 登録番号1077",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T15:55+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
