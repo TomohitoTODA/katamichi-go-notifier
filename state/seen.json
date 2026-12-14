@@ -285,6 +285,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "32542443db12f27e": {
+   "car": "ルーミー 車両番号4662",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:25+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
+  },
   "3655ffedd33f0fc7": {
    "car": "シエンタ 車両番号7178",
    "condition": "禁煙7人乗り",
@@ -419,6 +434,21 @@
    "start_place": "宮城県 大崎市",
    "start_shop": "トヨタレンタリース宮城 新幹線古川駅前店",
    "tel": "0229-23-0100"
+  },
+  "4b0546e92f254fee": {
+   "car": "シエンタ 車両番号686",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:25+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "品川高輪口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 港区",
+   "start_shop": "トヨタモビリティサービス 品川高輪口店",
+   "tel": "03-3473-5021"
   },
   "4c213c50752d155f": {
    "car": "シエンタ 車両番号8224",
@@ -675,6 +705,21 @@
    "start_shop": "トヨタレンタリース名古屋 丸の内駅前店",
    "tel": "0120-921-758"
   },
+  "7e41d195726a6004": {
+   "car": "ハイエースGC 車両番号4459",
+   "condition": "禁煙 10人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:25+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "815fa09455ec3fd7": {
    "car": "カローラＨＶ2954",
    "condition": "禁煙・5名乗・スタッドレス",
@@ -689,6 +734,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "82d850e51445091d": {
+   "car": "ヤリス 車両番号3979",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:25+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
   },
   "853d71adbd7cfbbb": {
    "car": "ハイエースバン 車輛番号 7574",
