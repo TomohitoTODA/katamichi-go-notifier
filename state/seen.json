@@ -570,6 +570,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "7c62bb6fc4151ac1": {
+   "car": "アクア 車両番号 6527",
+   "condition": "禁煙 5人乗り ノーマルタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-14T10:40+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "沼津店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "中部",
+   "start_place": "静岡県 沼津市",
+   "start_shop": "トヨタレンタリース静岡 沼津店",
+   "tel": "0120-926-312"
+  },
   "7d4e0b853ffbe483": {
    "car": "アルファード 山形300わ2215",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
@@ -798,9 +813,9 @@
   "9784093252836b83": {
    "car": "アルファード 車両番号4901",
    "condition": "禁煙8人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-13T14:00+09:00",
-   "notified": false,
+   "notified": true,
    "period": "2026年12月13日 ～ 12月15日",
    "reserve_shop": "東京駅日本橋口店",
    "return_area": "近畿",
