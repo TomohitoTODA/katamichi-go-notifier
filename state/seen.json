@@ -633,7 +633,7 @@
   "72f3631edf136976": {
    "car": "ヤリスクロスHV 車両番号2963",
    "condition": "禁煙 ５人乗り スタッドレス",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-14T12:15+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
