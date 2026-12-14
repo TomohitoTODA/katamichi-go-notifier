@@ -240,21 +240,6 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
-  "28d336cee8dfcaea": {
-   "car": "ノア車両番号5444",
-   "condition": "禁煙・8名乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T14:35+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "浅草橋店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 台東区",
-   "start_shop": "トヨタモビリティサービス 浅草橋店",
-   "tel": "03-5821-6324"
-  },
   "28e1858bfd68ae08": {
    "car": "ノア 宮城300わ5599",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
@@ -329,21 +314,6 @@
    "start_place": "愛知県 春日井市",
    "start_shop": "トヨタレンタリース名古屋 勝川駅前店",
    "tel": "0120-921-758"
-  },
-  "3655ffedd33f0fc7": {
-   "car": "シエンタ 車両番号7178",
-   "condition": "禁煙7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-13T13:55+09:00",
-   "notified": false,
-   "period": "2026年12月13日 ～ 12月15日",
-   "reserve_shop": "赤羽駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 北区",
-   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
-   "tel": "03-3902-5766"
   },
   "3785a18ae3f9ba4d": {
    "car": "プリウス 仙台300わ8870",
