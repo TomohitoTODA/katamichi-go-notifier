@@ -153,7 +153,7 @@
   "1713f4fb9ee20603": {
    "car": "カローラツーリングHV 車両番号6918",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T14:30+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
@@ -689,6 +689,21 @@
    "start_place": "大阪府 大阪市",
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
+  },
+  "76fa158e5f68e2b5": {
+   "car": "ノアHV 郡山300わ1353",
+   "condition": "禁煙 AT ETC車載機",
+   "ended": false,
+   "first_seen": "2026-12-14T15:05+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "卸町店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 卸町店",
+   "tel": "022-237-0100"
   },
   "793acacfbd8ab6c1": {
    "car": "シエンタ（HEV) 車両番号6289",
