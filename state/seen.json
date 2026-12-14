@@ -648,7 +648,7 @@
   "769a56f41c2e134a": {
    "car": "アルファードHEV 車両番号 7274",
    "condition": "禁煙8人乗り ｽﾀｯﾄﾞﾚｽ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T13:50+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
@@ -944,6 +944,21 @@
    "start_place": "東京都 目黒区",
    "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
    "tel": "03-5725-3210"
+  },
+  "90dcc0472c7c1473": {
+   "car": "ライズHEV 車両番号5194",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:55+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
   },
   "920137eb3d2728e6": {
    "car": "ヤリス 山形501わ0741",
@@ -1319,6 +1334,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "cecff8728b92e953": {
+   "car": "カローラツーリングHEV 車両番号4437",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:55+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "日暮里駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 荒川区",
+   "start_shop": "トヨタモビリティサービス 日暮里駅前店",
+   "tel": "03-5604-0100"
   },
   "cee3a1eb7a4a0047": {
    "car": "カローラツーリング 車両番号1818",
