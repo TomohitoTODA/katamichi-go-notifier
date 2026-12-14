@@ -1038,7 +1038,7 @@
   "b83049f0498da3bf": {
    "car": "ハイエースバン 車両番号5454",
    "condition": "禁煙・9人乗り・スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T12:05+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
