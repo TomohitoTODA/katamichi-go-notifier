@@ -150,6 +150,21 @@
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
   },
+  "1713f4fb9ee20603": {
+   "car": "カローラツーリングHV 車両番号6918",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-14T14:30+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
+  },
   "18b64e109a5468c2": {
    "car": "プリウス 車両番号7638",
    "condition": "禁煙5人乗り",
