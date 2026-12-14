@@ -570,6 +570,21 @@
    "start_shop": "トヨタレンタリース静岡 浜松新幹線口店",
    "tel": "0120-926-317"
   },
+  "6975a701193fa3bc": {
+   "car": "アクア 車両番号4158",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T14:00+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "7096ccb2a9915b67": {
    "car": "ヴォクシー 登録番号1077",
    "condition": "禁煙 7人乗り",
