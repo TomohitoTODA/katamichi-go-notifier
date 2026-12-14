@@ -828,7 +828,7 @@
   "81e7063e7f4d018f": {
    "car": "ｶﾛｰﾗﾂｰﾘﾝｸﾞ 登録番号5360",
    "condition": "禁煙 5人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T17:00+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
