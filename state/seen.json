@@ -255,21 +255,6 @@
    "start_shop": "トヨタレンタリース山形 山形駅西口店",
    "tel": "023-607-1100"
   },
-  "29a3519ae1b9b2b7": {
-   "car": "ノア 車両番号8154",
-   "condition": "禁煙8人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:20+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "予約センター（営業時間 9:00-18:00）",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "神奈川県 小田原市",
-   "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
-   "tel": "045-620-0500"
-  },
   "2a4847a45db182c0": {
    "car": "カローラツーリングＨＶ 福島300わ3335",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
@@ -314,6 +299,21 @@
    "start_place": "東京都 墨田区",
    "start_shop": "トヨタモビリティサービス 吾妻橋店",
    "tel": "03-3626-5300"
+  },
+  "34fa2f902add51ad": {
+   "car": "ヤリス 車両番号2914",
+   "condition": "禁煙5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-14T15:25+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 春日井市",
+   "start_shop": "トヨタレンタリース名古屋 勝川駅前店",
+   "tel": "0120-921-758"
   },
   "3655ffedd33f0fc7": {
    "car": "シエンタ 車両番号7178",
@@ -539,21 +539,6 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 三条京阪北店",
    "tel": "075-762-0115"
-  },
-  "624c90c43957d9b0": {
-   "car": "ツーリング 車両番号8216",
-   "condition": "禁煙5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:30+09:00",
-   "notified": true,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 大田区",
-   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
-   "tel": "03-3744-0100"
   },
   "66ac2bdbea27f86e": {
    "car": "ヤリス 仙台501わ9883",
@@ -944,21 +929,6 @@
    "start_place": "東京都 港区",
    "start_shop": "トヨタモビリティサービス 品川高輪口店",
    "tel": "03-3473-5021"
-  },
-  "8eae74b359bdc57b": {
-   "car": "ヤリス 車両番号2914",
-   "condition": "禁煙5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:30+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "予約センター",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 春日井市",
-   "start_shop": "トヨタレンタリース名古屋 勝川駅前店",
-   "tel": "0120-921-758"
   },
   "8fd5376522ff94ab": {
    "car": "カローラツーリングＨＶ3539",
@@ -1425,6 +1395,21 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
+  "d513552fea2d1cc5": {
+   "car": "ツーリング 車両番号8216",
+   "condition": "禁煙5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T15:25+09:00",
+   "notified": true,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "d52beca2b762f12f": {
    "car": "シエンタ 車両番号8256",
    "condition": "禁煙・7人乗り（スタッドレスタイヤ付き）",
@@ -1439,6 +1424,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "d5e105abd7d262ab": {
+   "car": "ノア 車両番号8154",
+   "condition": "禁煙8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T15:25+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "予約センター（営業時間 9:00-18:00）",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "神奈川県 小田原市",
+   "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
+   "tel": "045-620-0500"
   },
   "d6486e24a1865d70": {
    "car": "シエンタ 車両番号4097",
