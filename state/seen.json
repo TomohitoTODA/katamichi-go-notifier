@@ -888,7 +888,7 @@
   "8afb9eb5bef6e90d": {
    "car": "カローラクロスＨＶ4891",
    "condition": "禁煙・5名乗・スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T09:35+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月15日",
