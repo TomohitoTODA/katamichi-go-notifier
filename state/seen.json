@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -240,6 +239,21 @@
    "start_place": "山形県 山形市",
    "start_shop": "トヨタレンタリース山形 山形駅西口店",
    "tel": "023-607-1100"
+  },
+  "29a3519ae1b9b2b7": {
+   "car": "ノア 車両番号8154",
+   "condition": "禁煙8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-14T13:20+09:00",
+   "notified": false,
+   "period": "2026年12月14日 ～ 12月16日",
+   "reserve_shop": "予約センター（営業時間 9:00-18:00）",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "神奈川県 小田原市",
+   "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
+   "tel": "045-620-0500"
   },
   "29fac9e48051f4ea": {
    "car": "ヴォクシー 登録番号1074",
@@ -694,7 +708,7 @@
   "862932a78e91434c": {
    "car": "カローラツーリング 車両番号0873",
    "condition": "禁煙・5人乗り・ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T12:00+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
