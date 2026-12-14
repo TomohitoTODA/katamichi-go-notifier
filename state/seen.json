@@ -1125,21 +1125,6 @@
    "start_shop": "トヨタレンタリース新福島 郡山店",
    "tel": "024-922-0100"
   },
-  "a89bae8e555e3b06": {
-   "car": "ノアHEV 車両番号 0629",
-   "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
-   "first_seen": "2026-12-12T14:55+09:00",
-   "notified": true,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "a8d9df60f42d3630": {
    "car": "カローラツーリングHV 車両番号2408",
    "condition": "禁煙車 5人乗り",
