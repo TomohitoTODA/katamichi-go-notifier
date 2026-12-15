@@ -1503,7 +1503,7 @@
   "f851d834904fef1b": {
    "car": "アクア 山形500わ9383",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T13:40+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
