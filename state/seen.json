@@ -948,7 +948,7 @@
   "9bd156a4f4fb2999": {
    "car": "アクア 車両番号4158",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T09:10+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
