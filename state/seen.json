@@ -345,21 +345,6 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 河辺駅前店",
    "tel": "0428-23-0100"
   },
-  "4a9164673d34ca2d": {
-   "car": "アクア 車輛番号 5969",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-12T15:00+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月14日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "4add8ec8d7866756": {
    "car": "プリウス 車両番号 192",
    "condition": "禁煙 AT スタッドレスタイヤ ナビ/ETC付き 5人乗り",
@@ -1443,7 +1428,7 @@
   "ea3c8287a4d771b1": {
    "car": "ハイエースバン 車両番号775",
    "condition": "禁煙 6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T09:10+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
