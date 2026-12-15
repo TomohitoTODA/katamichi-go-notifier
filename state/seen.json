@@ -180,6 +180,21 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
+  "1eb4b30238dfbf6c": {
+   "car": "ルーミー 車両番号4662",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T09:05+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
+  },
   "1ee4a68fcaab7fb6": {
    "car": "ノアHEV 登録番号3710",
    "condition": "禁煙 8人乗り",
@@ -284,21 +299,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
-  },
-  "32542443db12f27e": {
-   "car": "ルーミー 車両番号4662",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:25+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "吾妻橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 墨田区",
-   "start_shop": "トヨタモビリティサービス 吾妻橋店",
-   "tel": "03-3626-5300"
   },
   "34fa2f902add51ad": {
    "car": "ヤリス 車両番号2914",
@@ -825,21 +825,6 @@
    "start_shop": "トヨタモビリティサービス 吾妻橋店",
    "tel": "03-3626-5300"
   },
-  "82d850e51445091d": {
-   "car": "ヤリス 車両番号3979",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:25+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "吾妻橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 墨田区",
-   "start_shop": "トヨタモビリティサービス 吾妻橋店",
-   "tel": "03-3626-5300"
-  },
   "8375d37c5c362362": {
    "car": "ヤリス 青森501わ3926",
    "condition": "5人乗・禁煙車 スタッドレス",
@@ -1214,6 +1199,21 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 山科店",
    "tel": "075-502-0100"
+  },
+  "be73b189b63d9a92": {
+   "car": "ヤリス 車両番号3979",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T09:05+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "吾妻橋店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 墨田区",
+   "start_shop": "トヨタモビリティサービス 吾妻橋店",
+   "tel": "03-3626-5300"
   },
   "c0f5588709c54823": {
    "car": "アルファード 車両番号5390",
