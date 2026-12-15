@@ -183,7 +183,7 @@
   "1eb4b30238dfbf6c": {
    "car": "ルーミー 車両番号4662",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T09:05+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
@@ -498,7 +498,7 @@
   "5c6c40cb368d4bbb": {
    "car": "カローラツーリング 仙台300わ6602",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-12T09:45+09:00",
    "notified": false,
    "period": "2026年12月12日 ～ 12月15日",
