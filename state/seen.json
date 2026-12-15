@@ -1053,7 +1053,7 @@
   "bb217cb6aa09699e": {
    "car": "ヤリス 八戸500わ9455",
    "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T18:15+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
