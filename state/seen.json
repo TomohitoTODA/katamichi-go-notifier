@@ -18,7 +18,7 @@
   "02ca6e36d4a55b80": {
    "car": "プリウス 庄内300わ0432",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T10:00+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -828,7 +828,7 @@
   "920137eb3d2728e6": {
    "car": "ヤリス 山形501わ0741",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T10:15+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -1488,7 +1488,7 @@
   "e4183bf046601c3f": {
    "car": "カローラツーリングHV 山形300わ1954",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T10:15+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
@@ -1533,7 +1533,7 @@
   "e6966eb2e7adda3a": {
    "car": "カローラツーリングHV 庄内300わ0652",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-13T10:15+09:00",
    "notified": false,
    "period": "2026年12月13日 ～ 12月15日",
