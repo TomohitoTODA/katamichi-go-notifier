@@ -480,21 +480,6 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
-  "4f08868132a7e6fa": {
-   "car": "ハイエースバン 車両番号4198",
-   "condition": "禁煙 6人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T17:20+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "国分寺駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 国分寺市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
-   "tel": "042-326-0100"
-  },
   "59276ccbac685db7": {
    "car": "ノア 車両番号8154",
    "condition": "禁煙8人乗り",
@@ -584,21 +569,6 @@
    "start_place": "静岡県 浜松市",
    "start_shop": "トヨタレンタリース静岡 浜松新幹線口店",
    "tel": "0120-926-317"
-  },
-  "6975a701193fa3bc": {
-   "car": "アクア 車両番号4158",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T14:00+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 大田区",
-   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
-   "tel": "03-3744-0100"
   },
   "7096ccb2a9915b67": {
    "car": "ヴォクシー 登録番号1077",
@@ -798,7 +768,7 @@
   "7e41d195726a6004": {
    "car": "ハイエースGC 車両番号4459",
    "condition": "禁煙 10人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T13:25+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
@@ -930,21 +900,6 @@
    "start_shop": "トヨタモビリティサービス 品川高輪口店",
    "tel": "03-3473-5021"
   },
-  "90dcc0472c7c1473": {
-   "car": "ライズHEV 車両番号5194",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:55+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 大田区",
-   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
-   "tel": "03-3744-0100"
-  },
   "920137eb3d2728e6": {
    "car": "ヤリス 山形501わ0741",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -1034,6 +989,21 @@
    "start_place": "岩手県 北上市",
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
+  },
+  "9bd156a4f4fb2999": {
+   "car": "アクア 車両番号4158",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T09:10+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
   },
   "9d39b36b0bf88ac4": {
    "car": "ヤリス 八戸500わ9208",
@@ -1335,6 +1305,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "d73c590aadab9cbf": {
+   "car": "ライズHEV 車両番号5194",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T09:10+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "d7d3f0f491d24113": {
    "car": "ノア 車両番号4761",
    "condition": "禁煙8人乗り",
@@ -1515,6 +1500,21 @@
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-237-0100"
   },
+  "ea3c8287a4d771b1": {
+   "car": "ハイエースバン 車両番号775",
+   "condition": "禁煙 6人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T09:10+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
+  },
   "ed8cbfb31242826b": {
    "car": "シエンタ 車両番号8252",
    "condition": "禁煙7人乗り",
@@ -1575,21 +1575,6 @@
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
   },
-  "f1294c3329ed6007": {
-   "car": "ハイエースバン 車両番号775",
-   "condition": "禁煙 6人乗り",
-   "ended": false,
-   "first_seen": "2026-12-14T13:35+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "中野駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野駅前店",
-   "tel": "03-3383-0100"
-  },
   "f13ca2f519a20dee": {
    "car": "ルーミー 車両番号 3852",
    "condition": "５人乗り 禁煙車",
@@ -1634,6 +1619,21 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
+  },
+  "fd5ae1854fea769b": {
+   "car": "ハイエースバン 車両番号4198",
+   "condition": "禁煙 6人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T09:10+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "国分寺駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 国分寺市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
+   "tel": "042-326-0100"
   }
  }
 }
