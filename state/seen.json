@@ -1023,7 +1023,7 @@
   "aa16e66bc285f6fe": {
    "car": "アクア 車両番号4567",
    "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T10:20+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
