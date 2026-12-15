@@ -408,7 +408,7 @@
   "59dc3c42cef2c861": {
    "car": "ノアＨＶ 車両番号6683",
    "condition": "禁煙・８人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T14:50+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月16日",
@@ -1308,7 +1308,7 @@
   "d73c590aadab9cbf": {
    "car": "ライズHEV 車両番号5194",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T09:10+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
