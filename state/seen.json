@@ -735,6 +735,21 @@
    "start_shop": "トヨタレンタリース静岡 沼津店",
    "tel": "0120-926-312"
   },
+  "89c9043194da2f85": {
+   "car": "アルファード 車両番号0963",
+   "condition": "禁煙・8人乗",
+   "ended": false,
+   "first_seen": "2026-12-15T13:45+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "予約センター",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 金山駅前店",
+   "tel": "0120-921-758"
+  },
   "8afb9eb5bef6e90d": {
    "car": "カローラクロスＨＶ4891",
    "condition": "禁煙・5名乗・スタッドレス",
@@ -858,7 +873,7 @@
   "990d66bfb64afd0c": {
    "car": "アルファード 車両番号5388",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T13:40+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
