@@ -90,21 +90,6 @@
    "start_shop": "トヨタモビリティサービス 八丁堀店",
    "tel": "03-3555-8100"
   },
-  "1713f4fb9ee20603": {
-   "car": "カローラツーリングHV 車両番号6918",
-   "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-14T14:30+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "浅草橋店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 台東区",
-   "start_shop": "トヨタモビリティサービス 浅草橋店",
-   "tel": "03-5821-6324"
-  },
   "17275072289353b8": {
    "car": "ノア 車両番号6877",
    "condition": "禁煙・8人乗",
@@ -209,21 +194,6 @@
    "start_place": "京都府 京都市",
    "start_shop": "トヨタレンタリース京都 堀川店",
    "tel": "075-813-8200"
-  },
-  "26d7ff4c27e47c9c": {
-   "car": "アルファードHV 車両番号2797",
-   "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-15T12:10+09:00",
-   "notified": false,
-   "period": "2026年12月15日 ～ 12月17日",
-   "reserve_shop": "赤羽駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 北区",
-   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
-   "tel": "03-3902-5766"
   },
   "27e7f256750f7a69": {
    "car": "シエンタHV 八戸500わ181",
