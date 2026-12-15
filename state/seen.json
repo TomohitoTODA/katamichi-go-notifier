@@ -315,6 +315,21 @@
    "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
    "tel": "045-228-0100"
   },
+  "3f935fbd3d6ce8ae": {
+   "car": "シエンタHEV 車両番号6838",
+   "condition": "禁煙 7人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-15T12:45+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
+  },
   "40605d0dae5615fc": {
    "car": "ヤリス ９２０",
    "condition": "禁煙 スタッドレス ナビ・ETC付き 5人乗り",
@@ -479,6 +494,21 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
+  },
+  "66d861318e4b4f7a": {
+   "car": "アルファード 車両番号7990",
+   "condition": "禁煙 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T12:45+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
+   "tel": "0120-001-319"
   },
   "67cb855de009de33": {
    "car": "ルーミー 車両番号 6109",
