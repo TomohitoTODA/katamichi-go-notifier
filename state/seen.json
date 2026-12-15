@@ -375,6 +375,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 河辺駅前店",
    "tel": "0428-23-0100"
   },
+  "49da1bf9c76a8adf": {
+   "car": "ヴォクシー 宮城300わ7925",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T08:45+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月19日",
+   "reserve_shop": "会津若松駅店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 会津若松市",
+   "start_shop": "トヨタレンタリース新福島 会津若松駅店",
+   "tel": "0242-32-0100"
+  },
   "4add8ec8d7866756": {
    "car": "プリウス 車両番号 192",
    "condition": "禁煙 AT スタッドレスタイヤ ナビ/ETC付き 5人乗り",
