@@ -468,7 +468,7 @@
   "6090b9b5b96b68b1": {
    "car": "ヤリスHV 山形501わ0192",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T13:40+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
