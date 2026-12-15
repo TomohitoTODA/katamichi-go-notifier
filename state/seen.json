@@ -405,6 +405,21 @@
    "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
    "tel": "045-620-0500"
   },
+  "59dc3c42cef2c861": {
+   "car": "ノアＨＶ 車両番号6683",
+   "condition": "禁煙・８人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T14:50+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月16日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
+  },
   "5c6c40cb368d4bbb": {
    "car": "カローラツーリング 仙台300わ6602",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
