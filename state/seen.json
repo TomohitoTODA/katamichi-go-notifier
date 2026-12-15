@@ -1653,7 +1653,7 @@
   "f91499f0a7798905": {
    "car": "ライズ 車両番号5691",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T12:50+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
