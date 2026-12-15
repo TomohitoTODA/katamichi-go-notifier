@@ -768,7 +768,7 @@
   "8375d37c5c362362": {
    "car": "ヤリス 青森501わ3926",
    "condition": "5人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T18:15+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月21日",
