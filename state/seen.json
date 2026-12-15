@@ -255,21 +255,6 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
-  "28e1858bfd68ae08": {
-   "car": "ノア 宮城300わ5599",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-12T09:15+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "山形駅西口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "山形県 山形市",
-   "start_shop": "トヨタレンタリース山形 山形駅西口店",
-   "tel": "023-607-1100"
-  },
   "2a4847a45db182c0": {
    "car": "カローラツーリングＨＶ 福島300わ3335",
    "condition": "禁煙・5人乗り・ナビ・ＥＴＣ・スタッドレス",
@@ -704,21 +689,6 @@
    "start_place": "大分県 国東市",
    "start_shop": "トヨタレンタリース大分 大分空港店",
    "tel": "0978-67-0007"
-  },
-  "7b9fdd1453183743": {
-   "car": "ヤリス 車両番号4106",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-14T19:55+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月17日",
-   "reserve_shop": "江坂駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "近畿",
-   "start_place": "大阪府 吹田市",
-   "start_shop": "トヨタレンタリース大阪 江坂駅前店",
-   "tel": "06-6389-0100"
   },
   "7c62bb6fc4151ac1": {
    "car": "アクア 車両番号 6527",
