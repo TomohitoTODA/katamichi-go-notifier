@@ -510,6 +510,21 @@
    "start_shop": "トヨタレンタリース静岡 浜松新幹線口店",
    "tel": "0120-926-317"
   },
+  "6ca3968c698f621f": {
+   "car": "ルーミー 車両番号 1016",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-15T15:45+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月18日",
+   "reserve_shop": "調布店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 調布市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
+   "tel": "042-481-0100"
+  },
   "7096ccb2a9915b67": {
    "car": "ヴォクシー 登録番号1077",
    "condition": "禁煙 7人乗り",
