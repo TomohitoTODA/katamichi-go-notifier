@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 2,
  "seen": {
   "0082da98eee7c1f2": {
    "car": "ヤリスＨＶ 青森501わ4999",
@@ -319,7 +318,7 @@
   "3f935fbd3d6ce8ae": {
    "car": "シエンタHEV 車両番号6838",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T12:45+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
