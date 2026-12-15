@@ -483,7 +483,7 @@
   "66d861318e4b4f7a": {
    "car": "アルファード 車両番号7990",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T12:45+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
@@ -944,6 +944,21 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース新福島 郡山店",
    "tel": "024-922-0100"
+  },
+  "a07e7b832d3aad23": {
+   "car": "ノアHEV 車両番号629",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-15T15:35+09:00",
+   "notified": true,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "a3c3a629d66e3cc1": {
    "car": "アルファード 登録番号0485",
