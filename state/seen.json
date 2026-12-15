@@ -1143,7 +1143,7 @@
   "b372501d91b8a9ad": {
    "car": "ＲＡＶ4 登録番号4053",
    "condition": "禁煙5人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T16:01+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
