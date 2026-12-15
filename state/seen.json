@@ -1650,6 +1650,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "fac9f22377d0ab8a": {
+   "car": "ヤリス 福島501わ4763",
+   "condition": "禁煙 AT ETC車載器 ナビ",
+   "ended": false,
+   "first_seen": "2026-12-15T11:50+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月17日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "fd5ae1854fea769b": {
    "car": "ハイエースバン 車両番号4198",
    "condition": "禁煙 6人乗り",
