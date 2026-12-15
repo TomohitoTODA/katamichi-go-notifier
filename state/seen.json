@@ -105,21 +105,6 @@
    "start_shop": "トヨタモビリティサービス 吾妻橋店",
    "tel": "03-3626-5300"
   },
-  "0fbc6e38014e1f3d": {
-   "car": "ヤリス 仙台501わ9790",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-12T10:10+09:00",
-   "notified": false,
-   "period": "2026年12月12日 ～ 12月15日",
-   "reserve_shop": "郡山駅東口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "東北",
-   "start_place": "福島県 郡山市",
-   "start_shop": "トヨタレンタリース新福島 郡山駅東口店",
-   "tel": "024-942-0100"
-  },
   "1120c4c8f5b77492": {
    "car": "カローラ 車両番号山形300わ2129",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -630,21 +615,6 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
-  "76619aafe1e4f2c9": {
-   "car": "カローラクロスHV 宮城300わ6577",
-   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-14T08:50+09:00",
-   "notified": false,
-   "period": "2026年12月14日 ～ 12月16日",
-   "reserve_shop": "浅草橋店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "関東",
-   "start_place": "東京都 台東区",
-   "start_shop": "トヨタモビリティサービス 浅草橋店",
-   "tel": "03-5821-6324"
-  },
   "769a56f41c2e134a": {
    "car": "アルファードHEV 車両番号 7274",
    "condition": "禁煙8人乗り ｽﾀｯﾄﾞﾚｽ付",
@@ -1049,6 +1019,21 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
+  },
+  "aa16e66bc285f6fe": {
+   "car": "アクア 車両番号4567",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
+   "ended": false,
+   "first_seen": "2026-12-15T10:20+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
   },
   "aa230ae83c56bc6e": {
    "car": "カローラツーリングHV 車両番号1364",
@@ -1619,6 +1604,21 @@
    "start_place": "東京都 国分寺市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
    "tel": "042-326-0100"
+  },
+  "fff77a93d137f56a": {
+   "car": "アクア 車両番号4792",
+   "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
+   "ended": false,
+   "first_seen": "2026-12-15T10:20+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   }
  }
 }
