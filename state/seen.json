@@ -120,6 +120,21 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
+  "1a89997122ac3a74": {
+   "car": "カローラHV 山形300わ2141",
+   "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-12-15T13:30+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "卸町店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 卸町店",
+   "tel": "022-237-0100"
+  },
   "1d92b777c920b93f": {
    "car": "ヤリス 仙台501わ9883",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
@@ -1019,6 +1034,21 @@
    "start_place": "岩手県 大船渡市",
    "start_shop": "トヨタレンタリース岩手 大船渡店",
    "tel": "019-606-3076"
+  },
+  "b29621eb19ed9e13": {
+   "car": "ヤリス 山形501わ0806",
+   "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-15T13:30+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月16日",
+   "reserve_shop": "泉中央駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 泉中央駅前店",
+   "tel": "022-372-0100"
   },
   "b535e3a1ec83809b": {
    "car": "ヤリス 登録番号3521",
