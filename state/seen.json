@@ -1305,6 +1305,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "d60bf4f11f716cb6": {
+   "car": "ヤリス 車両番号2971",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-15T10:55+09:00",
+   "notified": false,
+   "period": "2026年12月15日 ～ 12月17日",
+   "reserve_shop": "新横浜駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市港北区",
+   "start_shop": "トヨタレンタリース神奈川 新横浜駅前店",
+   "tel": "045-439-5566"
+  },
   "d73c590aadab9cbf": {
    "car": "ライズHEV 車両番号5194",
    "condition": "禁煙 5人乗り",
