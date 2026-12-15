@@ -633,7 +633,7 @@
   "7def5dbbc169d001": {
    "car": "ヴォクシー 青森300わ2595",
    "condition": "8人乗・禁煙車 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-10T08:00+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月16日",
