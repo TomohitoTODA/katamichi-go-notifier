@@ -1155,6 +1155,21 @@
    "start_shop": "トヨタレンタリース宮城 泉中央駅前店",
    "tel": "022-372-0100"
   },
+  "b3eb8e0c29044a7f": {
+   "car": "プリウス いわき1655",
+   "condition": "禁煙 AT スタッドレス ETC ナビ",
+   "ended": false,
+   "first_seen": "2026-12-16T18:55+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月18日",
+   "reserve_shop": "仙台駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
+   "tel": "022-213-0100"
+  },
   "b535e3a1ec83809b": {
    "car": "ヤリス 登録番号3521",
    "condition": "禁煙 5人乗り",
