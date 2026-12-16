@@ -108,7 +108,7 @@
   "14f590c9f69a092d": {
    "car": "アクア 車両番号6080",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T10:10+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
