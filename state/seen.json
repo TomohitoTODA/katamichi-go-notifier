@@ -75,6 +75,21 @@
    "start_shop": "トヨタレンタリース静岡 新富士駅前店",
    "tel": "0545-63-0100"
   },
+  "0fb0c8bbf8218c4f": {
+   "car": "ツーリングＨＶ 車両番号3555",
+   "condition": "禁煙5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T13:55+09:00",
+   "notified": true,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "14f590c9f69a092d": {
    "car": "アクア 車両番号6080",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
@@ -708,7 +723,7 @@
   "7a4c0c555d0f748c": {
    "car": "ヤリス 宮城503わ･･23",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T09:15+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月19日",
@@ -839,6 +854,21 @@
    "start_place": "東京都 港区",
    "start_shop": "トヨタモビリティサービス 品川高輪口店",
    "tel": "03-3473-5021"
+  },
+  "8ff03eeb3beb7fa1": {
+   "car": "シエンタＨＶ 車両番号9240",
+   "condition": "禁煙7人乗り スタッドレス",
+   "ended": true,
+   "first_seen": "2026-12-16T13:55+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
   },
   "95d15bdb72f7b3a5": {
    "car": "ヤリス 車両番号 3081",
