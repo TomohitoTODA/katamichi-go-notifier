@@ -615,21 +615,6 @@
    "start_shop": "トヨタレンタリース大阪 なんばターミナル店",
    "tel": "06-6647-0100"
   },
-  "6c11d03cb6c6ab82": {
-   "car": "ヤリスＨＶ 八戸500わ9475",
-   "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": false,
-   "first_seen": "2026-12-16T17:20+09:00",
-   "notified": false,
-   "period": "2026年12月17日 ～ 12月23日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース青森",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
-  },
   "6ca3968c698f621f": {
    "car": "ルーミー 車両番号 1016",
    "condition": "５人乗り 禁煙車",
@@ -1334,6 +1319,21 @@
    "start_place": "東京都 台東区",
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
+  },
+  "c7bdaa78590d7907": {
+   "car": "【冬に強い4WD車】ヤリスＨＶ 八戸500わ9475",
+   "condition": "5人乗・禁煙・スタッドレス装着",
+   "ended": false,
+   "first_seen": "2026-12-16T17:25+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月23日",
+   "reserve_shop": "いわき駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
+   "tel": "0246-85-5539"
   },
   "c998d0b1a5c6df93": {
    "car": "ヴォクシー 宮城300わ7907",
