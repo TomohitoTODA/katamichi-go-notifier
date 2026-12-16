@@ -240,6 +240,21 @@
    "start_shop": "トヨタレンタリース宮城 新幹線古川駅前店",
    "tel": "0229-23-0100"
   },
+  "209eadc0b4e18dab": {
+   "car": "ノア 車両番号4298",
+   "condition": "禁煙・８人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月17日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
+  },
   "21253cc43b3fef14": {
    "car": "ヤリス 車両番号3424",
    "condition": "禁煙 5人乗り",
@@ -1188,7 +1203,7 @@
   "a71a3c924bf71caf": {
    "car": "ノア 車両番号3134",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T12:00+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
