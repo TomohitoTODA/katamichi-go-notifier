@@ -720,6 +720,36 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "7f9c095ae4425ca8": {
+   "car": "プリウス 車輛番号 0315",
+   "condition": "禁煙 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-16T12:50+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
+  "801736a4356f2a12": {
+   "car": "ハイエースバン 車輛番号 7577",
+   "condition": "禁煙 6人乗り",
+   "ended": true,
+   "first_seen": "2026-12-16T12:50+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "862932a78e91434c": {
    "car": "カローラツーリング 車両番号0873",
    "condition": "禁煙・5人乗り・ノーマル",
@@ -1349,6 +1379,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "e28d341e21c9142b": {
+   "car": "ライズ 車輛番号 9280",
+   "condition": "禁煙 5人乗り 4WD スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-16T12:50+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
   },
   "e5ab732a10821e53": {
    "car": "アクア 車両番号2300",
