@@ -783,7 +783,7 @@
   "9e642f0b12da1fd2": {
    "car": "ノアHV 車両番号5376",
    "condition": "禁煙 8人乗り スタッドレスタイヤ ジュニアシート",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T19:40+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月19日",
