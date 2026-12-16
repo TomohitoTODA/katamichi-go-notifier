@@ -153,7 +153,7 @@
   "1c04a3d63280ef8c": {
    "car": "アルファード 登録番号0482",
    "condition": "禁煙8人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T11:25+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
@@ -1053,7 +1053,7 @@
   "9b6ceb2dea74e7bc": {
    "car": "ライズ 登録番号8593",
    "condition": "禁煙5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T11:25+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
