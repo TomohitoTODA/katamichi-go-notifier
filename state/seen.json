@@ -33,7 +33,7 @@
   "0267423534bfb380": {
    "car": "ノアHV 車両番号9309",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T19:35+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
