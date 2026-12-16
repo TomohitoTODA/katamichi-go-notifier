@@ -60,21 +60,6 @@
    "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
    "tel": "045-228-0100"
   },
-  "0d03d44c60e8b119": {
-   "car": "プリウス 登録番号3878",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-15T16:01+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
-  },
   "1120c4c8f5b77492": {
    "car": "カローラ 車両番号山形300わ2129",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -1170,21 +1155,6 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
-  "a3c3a629d66e3cc1": {
-   "car": "アルファード 登録番号0485",
-   "condition": "禁煙8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-15T13:40+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "東京駅日本橋口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 千代田区",
-   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
-   "tel": "03-5220-2220"
-  },
   "aa16e66bc285f6fe": {
    "car": "アクア 車両番号4567",
    "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
@@ -1319,21 +1289,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 泉中央駅前店",
    "tel": "022-372-0100"
-  },
-  "b372501d91b8a9ad": {
-   "car": "ＲＡＶ4 登録番号4053",
-   "condition": "禁煙5人乗り スタッドレス",
-   "ended": true,
-   "first_seen": "2026-12-15T16:01+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
   },
   "b535e3a1ec83809b": {
    "car": "ヤリス 登録番号3521",
@@ -1499,21 +1454,6 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
-  },
-  "cca5e08e08dadab8": {
-   "car": "ハイエースバン 登録番号2734",
-   "condition": "禁煙6人乗り",
-   "ended": true,
-   "first_seen": "2026-12-15T13:40+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "品川高輪口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "関東",
-   "start_place": "東京都 港区",
-   "start_shop": "トヨタモビリティサービス 品川高輪口店",
-   "tel": "03-3473-5021"
   },
   "cdeeecacb6386b26": {
    "car": "アクア 車両番号4797",
