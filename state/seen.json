@@ -1218,7 +1218,7 @@
   "acecde5503efe9a2": {
    "car": "ルーミー車両番号1170",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T12:30+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月19日",
