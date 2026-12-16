@@ -318,7 +318,7 @@
   "35a212ef1f7df0cb": {
    "car": "シエンタHEV 車両番号8797",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T10:10+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
@@ -1593,7 +1593,7 @@
   "da747a64b6d87660": {
    "car": "アクア 車輛番号 4229",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T11:20+09:00",
    "notified": false,
    "period": "2026年12月14日 ～ 12月16日",
