@@ -363,7 +363,7 @@
   "44e215105731d77b": {
    "car": "ヤリス 車両番号 9499",
    "condition": "５人乗り 禁煙車",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-15T10:00+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月18日",
