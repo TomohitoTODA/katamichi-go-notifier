@@ -120,21 +120,6 @@
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
   },
-  "17296d3424505670": {
-   "car": "ヤリス 車両番号 8928",
-   "condition": "禁煙車 5人乗",
-   "ended": false,
-   "first_seen": "2026-12-16T15:25+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "宮崎空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "宮崎県 宮崎市",
-   "start_shop": "トヨタレンタリース宮崎 宮崎空港店",
-   "tel": "0985-56-0100"
-  },
   "1a89997122ac3a74": {
    "car": "カローラHV 山形300わ2141",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
@@ -749,6 +734,21 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
+  },
+  "9bf4d91892b555c5": {
+   "car": "ヤリス 車両番号 8928",
+   "condition": "禁煙車 5人乗",
+   "ended": false,
+   "first_seen": "2026-12-17T07:05+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月19日",
+   "reserve_shop": "宮崎空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "宮崎県 宮崎市",
+   "start_shop": "トヨタレンタリース宮崎 宮崎空港店",
+   "tel": "0985-56-0100"
   },
   "9d39b36b0bf88ac4": {
    "car": "ヤリス 八戸500わ9208",
