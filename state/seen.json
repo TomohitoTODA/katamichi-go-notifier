@@ -18,7 +18,7 @@
   "012c8f9317acbec9": {
    "car": "シエンタ 車両番号1664",
    "condition": "禁煙7人乗り 備品ありジュニアシート",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T13:50+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
