@@ -30,6 +30,21 @@
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
   },
+  "0267423534bfb380": {
+   "car": "ノアHV 車両番号9309",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-16T19:35+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
+  },
   "042918937b697ea5": {
    "car": "シエンタHEV 車両番号6993",
    "condition": "禁煙 7人乗り",
@@ -1379,6 +1394,21 @@
    "start_place": "岩手県 盛岡市",
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
+  },
+  "caf4c150ca266de6": {
+   "car": "ノアHV 車両番号5877",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-16T19:35+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "cdeeecacb6386b26": {
    "car": "アクア 車両番号4797",
