@@ -33,7 +33,7 @@
   "042918937b697ea5": {
    "car": "シエンタHEV 車両番号6993",
    "condition": "禁煙 7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T10:10+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
@@ -629,6 +629,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
+  },
+  "66f16cc1e5d17f7a": {
+   "car": "ノアHEV 車両番号4051",
+   "condition": "禁煙 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
   },
   "67cb855de009de33": {
    "car": "ルーミー 車両番号 6109",
@@ -1275,6 +1290,21 @@
    "start_shop": "トヨタレンタリース岩手 大船渡店",
    "tel": "019-606-3076"
   },
+  "b0ee377b36880e67": {
+   "car": "アクア 車両番号5434",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "成田空港店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
+  },
   "b29621eb19ed9e13": {
    "car": "ヤリス 山形501わ0806",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -1484,6 +1514,21 @@
    "start_place": "東京都 港区",
    "start_shop": "トヨタモビリティサービス 品川高輪口店",
    "tel": "03-3473-5021"
+  },
+  "cdeeecacb6386b26": {
+   "car": "アクア 車両番号4797",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T10:30+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
   },
   "cecff8728b92e953": {
    "car": "カローラツーリングHEV 車両番号4437",
