@@ -75,6 +75,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "0e38cf03af2c9934": {
+   "car": "カローラツーリング 車両番号0729",
+   "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-16T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "新富士駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 富士市",
+   "start_shop": "トヨタレンタリース静岡 新富士駅前店",
+   "tel": "0545-63-0100"
+  },
   "1120c4c8f5b77492": {
    "car": "カローラ 車両番号山形300わ2129",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -1154,6 +1169,36 @@
    "start_place": "東京都 千代田区",
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
+  },
+  "a695c2914aeec7e3": {
+   "car": "カローラツーリング 車両番号3130",
+   "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-16T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "山形駅西口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "東北",
+   "start_place": "山形県 山形市",
+   "start_shop": "トヨタレンタリース山形 山形駅西口店",
+   "tel": "023-607-1100"
+  },
+  "a71a3c924bf71caf": {
+   "car": "ノア 車両番号3134",
+   "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-16T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月18日",
+   "reserve_shop": "予約センター",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 丸の内駅前店",
+   "tel": "0120-921-758"
   },
   "aa16e66bc285f6fe": {
    "car": "アクア 車両番号4567",
