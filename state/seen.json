@@ -1,5 +1,20 @@
 {
  "seen": {
+  "00e147c092af3ba8": {
+   "car": "ルーミー車両番号6200",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T12:30+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月19日",
+   "reserve_shop": "立川駅南口店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 立川市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
+   "tel": "042-523-0100"
+  },
   "02ca6e36d4a55b80": {
    "car": "プリウス 庄内300わ0432",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
@@ -408,7 +423,7 @@
   "414eecfedc06498c": {
    "car": "アルファード 登録番号9495",
    "condition": "禁煙8人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T11:25+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
@@ -1199,6 +1214,21 @@
    "start_place": "東京都 中野区",
    "start_shop": "トヨタモビリティサービス 中野坂上店",
    "tel": "03-3379-7100"
+  },
+  "acecde5503efe9a2": {
+   "car": "ルーミー車両番号1170",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-16T12:30+09:00",
+   "notified": false,
+   "period": "2026年12月16日 ～ 12月19日",
+   "reserve_shop": "掛川新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "中部",
+   "start_place": "静岡県 掛川市",
+   "start_shop": "トヨタレンタリース静岡 掛川新幹線口店",
+   "tel": "0537-22-0100"
   },
   "aee8fe228786a781": {
    "car": "カローラ1.8Ｌ 車両番号298",
