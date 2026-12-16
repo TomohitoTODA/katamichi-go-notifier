@@ -3,7 +3,7 @@
   "00e147c092af3ba8": {
    "car": "ルーミー車両番号6200",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T12:30+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月19日",
@@ -153,7 +153,7 @@
   "1ed803d85b5891e0": {
    "car": "プリウス 白河300わ107",
    "condition": "禁煙 AT ナビ ETC車載器 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T21:00+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
