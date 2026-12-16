@@ -903,7 +903,7 @@
   "aee8fe228786a781": {
    "car": "カローラ1.8Ｌ 車両番号298",
    "condition": "禁煙・５人乗り・スタッドレス装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T08:05+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
