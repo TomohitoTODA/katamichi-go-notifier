@@ -630,6 +630,21 @@
    "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
    "tel": "022-213-0100"
   },
+  "5fda05a3a7a8bddf": {
+   "car": "ハイエースバン 車両番号 696",
+   "condition": "禁煙・3/6/9人乗り",
+   "ended": false,
+   "first_seen": "2026-12-17T14:00+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
+  },
   "6090b9b5b96b68b1": {
    "car": "ヤリスHV 山形501わ0192",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
@@ -663,7 +678,7 @@
   "645736e6aea3fb66": {
    "car": "アクシオ 車両番号 6764",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T13:35+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
