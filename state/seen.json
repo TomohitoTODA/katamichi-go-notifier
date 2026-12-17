@@ -1365,6 +1365,21 @@
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
   },
+  "b247bf7fa09318c2": {
+   "car": "アクア 会津500わ1722",
+   "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-17T16:00+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月19日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
+   "tel": "022-293-0100"
+  },
   "b3eb8e0c29044a7f": {
    "car": "プリウス いわき1655",
    "condition": "禁煙 AT スタッドレス ETC ナビ",
