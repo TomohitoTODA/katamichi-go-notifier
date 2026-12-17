@@ -123,7 +123,7 @@
   "15e01ff9d216a579": {
    "car": "ヤリス 山形500わ9727",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T10:20+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
