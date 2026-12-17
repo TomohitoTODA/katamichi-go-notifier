@@ -285,6 +285,21 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
+  "218be61e0dc05845": {
+   "car": "ノアHV 宮城300わ6252",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 8人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T08:18+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月21日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "岩手県 花巻市",
+   "start_shop": "トヨタレンタリース岩手 新花巻駅西口店",
+   "tel": "019-606-3076"
+  },
   "2453941b2b99c60a": {
    "car": "GR 86 車両番号 3770",
    "condition": "禁煙・4人乗り",
@@ -888,7 +903,7 @@
   "76fa158e5f68e2b5": {
    "car": "ノアHV 郡山300わ1353",
    "condition": "禁煙 AT ETC車載機",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-14T15:05+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月17日",
