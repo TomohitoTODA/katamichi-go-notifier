@@ -300,21 +300,6 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
-  "3ea45d23c254b8a8": {
-   "car": "ヤリス 車両番号 716",
-   "condition": "禁煙車 ５人乗 ガソリン車 ノーマルタイヤ",
-   "ended": false,
-   "first_seen": "2026-12-17T10:20+09:00",
-   "notified": false,
-   "period": "2026年12月17日 ～ 12月19日",
-   "reserve_shop": "新富士駅前店",
-   "return_area": "関東",
-   "return_shop": "トヨタS＆Dレンタシェア西東京",
-   "start_area": "中部",
-   "start_place": "静岡県 富士市",
-   "start_shop": "トヨタレンタリース静岡 新富士駅前店",
-   "tel": "0545-63-0100"
-  },
   "3f935fbd3d6ce8ae": {
    "car": "シエンタHEV 車両番号6838",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
@@ -1124,6 +1109,21 @@
    "start_place": "大阪府 泉佐野市",
    "start_shop": "トヨタレンタリース新大阪 りんくうタウン駅前店",
    "tel": "072-463-0100"
+  },
+  "c54e0b2f2eb2dbc5": {
+   "car": "ヤリス 車両番号 8848",
+   "condition": "禁煙車 5人乗",
+   "ended": false,
+   "first_seen": "2026-12-17T10:25+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月19日",
+   "reserve_shop": "鹿児島空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 霧島市",
+   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
+   "tel": "0995-58-2306"
   },
   "c6261a85ba4894fe": {
    "car": "ヤリス 白河500わ0853",
