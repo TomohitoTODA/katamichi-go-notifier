@@ -720,6 +720,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
    "tel": "042-481-0100"
   },
+  "722b675d82bebb48": {
+   "car": "ヤリスHV 車両番号8958",
+   "condition": "禁煙 ５人乗り",
+   "ended": false,
+   "first_seen": "2026-12-17T13:20+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月19日",
+   "reserve_shop": "浅草橋店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 台東区",
+   "start_shop": "トヨタモビリティサービス 浅草橋店",
+   "tel": "03-5821-6324"
+  },
   "76fa158e5f68e2b5": {
    "car": "ノアHV 郡山300わ1353",
    "condition": "禁煙 AT ETC車載機",
@@ -1079,6 +1094,21 @@
    "start_place": "愛知県 常滑市",
    "start_shop": "トヨタレンタリース愛知 中部国際空港店",
    "tel": "0120-001-319"
+  },
+  "aa8062a74ddc7685": {
+   "car": "カローラツーリングHV 車両番号3283",
+   "condition": "禁煙 ５人乗り スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-17T13:20+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月19日",
+   "reserve_shop": "池袋東口店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 豊島区",
+   "start_shop": "トヨタモビリティサービス 池袋東口店",
+   "tel": "03-3987-2906"
   },
   "aa8cf49a9e6f8b10": {
    "car": "ノア 車両番号1422",
