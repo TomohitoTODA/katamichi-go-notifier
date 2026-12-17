@@ -225,6 +225,21 @@
    "start_shop": "トヨタレンタリース宮城 本町店",
    "tel": "022-224-0100"
   },
+  "2a40ea66f357b528": {
+   "car": "ヤリス 車両番号 4798",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-17T09:55+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月20日",
+   "reserve_shop": "八王子駅前店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 八王子市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 八王子駅前店",
+   "tel": "042-648-0100"
+  },
   "34fa2f902add51ad": {
    "car": "ヤリス 車両番号2914",
    "condition": "禁煙5人乗り",
