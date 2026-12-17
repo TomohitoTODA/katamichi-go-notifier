@@ -393,7 +393,7 @@
   "5147a40b4a4fe0e0": {
    "car": "アクア 車両番号4792",
    "condition": "禁煙 5人乗り スタッドレスタイヤ装備",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T10:10+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
