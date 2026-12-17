@@ -333,7 +333,7 @@
   "43eb7a5318be00ad": {
    "car": "ノアHV 車両番号4711",
    "condition": "禁煙・8人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T12:05+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
@@ -1278,7 +1278,7 @@
   "c92eb1d5ca6793ac": {
    "car": "カローラツーリングＨＶ 車両番号6167",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T12:05+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
