@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "00e147c092af3ba8": {
    "car": "ルーミー車両番号6200",
@@ -555,21 +554,6 @@
    "start_place": "宮城県 大崎市",
    "start_shop": "トヨタレンタリース宮城 新幹線古川駅前店",
    "tel": "0229-23-0100"
-  },
-  "4e1040132464e2ab": {
-   "car": "ヤリスＨＶ 車両番号0908",
-   "condition": "禁煙5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-16T13:50+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
   },
   "5147a40b4a4fe0e0": {
    "car": "アクア 車両番号4792",
