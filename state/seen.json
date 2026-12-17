@@ -1710,21 +1710,6 @@
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
   },
-  "d1eb70cf19eff1dd": {
-   "car": "アルファードHV 宮城300わ8080",
-   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-16T08:50+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月17日",
-   "reserve_shop": "羽田空港（国内線）店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース宮城",
-   "start_area": "関東",
-   "start_place": "東京都 大田区",
-   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
-   "tel": "03-3744-0100"
-  },
   "d4826b1d363d5b0a": {
    "car": "アクア 車両番号4226",
    "condition": "禁煙 ５人乗り",
