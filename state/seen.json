@@ -1503,7 +1503,7 @@
   "afa20e3ec28e6314": {
    "car": "プリウス 弘前300わ63",
    "condition": "5人乗・禁煙・スタッドレス装着",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T16:40+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月24日",
