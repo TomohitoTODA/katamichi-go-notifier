@@ -1203,7 +1203,7 @@
   "c8051ec7d3ea08ff": {
    "car": "カローラクロス 山形300わ1693",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T10:35+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
