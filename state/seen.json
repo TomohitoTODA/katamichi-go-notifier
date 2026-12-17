@@ -1233,7 +1233,7 @@
   "a2b2ff0c2b9605d4": {
    "car": "カローラツーリング 車両番号1062",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T17:55+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
