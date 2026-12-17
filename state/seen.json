@@ -345,6 +345,21 @@
    "start_shop": "トヨタレンタリース大阪 泉佐野店",
    "tel": "072-464-6623"
   },
+  "37bd51da3b4e1040": {
+   "car": "タウンエースバン 車両番号 2077",
+   "condition": "禁煙・2/5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-17T13:35+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
+  },
   "3f935fbd3d6ce8ae": {
    "car": "シエンタHEV 車両番号6838",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
@@ -599,6 +614,21 @@
    "start_place": "東京都 墨田区",
    "start_shop": "トヨタモビリティサービス 錦糸町店",
    "tel": "03-3635-0100"
+  },
+  "645736e6aea3fb66": {
+   "car": "アクシオ 車両番号 6764",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-17T13:35+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
   },
   "6634bbb9c8927eb7": {
    "car": "ヤリスHV 青森501わ4107",
