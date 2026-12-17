@@ -153,7 +153,7 @@
   "17f18992ec36f687": {
    "car": "ハイエースバン 車両番号4198",
    "condition": "禁煙 6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T11:00+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
