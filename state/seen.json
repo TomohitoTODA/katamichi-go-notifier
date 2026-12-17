@@ -1683,7 +1683,7 @@
   "df7072c750081b74": {
    "car": "ヤリスHV(スタッドレスタイヤ) 車両番号 3280",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T14:10+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
