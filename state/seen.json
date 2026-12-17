@@ -105,6 +105,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "126e465db9768cb8": {
+   "car": "ヤリスHV 宮城502わ8247",
+   "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T08:43+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月21日",
+   "reserve_shop": "郡山駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
+   "tel": "024-939-0100"
+  },
   "13cab30510568ca6": {
    "car": "ヤリス 郡山500わ2651",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
@@ -509,6 +524,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 野並店",
    "tel": "0120-921-758"
+  },
+  "460ef44dff09e8c6": {
+   "car": "カローラツーリング 宮城300わ5952",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T08:40+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月21日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
   },
   "47911895cc6aba94": {
    "car": ",ヤリス 白河500わ1097",
