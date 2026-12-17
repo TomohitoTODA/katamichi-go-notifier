@@ -1860,6 +1860,21 @@
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
   },
+  "d7458094b6e29fee": {
+   "car": "ヤリス 仙台502わ2283",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T08:48+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月21日",
+   "reserve_shop": "福島駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース宮城",
+   "start_area": "東北",
+   "start_place": "福島県 福島市",
+   "start_shop": "トヨタレンタリース新福島 福島駅新幹線口店",
+   "tel": "024-531-0100"
+  },
   "dab0a9ab302b108e": {
    "car": "ノア 車両番号4700",
    "condition": "禁煙・8人乗り",
