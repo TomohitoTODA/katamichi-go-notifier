@@ -243,7 +243,7 @@
   "1f315e03e46fbce2": {
    "car": "ヤリス 車両番号1926",
    "condition": "禁煙・5人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T14:45+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
