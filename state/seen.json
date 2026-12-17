@@ -720,6 +720,21 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
+  "988a14feb994e703": {
+   "car": "ヤリス 車両番号 2882",
+   "condition": "５人乗り 禁煙車",
+   "ended": false,
+   "first_seen": "2026-12-17T10:00+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月20日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "990d66bfb64afd0c": {
    "car": "アルファード 車両番号5388",
    "condition": "禁煙・8人乗り",
@@ -1278,7 +1293,7 @@
   "e0a93a4c2caf1fc2": {
    "car": "シエンタ 青森501わ4925",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-11T09:20+09:00",
    "notified": false,
    "period": "2026年12月10日 ～ 12月16日",
