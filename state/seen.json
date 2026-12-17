@@ -603,7 +603,7 @@
   "5d5517d5e298cf46": {
    "car": "ノア 車両番号5064",
    "condition": "禁煙・8人乗り ノーマル",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T14:45+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
