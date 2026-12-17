@@ -618,7 +618,7 @@
   "667ba3e8ad960c0d": {
    "car": "カローラスポーツ 車両番号3634",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T12:40+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
@@ -918,7 +918,7 @@
   "9a420b6cef606569": {
    "car": "シエンタHEV 車両番号5637",
    "condition": "禁煙車 7人乗りｽﾀｯﾄﾞ付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T12:40+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
@@ -1068,7 +1068,7 @@
   "a797c225525b4454": {
    "car": "ヤリスＨＶ 車両番号7603",
    "condition": "禁煙・5人乗り スタッド",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-17T12:05+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
