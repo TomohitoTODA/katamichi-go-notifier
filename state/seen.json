@@ -1698,7 +1698,7 @@
   "d4826b1d363d5b0a": {
    "car": "アクア 車両番号4226",
    "condition": "禁煙 ５人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T13:25+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
