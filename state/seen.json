@@ -330,6 +330,21 @@
    "start_shop": "トヨタレンタリース青森 八戸駅西口店",
    "tel": "017-782-7298"
   },
+  "3188d95f0037d515": {
+   "car": "アルファードHV 車両番号979",
+   "condition": "禁煙・8人乗り ノーマル",
+   "ended": false,
+   "first_seen": "2026-12-17T14:50+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月19日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
+  },
   "34fa2f902add51ad": {
    "car": "ヤリス 車両番号2914",
    "condition": "禁煙5人乗り",
