@@ -558,7 +558,7 @@
   "585e15422ae536f9": {
    "car": "シエンタHEV(スタッドレスタイヤ) 車両番号 4128",
    "condition": "禁煙・7人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T13:45+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -854,6 +854,21 @@
    "start_place": "大分県 国東市",
    "start_shop": "トヨタレンタリース大分 大分空港店",
    "tel": "0978-67-0007"
+  },
+  "7ebd058752f8d14a": {
+   "car": "アルファード(スタッドレスタイヤ) 車両番号 3188",
+   "condition": "禁煙・7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-17T13:55+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "総合予約室",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 常滑市",
+   "start_shop": "トヨタレンタリース愛知 中部国際空港店",
+   "tel": "0120-001-319"
   },
   "7f9c095ae4425ca8": {
    "car": "プリウス 車輛番号 0315",
