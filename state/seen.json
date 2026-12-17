@@ -693,7 +693,7 @@
   "640f152c40d8ced5": {
    "car": "ハイエースバン 車両番号 1247",
    "condition": "禁煙 3/6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T12:40+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
