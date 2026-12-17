@@ -693,7 +693,7 @@
   "5fda05a3a7a8bddf": {
    "car": "ハイエースバン 車両番号 696",
    "condition": "禁煙・3/6/9人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-17T14:00+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
