@@ -585,6 +585,21 @@
    "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
    "tel": "03-5220-2220"
   },
+  "68ffd656bf5d017c": {
+   "car": "プリウス 車両番号1220",
+   "condition": "禁煙・５人乗り・スタッドレス装着",
+   "ended": false,
+   "first_seen": "2026-12-17T11:20+09:00",
+   "notified": false,
+   "period": "2026年12月17日 ～ 12月18日",
+   "reserve_shop": "八丁堀店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース新大阪",
+   "start_area": "関東",
+   "start_place": "東京都 中央区",
+   "start_shop": "トヨタモビリティサービス 八丁堀店",
+   "tel": "03-3555-8100"
+  },
   "695e56a4ad70c5d7": {
    "car": "ヤリスクロス 山形300わ1983",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
