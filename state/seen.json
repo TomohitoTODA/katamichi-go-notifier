@@ -1215,6 +1215,21 @@
    "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
    "tel": "0120-001-319"
   },
+  "db3572ff4bd269ff": {
+   "car": "シエンタ 車両番号4672",
+   "condition": "禁煙 AT スタッドレス ナビ・ETC付き 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-17T09:30+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月21日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "db9f121d7375146b": {
    "car": "ヤリス 車両番号3145",
    "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
