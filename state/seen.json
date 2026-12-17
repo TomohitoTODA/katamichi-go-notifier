@@ -1353,7 +1353,7 @@
   "aabc836fd5fd532b": {
    "car": "ルーミー 仙台502わ2345",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-15T11:10+09:00",
    "notified": false,
    "period": "2026年12月15日 ～ 12月18日",
