@@ -828,7 +828,7 @@
   "a695c2914aeec7e3": {
    "car": "カローラツーリング 車両番号3130",
    "condition": "禁煙・5人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T12:00+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
