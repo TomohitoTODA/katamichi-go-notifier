@@ -1608,7 +1608,7 @@
   "c2038c134fd8bd7b": {
    "car": "アルファードHV 仙台300わ8310",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T08:23+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
