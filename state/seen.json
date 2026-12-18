@@ -915,36 +915,6 @@
    "start_shop": "トヨタレンタリース神奈川 相模大野駅前店",
    "tel": "042-765-0100"
   },
-  "585e15422ae536f9": {
-   "car": "シエンタHEV(スタッドレスタイヤ) 車両番号 4128",
-   "condition": "禁煙・7人乗り",
-   "ended": true,
-   "first_seen": "2026-12-17T13:45+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "船堀駅前店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "東京都 江戸川区",
-   "start_shop": "トヨタモビリティサービス 船堀駅前店",
-   "tel": "03-3804-4100"
-  },
-  "59276ccbac685db7": {
-   "car": "ノア 車両番号8154",
-   "condition": "禁煙8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-14T17:40+09:00",
-   "notified": false,
-   "period": "2026年12月15日 ～ 12月18日",
-   "reserve_shop": "予約センター（営業時間 9:00-18:00）",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "関東",
-   "start_place": "神奈川県 小田原市",
-   "start_shop": "トヨタレンタリース神奈川 小田原駅新幹線口店",
-   "tel": "045-620-0500"
-  },
   "5c4b473ed48222c7": {
    "car": "ヤリス 白河500わ0926",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
@@ -1398,7 +1368,7 @@
   "8755d9b79c523f6d": {
    "car": "ノア 車両番号1324",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T13:43+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月21日",
@@ -1743,7 +1713,7 @@
   "a84cc5d59d092b72": {
    "car": "ノア 車両番号4696",
    "condition": "禁煙・8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T13:40+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -1829,21 +1799,6 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
-  },
-  "af3067d7470682ce": {
-   "car": "ヤリス 車両番号 6158",
-   "condition": "禁煙・5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-15T13:40+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース大阪",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
   },
   "afa20e3ec28e6314": {
    "car": "プリウス 弘前300わ63",
