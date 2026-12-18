@@ -45,6 +45,21 @@
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
   },
+  "0347cb3a7a0f1716": {
+   "car": "ノア 登録番号2587",
+   "condition": "禁煙車 8人乗 スタッド付",
+   "ended": true,
+   "first_seen": "2026-12-18T12:37+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "中野坂上店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野坂上店",
+   "tel": "03-3379-7100"
+  },
   "042918937b697ea5": {
    "car": "シエンタHEV 車両番号6993",
    "condition": "禁煙 7人乗り",
@@ -285,21 +300,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
   },
-  "17d9632da6d6a2ce": {
-   "car": "ノア 登録番号2587",
-   "condition": "禁煙車 8人乗 スタッド付",
-   "ended": true,
-   "first_seen": "2026-12-18T12:20+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "中野坂上店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知 白川店",
-   "start_area": "関東",
-   "start_place": "東京都 中野区",
-   "start_shop": "トヨタモビリティサービス 中野坂上店",
-   "tel": "03-3379-7100"
-  },
   "17f18992ec36f687": {
    "car": "ハイエースバン 車両番号4198",
    "condition": "禁煙 6人乗り",
@@ -453,7 +453,7 @@
   "23ec5701821f1200": {
    "car": "アクア 登録番号9622",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:20+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
