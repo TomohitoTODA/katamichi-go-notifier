@@ -150,6 +150,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "134e0333dc197035": {
+   "car": "ヤリス 車両番号 7930",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T16:45+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 ビジネスプラザ東別院店",
+   "tel": "0120-921-758"
+  },
   "13cab30510568ca6": {
    "car": "ヤリス 郡山500わ2651",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
