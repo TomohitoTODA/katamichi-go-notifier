@@ -1233,7 +1233,7 @@
   "6e6d263dba60cca7": {
    "car": "ルーミー 車両番号 7756",
    "condition": "禁煙 5人乗り ノーマルタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T14:25+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月21日",
@@ -2418,7 +2418,7 @@
   "e5ab732a10821e53": {
    "car": "アクア 車両番号2300",
    "condition": "禁煙・5人乗り・ﾄﾞﾗｲﾌﾞﾚｺｰﾀﾞｰ・ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T17:15+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月18日",
