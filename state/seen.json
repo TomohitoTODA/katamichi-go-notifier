@@ -2238,7 +2238,7 @@
   "db3572ff4bd269ff": {
    "car": "シエンタ 車両番号4672",
    "condition": "禁煙 AT スタッドレス ナビ・ETC付き 7人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-17T09:30+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月21日",
