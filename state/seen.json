@@ -993,7 +993,7 @@
   "5fd504f8e06fcb32": {
    "car": "プリウス 郡山1571",
    "condition": "禁煙 AT スタッドレス ETC ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T19:00+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月18日",
