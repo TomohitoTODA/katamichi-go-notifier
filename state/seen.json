@@ -975,6 +975,21 @@
    "start_shop": "トヨタレンタリース愛知 豊橋新幹線口店",
    "tel": "0120-001-319"
   },
+  "5eacf113ae87cd3d": {
+   "car": "ルーミー 3898",
+   "condition": "禁煙 スタッドレス ナビ",
+   "ended": false,
+   "first_seen": "2026-12-18T19:15+09:00",
+   "notified": false,
+   "period": "2026年12月20日 ～ 12月22日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
+  },
   "5fca047caac8afb3": {
    "car": "アクア 車輛番号 6092",
    "condition": "禁煙 5人乗り スタッドレスタイヤ",
