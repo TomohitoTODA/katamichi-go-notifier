@@ -2088,7 +2088,7 @@
   "c6261a85ba4894fe": {
    "car": "ヤリス 白河500わ0853",
    "condition": "禁煙 ＡＴ ナビ ＥＴＣ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T18:35+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
