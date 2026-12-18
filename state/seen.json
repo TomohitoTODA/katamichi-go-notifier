@@ -1503,7 +1503,7 @@
   "a4f14bf3048e377c": {
    "car": "カローラツーリングHEV 車両番号1357",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T10:03+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
