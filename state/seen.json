@@ -453,7 +453,7 @@
   "24c767402e7a9b46": {
    "car": "ヤリス 登録番号3803",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:20+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
