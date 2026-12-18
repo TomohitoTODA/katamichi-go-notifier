@@ -1,5 +1,4 @@
 {
- "fetch_fail_count": 1,
  "seen": {
   "00e147c092af3ba8": {
    "car": "ルーミー車両番号6200",
@@ -870,6 +869,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "53543f72efd1ec06": {
+   "car": "シエンタ 白河500わ1015",
+   "condition": "禁煙 AT ナビ ETC車載器 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T19:10+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース新福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
   },
   "537a0d8447832b84": {
    "car": "ヤリス 車両番号2683",
@@ -2539,7 +2553,7 @@
   "fac9f22377d0ab8a": {
    "car": "ヤリス 福島501わ4763",
    "condition": "禁煙 AT ETC車載器 ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-15T11:50+09:00",
    "notified": false,
    "period": "2026年12月16日 ～ 12月17日",
