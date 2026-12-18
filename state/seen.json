@@ -153,7 +153,7 @@
   "134e0333dc197035": {
    "car": "ヤリス 車両番号 7930",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T16:45+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
