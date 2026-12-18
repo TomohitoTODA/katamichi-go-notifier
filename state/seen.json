@@ -1110,6 +1110,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 調布店",
    "tel": "042-481-0100"
   },
+  "6da69de4d3fcc390": {
+   "car": "カローラＨＶ8252",
+   "condition": "禁煙・5名乗・スタッドレス",
+   "ended": false,
+   "first_seen": "2026-12-18T12:15+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
+  },
   "6e807fff141441b5": {
    "car": "カローラツーリングHV 宮城300わ6389",
    "condition": "禁煙 スタッドレス 4WD AT ナビ・ETC付き 5人乗り",
