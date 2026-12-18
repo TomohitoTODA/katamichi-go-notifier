@@ -30,21 +30,6 @@
    "start_shop": "トヨタレンタリース新福島 いわき駅前店",
    "tel": "0246-85-5539"
   },
-  "0348ecf43ec8fdad": {
-   "car": "ハイエースバン 車両番号1178",
-   "condition": "禁煙 6人乗り",
-   "ended": false,
-   "first_seen": "2026-12-18T14:03+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "国分寺駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 国分寺市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
-   "tel": "042-326-0100"
-  },
   "058c5e69bf38d6c6": {
    "car": "ヤリス 登録番号4000",
    "condition": "禁煙車 5人乗",
@@ -315,21 +300,6 @@
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-237-0100"
   },
-  "1b418d3ad6779bf3": {
-   "car": "シエンタHEV 車両番号4720",
-   "condition": "禁煙 7人乗り",
-   "ended": false,
-   "first_seen": "2026-12-18T14:25+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "京都駅新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "近畿",
-   "start_place": "京都府 京都市",
-   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
-   "tel": "075-682-0800"
-  },
   "1da6bd66b75dc421": {
    "car": "ヤリス 青森501わ3432",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -554,6 +524,21 @@
    "start_place": "静岡県 三島市",
    "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
    "tel": "0120-926-327"
+  },
+  "32e7de2a71bb4184": {
+   "car": "シエンタHEV 車両番号4720",
+   "condition": "禁煙 7人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T18:57+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "京都駅新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "近畿",
+   "start_place": "京都府 京都市",
+   "start_shop": "トヨタレンタリース京都 京都駅新幹線口店",
+   "tel": "075-682-0800"
   },
   "35a212ef1f7df0cb": {
    "car": "シエンタHEV 車両番号8797",
@@ -1080,6 +1065,21 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
+  "6502e3f4833e8768": {
+   "car": "ハイエースバン 車両番号1178",
+   "condition": "禁煙 6人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T18:57+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "国分寺駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 国分寺市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
+   "tel": "042-326-0100"
+  },
   "6634bbb9c8927eb7": {
    "car": "ヤリスHV 青森501わ4107",
    "condition": "5人乗・禁煙車 スタッドレス",
@@ -1154,21 +1154,6 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-237-0100"
-  },
-  "6b0c592572430fec": {
-   "car": "ヤリス 車両番号4635",
-   "condition": "禁煙 5人乗り",
-   "ended": false,
-   "first_seen": "2026-12-18T14:05+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "町田店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース静岡",
-   "start_area": "関東",
-   "start_place": "東京都 町田市",
-   "start_shop": "トヨタS＆Dレンタシェア西東京 町田店",
-   "tel": "042-725-0140"
   },
   "6ca3968c698f621f": {
    "car": "ルーミー 車両番号 1016",
@@ -2489,6 +2474,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "f3e2d2fc02e50d08": {
+   "car": "ヤリス 車両番号4635",
+   "condition": "禁煙 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T18:57+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "町田店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 町田市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 町田店",
+   "tel": "042-725-0140"
   },
   "f7adf3d6deb92377": {
    "car": "シエンタHEV 車両番号 7541",
