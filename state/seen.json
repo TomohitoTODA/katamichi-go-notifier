@@ -993,7 +993,7 @@
   "70c0f3a233be8ad5": {
    "car": "アルファードHV 車両番号4679",
    "condition": "禁煙・8人乗り スタッド",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T14:45+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
@@ -1079,6 +1079,21 @@
    "start_place": "福島県 郡山市",
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
+  },
+  "7bf0dd199929f005": {
+   "car": "ｱﾙﾌｧｰﾄﾞHEV 山形300わ2218",
+   "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-12-18T09:33+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "仙台新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
+   "tel": "022-291-0100"
   },
   "7ebd058752f8d14a": {
    "car": "アルファード(スタッドレスタイヤ) 車両番号 3188",
