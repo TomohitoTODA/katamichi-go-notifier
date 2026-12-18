@@ -408,7 +408,7 @@
   "25e9ea2e09de4986": {
    "car": "ノア 車両番号5378",
    "condition": "禁煙・８人乗り・ノーマルタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T09:55+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月19日",
@@ -2178,7 +2178,7 @@
   "e9797e0f54f049eb": {
    "car": "ライズＨＶ 車両番号 3036",
    "condition": "禁煙 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T10:00+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
