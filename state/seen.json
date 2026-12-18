@@ -435,6 +435,21 @@
    "start_shop": "トヨタレンタリース青森 八戸駅西口店",
    "tel": "017-782-7298"
   },
+  "2fa3b3cc0822f5ab": {
+   "car": "アクア 車両番号 0914",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T09:27+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "鹿児島中央駅店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース福岡",
+   "start_area": "九州",
+   "start_place": "鹿児島県 鹿児島市",
+   "start_shop": "トヨタレンタリース鹿児島 鹿児島中央駅店",
+   "tel": "099-250-0100"
+  },
   "3188d95f0037d515": {
    "car": "アルファードHV 車両番号979",
    "condition": "禁煙・8人乗り ノーマル",
@@ -1233,7 +1248,7 @@
   "98e33bd350433901": {
    "car": "カローラツーリングHEV 車両番号 3862",
    "condition": "禁煙車 ５人乗 ハイブリッド スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T09:10+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -1304,21 +1319,6 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
-  },
-  "9bf4d91892b555c5": {
-   "car": "ヤリス 車両番号 8928",
-   "condition": "禁煙車 5人乗",
-   "ended": true,
-   "first_seen": "2026-12-17T07:05+09:00",
-   "notified": false,
-   "period": "2026年12月17日 ～ 12月19日",
-   "reserve_shop": "宮崎空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "宮崎県 宮崎市",
-   "start_shop": "トヨタレンタリース宮崎 宮崎空港店",
-   "tel": "0985-56-0100"
   },
   "9c94bc3ce2c3ced5": {
    "car": "カローラツーリングHV 仙台300わ9306",
@@ -1758,7 +1758,7 @@
   "c28599521455782e": {
    "car": "プリウス 車両番号1096",
    "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T17:55+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -1769,21 +1769,6 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
-  },
-  "c54e0b2f2eb2dbc5": {
-   "car": "ヤリス 車両番号 8848",
-   "condition": "禁煙車 5人乗",
-   "ended": true,
-   "first_seen": "2026-12-17T10:25+09:00",
-   "notified": false,
-   "period": "2026年12月17日 ～ 12月19日",
-   "reserve_shop": "鹿児島空港店",
-   "return_area": "九州",
-   "return_shop": "トヨタレンタリース福岡",
-   "start_area": "九州",
-   "start_place": "鹿児島県 霧島市",
-   "start_shop": "トヨタレンタリース鹿児島 鹿児島空港店",
-   "tel": "0995-58-2306"
   },
   "c6261a85ba4894fe": {
    "car": "ヤリス 白河500わ0853",
