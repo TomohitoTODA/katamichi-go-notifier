@@ -798,7 +798,7 @@
   "49ed5ec13b79450b": {
    "car": "アクア 車両番号 5768",
    "condition": "禁煙車 ５人乗 ハイブリッド ノーマルタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T18:30+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
