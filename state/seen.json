@@ -15,6 +15,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
    "tel": "042-523-0100"
   },
+  "00e8c78b8589d804": {
+   "car": "ヤリスHV 山形501わ0347",
+   "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
+   "ended": false,
+   "first_seen": "2026-12-18T09:35+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "いわき駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース山形",
+   "start_area": "東北",
+   "start_place": "福島県 いわき市",
+   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
+   "tel": "0246-85-5539"
+  },
   "0267423534bfb380": {
    "car": "ノアHV 車両番号9309",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
@@ -494,6 +509,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
+  },
+  "3c83f7d1ee00c670": {
+   "car": "アクア 郡山500わ2967",
+   "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T09:38+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "仙台駅東口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース福島",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
+   "tel": "022-293-0100"
   },
   "3d9874a0c378b71d": {
    "car": "シエンタ(スタッドレスタイヤ) 車両番号 5870",
