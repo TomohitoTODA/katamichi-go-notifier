@@ -1398,7 +1398,7 @@
   "83bf2c61e83ee819": {
    "car": "アルファード 登録番号9522",
    "condition": "禁煙8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T16:15+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
@@ -2054,6 +2054,21 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
+  },
+  "c5be0db05c82583c": {
+   "car": "カローラHV 車両番号 3000",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T18:07+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "予約センター",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース大阪",
+   "start_area": "中部",
+   "start_place": "愛知県 名古屋市",
+   "start_shop": "トヨタレンタリース名古屋 八田駅北店",
+   "tel": "0120-921-758"
   },
   "c6261a85ba4894fe": {
    "car": "ヤリス 白河500わ0853",
