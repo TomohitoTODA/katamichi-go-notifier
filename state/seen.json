@@ -1713,7 +1713,7 @@
   "a84cc5d59d092b72": {
    "car": "ノア 車両番号4696",
    "condition": "禁煙・8人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-18T13:40+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
