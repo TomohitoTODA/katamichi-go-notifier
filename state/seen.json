@@ -495,6 +495,21 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 八王子駅前店",
    "tel": "042-648-0100"
   },
+  "2d1a47af3aacd139": {
+   "car": "ヤリス 車両番号4889",
+   "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
+   "ended": false,
+   "first_seen": "2026-12-18T19:20+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "郡山駅新幹線口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース岩手",
+   "start_area": "東北",
+   "start_place": "福島県 郡山市",
+   "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
+   "tel": "024-939-0100"
+  },
   "2db00ff2ff664439": {
    "car": "ヤリス 仙台502わ3664",
    "condition": "5人乗/AT/禁煙/ｽﾀｯﾄﾞﾚｽ/4WD/ﾄﾞﾗﾚｺ･ETC車載器付き",
@@ -1053,7 +1068,7 @@
   "61ca9cd8f965dd40": {
    "car": "アルファードＨＶ9717",
    "condition": "禁煙・8名乗・スタッドレス・チャイルドシート",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:13+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
