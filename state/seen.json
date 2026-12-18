@@ -978,7 +978,7 @@
   "61ca9cd8f965dd40": {
    "car": "アルファードＨＶ9717",
    "condition": "禁煙・8名乗・スタッドレス・チャイルドシート",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:13+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
