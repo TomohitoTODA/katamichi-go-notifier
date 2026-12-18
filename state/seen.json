@@ -1128,7 +1128,7 @@
   "663ff48dcc1f93a0": {
    "car": "ヤリス 庄内500わ3237",
    "condition": "A/T 2WD 禁煙車 ﾅﾋﾞ・ETC付 ｽﾀｯﾄﾞﾚｽﾀｲﾔ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T09:40+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
