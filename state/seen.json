@@ -45,6 +45,21 @@
    "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
    "tel": "06-6393-0100"
   },
+  "0348ecf43ec8fdad": {
+   "car": "ハイエースバン 車両番号1178",
+   "condition": "禁煙 6人乗り",
+   "ended": false,
+   "first_seen": "2026-12-18T14:03+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "国分寺駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 国分寺市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 国分寺駅前店",
+   "tel": "042-326-0100"
+  },
   "042918937b697ea5": {
    "car": "シエンタHEV 車両番号6993",
    "condition": "禁煙 7人乗り",
