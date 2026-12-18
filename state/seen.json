@@ -1473,7 +1473,7 @@
   "9188e59c4fdb1e21": {
    "car": "ヤリス 車両番号5054",
    "condition": "５人乗り 禁煙 AT スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:03+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
@@ -1983,7 +1983,7 @@
   "c6261a85ba4894fe": {
    "car": "ヤリス 白河500わ0853",
    "condition": "禁煙 ＡＴ ナビ ＥＴＣ",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-16T18:35+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
