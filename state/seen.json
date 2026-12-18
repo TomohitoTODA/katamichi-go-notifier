@@ -945,6 +945,21 @@
    "start_shop": "トヨタレンタリース神奈川 相模大野駅前店",
    "tel": "042-765-0100"
   },
+  "553c8fb9308b663e": {
+   "car": "アルファード 登録番号4171",
+   "condition": "禁煙8人乗り",
+   "ended": true,
+   "first_seen": "2026-12-18T12:40+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "赤羽駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 北区",
+   "start_shop": "トヨタモビリティサービス 赤羽駅前店",
+   "tel": "03-3902-5766"
+  },
   "585e15422ae536f9": {
    "car": "シエンタHEV(スタッドレスタイヤ) 車両番号 4128",
    "condition": "禁煙・7人乗り",
@@ -1218,7 +1233,7 @@
   "6da69de4d3fcc390": {
    "car": "カローラＨＶ8252",
    "condition": "禁煙・5名乗・スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:15+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -2208,7 +2223,7 @@
   "d2e91bb43a7bb3ec": {
    "car": "ノアHV 車両番号2104",
    "condition": "禁煙 8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:23+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
