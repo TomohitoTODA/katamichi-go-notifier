@@ -570,6 +570,21 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
+  "3aa381ef901e7e77": {
+   "car": "ライズHEV 車両番号5199",
+   "condition": "禁煙 5人乗り",
+   "ended": true,
+   "first_seen": "2026-12-18T11:55+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月20日",
+   "reserve_shop": "品川高輪口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 港区",
+   "start_shop": "トヨタモビリティサービス 品川高輪口店",
+   "tel": "03-3473-5021"
+  },
   "3c83f7d1ee00c670": {
    "car": "アクア 郡山500わ2967",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
