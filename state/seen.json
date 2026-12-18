@@ -30,21 +30,6 @@
    "start_shop": "トヨタレンタリース新福島 いわき駅前店",
    "tel": "0246-85-5539"
   },
-  "0267423534bfb380": {
-   "car": "ノアHV 車両番号9309",
-   "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": true,
-   "first_seen": "2026-12-16T19:35+09:00",
-   "notified": false,
-   "period": "2026年12月16日 ～ 12月18日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
-  },
   "0348ecf43ec8fdad": {
    "car": "ハイエースバン 車両番号1178",
    "condition": "禁煙 6人乗り",
@@ -78,7 +63,7 @@
   "058c5e69bf38d6c6": {
    "car": "ヤリス 登録番号4000",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:20+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
