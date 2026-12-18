@@ -435,21 +435,6 @@
    "start_shop": "トヨタモビリティサービス 中野坂上店",
    "tel": "03-3379-7100"
   },
-  "24c767402e7a9b46": {
-   "car": "ヤリス 登録番号3803",
-   "condition": "禁煙車 5人乗",
-   "ended": true,
-   "first_seen": "2026-12-18T12:20+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "新大阪駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪駅前店",
-   "tel": "06-6397-1000"
-  },
   "25e9ea2e09de4986": {
    "car": "ノア 車両番号5378",
    "condition": "禁煙・８人乗り・ノーマルタイヤ",
@@ -588,7 +573,7 @@
   "37ee71a6693a40cc": {
    "car": "ハイエースバン 車両番号 2374",
    "condition": "禁煙 3/6人乗り",
-   "ended": true,
+   "ended": false,
    "first_seen": "2026-12-18T12:05+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -798,7 +783,7 @@
   "4990089cab9ca3c0": {
    "car": "ライズ 車両番号 3113",
    "condition": "禁煙・5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T16:50+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
@@ -1379,21 +1364,6 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
-  },
-  "83bf2c61e83ee819": {
-   "car": "アルファード 登録番号9522",
-   "condition": "禁煙8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-18T16:15+09:00",
-   "notified": false,
-   "period": "2026年12月19日 ～ 12月21日",
-   "reserve_shop": "谷町店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース愛知",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 谷町店",
-   "tel": "06-6763-0100"
   },
   "83f81f9898bc2a87": {
    "car": "ハイエースバン 登録番号8931",
