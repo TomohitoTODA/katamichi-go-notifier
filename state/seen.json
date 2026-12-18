@@ -288,7 +288,7 @@
   "17d9632da6d6a2ce": {
    "car": "ノア 登録番号2587",
    "condition": "禁煙車 8人乗 スタッド付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:20+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -2358,7 +2358,7 @@
   "e04fe24241b84c37": {
    "car": "プリウス 白河300わ0179",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T18:40+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
