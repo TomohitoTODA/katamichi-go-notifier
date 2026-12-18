@@ -795,6 +795,21 @@
    "start_shop": "トヨタレンタリース愛知 柳橋店",
    "tel": "0120-001-319"
   },
+  "49ed5ec13b79450b": {
+   "car": "アクア 車両番号 5768",
+   "condition": "禁煙車 ５人乗 ハイブリッド ノーマルタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-18T18:30+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "横浜みなとみらい店",
+   "return_area": "関東",
+   "return_shop": "トヨタS＆Dレンタシェア西東京",
+   "start_area": "関東",
+   "start_place": "神奈川県 横浜市西区",
+   "start_shop": "トヨタレンタリース神奈川 横浜みなとみらい店",
+   "tel": "045-228-0100"
+  },
   "4a42a1d886d6a095": {
    "car": "ヤリス 仙台501わ9829",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
