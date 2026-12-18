@@ -51,4 +51,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/seen.json
-          git diff --cached --quiet || (git commit -m "既読リストを更新" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "既読リストを更新"
+          # 別の実行が先に保存していたら、取り込んでから自分の内容で上書きして送り直す
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs origin main || git rebase --abort
+          done
+          exit 1
