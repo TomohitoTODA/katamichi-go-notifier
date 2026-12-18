@@ -1083,7 +1083,7 @@
   "6502e3f4833e8768": {
    "car": "ハイエースバン 車両番号1178",
    "condition": "禁煙 6人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T18:57+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
