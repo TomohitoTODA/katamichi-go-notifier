@@ -630,21 +630,6 @@
    "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
    "tel": "022-293-0100"
   },
-  "42373cdb8c63a61b": {
-   "car": "シエンタＨＶ 車両番号7085",
-   "condition": "禁煙 7人乗り スタッドレス",
-   "ended": true,
-   "first_seen": "2026-12-18T12:23+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 ささしまライブ東口店",
-   "tel": "0120-001-319"
-  },
   "423f601f7394f8a5": {
    "car": "ノア 車両番号1894",
    "condition": "禁煙・8人乗り",
@@ -1274,21 +1259,6 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
-  },
-  "722b675d82bebb48": {
-   "car": "ヤリスHV 車両番号8958",
-   "condition": "禁煙 ５人乗り",
-   "ended": true,
-   "first_seen": "2026-12-17T13:20+09:00",
-   "notified": false,
-   "period": "2026年12月17日 ～ 12月19日",
-   "reserve_shop": "浅草橋店",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "関東",
-   "start_place": "東京都 台東区",
-   "start_shop": "トヨタモビリティサービス 浅草橋店",
-   "tel": "03-5821-6324"
   },
   "7474987a2baebfd6": {
    "car": "プリウス 青森300わ2332",
@@ -2189,21 +2159,6 @@
    "start_place": "岩手県 北上市",
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
-  },
-  "d2e91bb43a7bb3ec": {
-   "car": "ノアHV 車両番号2104",
-   "condition": "禁煙 8人乗り",
-   "ended": true,
-   "first_seen": "2026-12-18T12:23+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "総合予約室",
-   "return_area": "近畿",
-   "return_shop": "トヨタレンタリース京都",
-   "start_area": "中部",
-   "start_place": "愛知県 名古屋市",
-   "start_shop": "トヨタレンタリース愛知 新瑞橋店",
-   "tel": "0120-001-319"
   },
   "d4826b1d363d5b0a": {
    "car": "アクア 車両番号4226",
