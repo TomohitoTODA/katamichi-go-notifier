@@ -1473,7 +1473,7 @@
   "8f91af0b4a50fe3c": {
    "car": "ヤリス 車両番号4450",
    "condition": "ｽﾀｯﾄﾞﾚｽ/4WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-16T17:15+09:00",
    "notified": false,
    "period": "2026年12月17日 ～ 12月19日",
@@ -1683,7 +1683,7 @@
   "a1ab66e05f844852": {
    "car": "ハリアーＨＶ 車両番号7547",
    "condition": "禁煙車 5人乗 スタッドレス付",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:20+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
@@ -1923,7 +1923,7 @@
   "b279229d16d5c1cb": {
    "car": "カローラツーリング 登録番号4607",
    "condition": "禁煙車 5人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:20+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
