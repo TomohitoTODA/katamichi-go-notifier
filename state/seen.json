@@ -1398,7 +1398,7 @@
   "82145019c3b239d2": {
    "car": "ヤリスHV 車両番号7522",
    "condition": "禁煙 5人乗り（スタッドレスタイヤ）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T13:48+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月22日",
@@ -1799,6 +1799,21 @@
    "start_place": "東京都 目黒区",
    "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
    "tel": "03-5725-3210"
+  },
+  "b1c1e2697824af94": {
+   "car": "アルファード 車両番号1567",
+   "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
+   "ended": false,
+   "first_seen": "2026-12-19T13:50+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月22日",
+   "reserve_shop": "三島新幹線口店",
+   "return_area": "関東",
+   "return_shop": "トヨタモビリティサービス",
+   "start_area": "中部",
+   "start_place": "静岡県 三島市",
+   "start_shop": "トヨタレンタリース静岡 三島新幹線口店",
+   "tel": "0120-926-327"
   },
   "b247bf7fa09318c2": {
    "car": "アクア 会津500わ1722",
