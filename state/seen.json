@@ -1773,7 +1773,7 @@
   "ad3ca86be241a812": {
    "car": "アルファード 登録番号0038",
    "condition": "禁煙8人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T11:20+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
