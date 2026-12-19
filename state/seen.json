@@ -2058,7 +2058,7 @@
   "cb2f78ae5f798117": {
    "car": "ハイエースバン",
    "condition": "禁煙車６人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T10:03+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月23日",
