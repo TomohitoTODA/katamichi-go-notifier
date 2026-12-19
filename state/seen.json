@@ -2313,7 +2313,7 @@
   "de4b4d95be02b2f8": {
    "car": "ヤリス 登録番号9422",
    "condition": "禁煙5人乗り スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T11:20+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
@@ -2384,6 +2384,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "e1b61244d4251e2d": {
+   "car": "アクア 車両番号 7800",
+   "condition": "禁煙車 5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-19T11:53+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月22日",
+   "reserve_shop": "立川駅南口店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "関東",
+   "start_place": "東京都 立川市",
+   "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
+   "tel": "042-523-0100"
   },
   "e4400a3d07856827": {
    "car": "プロボックスV 車両番号3573",
