@@ -2070,6 +2070,21 @@
    "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
    "tel": "019-606-3076"
   },
+  "cb2f78ae5f798117": {
+   "car": "ハイエースバン",
+   "condition": "禁煙車６人乗り",
+   "ended": false,
+   "first_seen": "2026-12-19T10:03+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月23日",
+   "reserve_shop": "谷町店",
+   "return_area": "関東",
+   "return_shop": "トヨタレンタリース神奈川",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 谷町店",
+   "tel": "06-6763-0100"
+  },
   "cf55d745c37be904": {
    "car": "カローラHV 庄内300わ0496",
    "condition": "A/T・4WD・禁煙・ナビ付・ETC付・ｽﾀｯﾄﾞﾚｽ",
@@ -2264,6 +2279,21 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
+  },
+  "e4400a3d07856827": {
+   "car": "プロボックスV 車両番号3573",
+   "condition": "禁煙 2/5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-19T10:00+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "新大阪新幹線口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース名古屋",
+   "start_area": "近畿",
+   "start_place": "大阪府 大阪市",
+   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
+   "tel": "06-6393-0100"
   },
   "e9797e0f54f049eb": {
    "car": "ライズＨＶ 車両番号 3036",
