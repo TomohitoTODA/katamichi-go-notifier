@@ -348,7 +348,7 @@
   "1d857649be54cfde": {
    "car": "ノア 車両番号1388",
    "condition": "禁煙・8人乗り（スタッドレスタイヤ付き）",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T13:43+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
