@@ -315,6 +315,21 @@
    "start_shop": "トヨタレンタリース宮城 卸町店",
    "tel": "022-237-0100"
   },
+  "1a8d42fa20c01f05": {
+   "car": "ヤリス 伊豆500わ4128",
+   "condition": "5名禁煙",
+   "ended": false,
+   "first_seen": "2026-12-19T12:00+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月22日",
+   "reserve_shop": "羽田空港（国内線）店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 大田区",
+   "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
+   "tel": "03-3744-0100"
+  },
   "1da6bd66b75dc421": {
    "car": "ヤリス 青森501わ3432",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1485,21 +1500,6 @@
    "start_shop": "トヨタレンタリース山形 天童駅前店",
    "tel": "023-653-0100"
   },
-  "8f91af0b4a50fe3c": {
-   "car": "ヤリス 車両番号4450",
-   "condition": "ｽﾀｯﾄﾞﾚｽ/4WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": true,
-   "first_seen": "2026-12-16T17:15+09:00",
-   "notified": false,
-   "period": "2026年12月17日 ～ 12月19日",
-   "reserve_shop": "いわき駅前店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース岩手",
-   "start_area": "東北",
-   "start_place": "福島県 いわき市",
-   "start_shop": "トヨタレンタリース新福島 いわき駅前店",
-   "tel": "0246-85-5539"
-  },
   "90d99cc7a6208fea": {
    "car": "ルーミー 車両番号1115",
    "condition": "禁煙 5人乗り",
@@ -1604,21 +1604,6 @@
    "start_place": "東京都 大田区",
    "start_shop": "トヨタモビリティサービス 羽田空港（国内線）店",
    "tel": "03-3744-0100"
-  },
-  "a2b2ff0c2b9605d4": {
-   "car": "カローラツーリング 車両番号1062",
-   "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": true,
-   "first_seen": "2026-12-17T17:55+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "仙台駅東口店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース岩手",
-   "start_area": "東北",
-   "start_place": "宮城県 仙台市",
-   "start_shop": "トヨタレンタリース宮城 仙台駅東口店",
-   "tel": "022-293-0100"
   },
   "a47395aea75086d0": {
    "car": "ヤリス 車両番号3930",
@@ -1994,21 +1979,6 @@
    "start_place": "千葉県 成田市",
    "start_shop": "トヨタモビリティサービス 成田空港店",
    "tel": "0476-32-1020"
-  },
-  "c28599521455782e": {
-   "car": "プリウス 車両番号1096",
-   "condition": "ｽﾀｯﾄﾞﾚｽ/2WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
-   "ended": true,
-   "first_seen": "2026-12-17T17:55+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "仙台空港店",
-   "return_area": "東北",
-   "return_shop": "トヨタレンタリース岩手",
-   "start_area": "東北",
-   "start_place": "宮城県 岩沼市",
-   "start_shop": "トヨタレンタリース宮城 仙台空港店",
-   "tel": "0223-22-0100"
   },
   "c4e3d57461c53544": {
    "car": "ヤリス 郡山500わ5129",
