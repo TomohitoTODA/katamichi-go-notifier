@@ -1863,9 +1863,9 @@
   "b1bdb979922b7b2b": {
    "car": "シエンタHEV 車輛番号 6837",
    "condition": "禁煙 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T12:25+09:00",
-   "notified": true,
+   "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
    "reserve_shop": "中目黒山手通り店",
    "return_area": "近畿",
