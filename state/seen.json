@@ -1653,7 +1653,7 @@
   "a0b2e7c15304a9c2": {
    "car": "シエンタＨＥＶ 車両番号 7571",
    "condition": "禁煙車 7人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T16:10+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月20日",
@@ -2400,21 +2400,6 @@
    "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
    "tel": "042-523-0100"
   },
-  "e4400a3d07856827": {
-   "car": "プロボックスV 車両番号3573",
-   "condition": "禁煙 2/5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-19T10:00+09:00",
-   "notified": false,
-   "period": "2026年12月19日 ～ 12月21日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
-  },
   "e90107c017a23223": {
    "car": "ヤリス 車両番号山形500わ9284",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
@@ -2429,21 +2414,6 @@
    "start_place": "福島県 福島市",
    "start_shop": "トヨタレンタリース福島 福島駅前店",
    "tel": "024-524-0100"
-  },
-  "e9797e0f54f049eb": {
-   "car": "ライズＨＶ 車両番号 3036",
-   "condition": "禁煙 5人乗り",
-   "ended": true,
-   "first_seen": "2026-12-18T10:00+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "新大阪新幹線口店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "近畿",
-   "start_place": "大阪府 大阪市",
-   "start_shop": "トヨタレンタリース大阪 新大阪新幹線口店",
-   "tel": "06-6393-0100"
   },
   "ea1862348d92f1fe": {
    "car": "ヤリス 八戸500わ8980",
