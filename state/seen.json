@@ -975,6 +975,21 @@
    "start_shop": "トヨタレンタリース神奈川 相模大野駅前店",
    "tel": "042-765-0100"
   },
+  "5957f9e3b5510c91": {
+   "car": "ヤリス 車両番号 6241",
+   "condition": "禁煙・５人乗り",
+   "ended": false,
+   "first_seen": "2026-12-19T13:05+09:00",
+   "notified": false,
+   "period": "2026年12月20日 ～ 12月22日",
+   "reserve_shop": "福岡空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース宮崎",
+   "start_area": "九州",
+   "start_place": "福岡県 福岡市博多区",
+   "start_shop": "トヨタレンタリース福岡 福岡空港店",
+   "tel": "092-621-0100"
+  },
   "5c4b473ed48222c7": {
    "car": "ヤリス 白河500わ0926",
    "condition": "禁煙 AT ナビ・ETC付き 5人乗り",
