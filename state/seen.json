@@ -1890,6 +1890,21 @@
    "start_shop": "トヨタレンタリース静岡 新富士駅前店",
    "tel": "0545-63-0100"
   },
+  "b7bf4beda040cfc1": {
+   "car": "ｶﾛｰﾗﾂｰﾘﾝｸﾞHEV 登録番号9031",
+   "condition": "禁煙 5人乗り スタッド",
+   "ended": false,
+   "first_seen": "2026-12-19T15:00+09:00",
+   "notified": false,
+   "period": "2026年12月20日 ～ 12月22日",
+   "reserve_shop": "日暮里駅前店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース愛知",
+   "start_area": "関東",
+   "start_place": "東京都 荒川区",
+   "start_shop": "トヨタモビリティサービス 日暮里駅前店",
+   "tel": "03-5604-0100"
+  },
   "b8ad9897b42ce2d4": {
    "car": "アクア 山形501わ0234",
    "condition": "A/T 2WD 禁煙車 ナビ付 ETC付 スタッドレス",
