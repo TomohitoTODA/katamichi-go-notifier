@@ -465,6 +465,21 @@
    "start_shop": "トヨタモビリティサービス 浅草橋店",
    "tel": "03-5821-6324"
   },
+  "26e09d4429575557": {
+   "car": "プリウス 青森300わ3067",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-19T17:48+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月25日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "岩手県 盛岡市",
+   "start_shop": "トヨタレンタリース岩手 盛岡駅南口店",
+   "tel": "019-606-3076"
+  },
   "27e7f256750f7a69": {
    "car": "シエンタHV 八戸500わ181",
    "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
@@ -1259,6 +1274,21 @@
    "start_place": "宮城県 岩沼市",
    "start_shop": "トヨタレンタリース宮城 仙台空港店",
    "tel": "0223-22-0100"
+  },
+  "73bc24270a5fdb3f": {
+   "car": "ヤリスＨＶ 青森501わ3002",
+   "condition": "禁煙 AT 2WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-19T17:48+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月25日",
+   "reserve_shop": "本社 レンタル課（営業時間 9:00-18:00）",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "岩手県 北上市",
+   "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
+   "tel": "019-606-3076"
   },
   "7474987a2baebfd6": {
    "car": "プリウス 青森300わ2332",
@@ -2414,6 +2444,21 @@
    "start_place": "東京都 立川市",
    "start_shop": "トヨタS＆Dレンタシェア西東京 立川駅南口店",
    "tel": "042-523-0100"
+  },
+  "e38bfee339e0e25f": {
+   "car": "カローラＨＶ 八戸300わ1898",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-19T17:48+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月25日",
+   "reserve_shop": "仙台駅西口店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "宮城県 仙台市",
+   "start_shop": "トヨタレンタリース宮城 仙台駅西口店",
+   "tel": "022-213-0100"
   },
   "e90107c017a23223": {
    "car": "ヤリス 車両番号山形500わ9284",
