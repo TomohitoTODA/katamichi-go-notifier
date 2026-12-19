@@ -1560,6 +1560,21 @@
    "start_shop": "トヨタレンタリース愛知 柳橋店",
    "tel": "0120-001-319"
   },
+  "99eef5d3bcf0de9f": {
+   "car": "パッソ 車両番号783",
+   "condition": "禁煙・5人乗り",
+   "ended": false,
+   "first_seen": "2026-12-19T14:55+09:00",
+   "notified": false,
+   "period": "2026年12月20日 ～ 12月22日",
+   "reserve_shop": "大分空港店",
+   "return_area": "九州",
+   "return_shop": "トヨタレンタリース長崎",
+   "start_area": "九州",
+   "start_place": "大分県 国東市",
+   "start_shop": "トヨタレンタリース大分 大分空港店",
+   "tel": "0978-67-0007"
+  },
   "9bd156a4f4fb2999": {
    "car": "アクア 車両番号4158",
    "condition": "禁煙 5人乗り",
