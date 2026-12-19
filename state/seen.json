@@ -978,7 +978,7 @@
   "5c70ea7f803a4a97": {
    "car": "ノアHEV 車両番号1924",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T10:50+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
