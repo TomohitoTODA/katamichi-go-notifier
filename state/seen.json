@@ -93,7 +93,7 @@
   "1016eae7f8baf041": {
    "car": "アクア 郡山500わ2935",
    "condition": "禁煙 AT ETC車載器 ナビ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T18:45+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月19日",
@@ -1998,7 +1998,7 @@
   "b934402b88fea731": {
    "car": "ヤリス 会津500わ1703",
    "condition": "禁煙 AT ETC車載器 ナビ スタッドレス",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-17T16:40+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月19日",
