@@ -1248,7 +1248,7 @@
   "70cd99bc5f0359c1": {
    "car": "ヤリス 車両番号 4141",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T17:18+09:00",
    "notified": false,
    "period": "2026年12月20日 ～ 12月23日",
@@ -2234,6 +2234,21 @@
    "start_place": "岩手県 北上市",
    "start_shop": "トヨタレンタリース岩手 北上駅新幹線東口店",
    "tel": "019-606-3076"
+  },
+  "d2ecd2e493d3ad71": {
+   "car": "ノアＨＶ 八戸300わ2579",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-19T17:50+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月26日",
+   "reserve_shop": "仙台空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "宮城県 岩沼市",
+   "start_shop": "トヨタレンタリース宮城 仙台空港店",
+   "tel": "0223-22-0100"
   },
   "d4826b1d363d5b0a": {
    "car": "アクア 車両番号4226",
