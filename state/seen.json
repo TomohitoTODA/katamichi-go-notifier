@@ -30,6 +30,21 @@
    "start_shop": "トヨタレンタリース新福島 いわき駅前店",
    "tel": "0246-85-5539"
   },
+  "03cbd4567ebbc65b": {
+   "car": "ヤリス 浜松501わ3027",
+   "condition": "5名禁煙",
+   "ended": false,
+   "first_seen": "2026-12-19T12:05+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月22日",
+   "reserve_shop": "東京駅日本橋口店",
+   "return_area": "中部",
+   "return_shop": "トヨタレンタリース静岡",
+   "start_area": "関東",
+   "start_place": "東京都 千代田区",
+   "start_shop": "トヨタモビリティサービス 東京駅日本橋口店",
+   "tel": "03-5220-2220"
+  },
   "0732a4e1100cecf2": {
    "car": "ヤリス 宮城502わ8118",
    "condition": "禁煙 スタッドレス 2WD AT ナビ・ETC付き 5人乗り",
