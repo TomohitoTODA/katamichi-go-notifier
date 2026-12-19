@@ -585,21 +585,6 @@
    "start_shop": "トヨタレンタリース名古屋 八田駅北店",
    "tel": "0120-921-758"
   },
-  "37ee71a6693a40cc": {
-   "car": "ハイエースバン 車両番号 2374",
-   "condition": "禁煙 3/6人乗り",
-   "ended": true,
-   "first_seen": "2026-12-18T12:05+09:00",
-   "notified": false,
-   "period": "2026年12月18日 ～ 12月20日",
-   "reserve_shop": "船堀駅前店",
-   "return_area": "中部",
-   "return_shop": "トヨタレンタリース名古屋",
-   "start_area": "関東",
-   "start_place": "東京都 江戸川区",
-   "start_shop": "トヨタモビリティサービス 船堀駅前店",
-   "tel": "03-3804-4100"
-  },
   "3aa381ef901e7e77": {
    "car": "ライズHEV 車両番号5199",
    "condition": "禁煙 5人乗り",
