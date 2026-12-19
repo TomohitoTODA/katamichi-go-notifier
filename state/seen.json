@@ -333,7 +333,7 @@
   "1a8d42fa20c01f05": {
    "car": "ヤリス 伊豆500わ4128",
    "condition": "5名禁煙",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T12:00+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月22日",
@@ -2418,7 +2418,7 @@
   "e1b61244d4251e2d": {
    "car": "アクア 車両番号 7800",
    "condition": "禁煙車 5人乗り",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T11:53+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月22日",
