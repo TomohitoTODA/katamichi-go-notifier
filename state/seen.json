@@ -1428,7 +1428,7 @@
   "83f81f9898bc2a87": {
    "car": "ハイエースバン 登録番号8931",
    "condition": "禁煙車 3/6人乗",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-18T12:23+09:00",
    "notified": false,
    "period": "2026年12月18日 ～ 12月20日",
