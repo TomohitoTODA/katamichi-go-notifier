@@ -915,6 +915,21 @@
    "start_shop": "トヨタレンタリース神奈川 相模大野駅前店",
    "tel": "042-765-0100"
   },
+  "5818550f62e856b9": {
+   "car": "ルーミー 青森501わ3321",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-19T17:43+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月25日",
+   "reserve_shop": "新庄駅前店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "東北",
+   "start_place": "山形県 新庄市",
+   "start_shop": "トヨタレンタリース山形 新庄駅前店",
+   "tel": "0233-23-0100"
+  },
   "5957f9e3b5510c91": {
    "car": "ヤリス 車両番号 6241",
    "condition": "禁煙・５人乗り",
@@ -1469,6 +1484,21 @@
    "start_place": "愛知県 名古屋市",
    "start_shop": "トヨタレンタリース名古屋 金山駅前店",
    "tel": "0120-921-758"
+  },
+  "8d46cb53a3cfbc8b": {
+   "car": "アルファード 青森300わ3141",
+   "condition": "禁煙 AT 4WD 冬タイヤ ETC車載器 バックモニター Bluetooth ドライブレコーダー",
+   "ended": false,
+   "first_seen": "2026-12-19T17:40+09:00",
+   "notified": false,
+   "period": "2026年12月18日 ～ 12月25日",
+   "reserve_shop": "成田空港店",
+   "return_area": "東北",
+   "return_shop": "トヨタレンタリース青森",
+   "start_area": "関東",
+   "start_place": "千葉県 成田市",
+   "start_shop": "トヨタモビリティサービス 成田空港店",
+   "tel": "0476-32-1020"
   },
   "8f3095b8a768c285": {
    "car": "プリウス 宮城300わ6889",
