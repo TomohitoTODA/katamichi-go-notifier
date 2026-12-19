@@ -33,7 +33,7 @@
   "03cbd4567ebbc65b": {
    "car": "ヤリス 浜松501わ3027",
    "condition": "5名禁煙",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T12:05+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月22日",
@@ -1638,7 +1638,7 @@
   "9ff24e8e5f51d04f": {
    "car": "ノア 車輛番号 0441",
    "condition": "禁煙 8人乗り スタッドレスタイヤ",
-   "ended": false,
+   "ended": true,
    "first_seen": "2026-12-19T12:28+09:00",
    "notified": false,
    "period": "2026年12月19日 ～ 12月21日",
