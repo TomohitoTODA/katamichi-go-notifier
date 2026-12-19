@@ -1635,6 +1635,21 @@
    "start_shop": "トヨタレンタリース福島 郡山駅新幹線口店",
    "tel": "024-939-0100"
   },
+  "9ff24e8e5f51d04f": {
+   "car": "ノア 車輛番号 0441",
+   "condition": "禁煙 8人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-19T12:28+09:00",
+   "notified": false,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "中野駅前店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 中野区",
+   "start_shop": "トヨタモビリティサービス 中野駅前店",
+   "tel": "03-3383-0100"
+  },
   "a47395aea75086d0": {
    "car": "ヤリス 車両番号3930",
    "condition": "ｽﾀｯﾄﾞﾚｽ/4WD/禁煙/5人乗り/ﾅﾋﾞ･ETC付",
@@ -1844,6 +1859,21 @@
    "start_place": "宮城県 仙台市",
    "start_shop": "トヨタレンタリース仙台 仙台新幹線口店",
    "tel": "022-291-0100"
+  },
+  "b1bdb979922b7b2b": {
+   "car": "シエンタHEV 車輛番号 6837",
+   "condition": "禁煙 7人乗り スタッドレスタイヤ",
+   "ended": false,
+   "first_seen": "2026-12-19T12:25+09:00",
+   "notified": true,
+   "period": "2026年12月19日 ～ 12月21日",
+   "reserve_shop": "中目黒山手通り店",
+   "return_area": "近畿",
+   "return_shop": "トヨタレンタリース京都",
+   "start_area": "関東",
+   "start_place": "東京都 目黒区",
+   "start_shop": "トヨタモビリティサービス 中目黒山手通り店",
+   "tel": "03-5725-3210"
   },
   "b247bf7fa09318c2": {
    "car": "アクア 会津500わ1722",
